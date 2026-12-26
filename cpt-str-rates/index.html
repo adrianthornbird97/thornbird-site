@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0F2537">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="STR Rates">
+<meta name="application-name" content="STR Rates">
+<meta name="description" content="Thornbird illustrative Cape Town short-term letting rates calculator.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'none'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://thornbird97.com/cpt-str-rates/">
+<link rel="manifest" href="/cpt-str-rates/manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="/cpt-str-rates/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/cpt-str-rates/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/cpt-str-rates/icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/cpt-str-rates/icon-512.png">
+<title>Thornbird | Cape Town STR Rates Demo</title>
+<style>
+:root{--navy:#0F2537;--navy2:#19384e;--slate:#475569;--muted:#5d6b79;--gold:#C89B3C;--gold-dark:#8a651c;--gold-light:#f7efdd;--bg:#F7F8FA;--line:#e3e7ec;--ink:#142838;--green:#176b50;--green-bg:#e7f4ee;--red:#ad3d2d;--red-bg:#fbece8;--white:#fff;--shadow:0 2px 10px rgba(15,37,55,.045)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{background:#e8edf0;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:1.4;-webkit-text-size-adjust:100%}
+body{min-height:100vh;min-height:100dvh}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;touch-action:manipulation}
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #b88724;outline-offset:2px}
+[hidden]{display:none!important}
+.app{width:100%;max-width:480px;height:100vh;height:100dvh;margin:auto;background:var(--bg);display:flex;flex-direction:column;position:relative;overflow:hidden}
+header{background:var(--navy);color:white;padding:calc(12px + env(safe-area-inset-top)) 18px 12px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex:none}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.logo{width:36px;height:36px;border:1px solid rgba(200,155,60,.7);border-radius:11px;display:grid;place-items:center;color:var(--gold);flex:none}
+.brand strong{display:block;font-size:15px;letter-spacing:2.4px;font-weight:750;line-height:1.1}
+.brand small{display:block;color:#c3ced6;font-size:11px;margin-top:3px;letter-spacing:.2px}
+.demo-pill{border:1px solid #466071;color:#f0d9a8;border-radius:30px;padding:5px 10px;font-size:11px;font-weight:650;white-space:nowrap}
+main{flex:1;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scroll-behavior:auto;padding:18px 16px 24px;scrollbar-width:thin}
+.screen{display:none}.screen.active{display:block}
+.eyebrow{font-size:11px;letter-spacing:1.3px;text-transform:uppercase;font-weight:750;color:var(--gold-dark);margin-bottom:5px}
+h1{font-size:27px;line-height:1.12;letter-spacing:-.7px;color:var(--navy);font-weight:750}
+.sub{color:var(--slate);font-size:13.5px;margin-top:7px;line-height:1.45}
+.villa{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:10px 12px;margin:14px 0 12px;font-size:12.5px;font-weight:650;color:var(--navy)}
+.villa svg{width:19px;height:19px;color:var(--gold-dark);flex:none}
+.villa span{flex:1;min-width:0;overflow-wrap:anywhere}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px;box-shadow:var(--shadow);min-width:0}
+.card h2,.section-title{font-size:16px;line-height:1.25;letter-spacing:-.2px;color:var(--navy);margin-bottom:12px;font-weight:700}
+.hero{background:linear-gradient(135deg,#0F2537,#1c3d53);color:#fff;border-radius:20px;padding:18px;margin-bottom:12px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:150px;height:150px;border:1px solid rgba(200,155,60,.22);border-radius:50%;right:-55px;top:-65px;box-shadow:0 0 0 22px rgba(200,155,60,.05);pointer-events:none}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:8px;position:relative;z-index:1}
+.hero-label{font-size:12px;color:#d5dfe5;font-weight:600}
+.badge{display:inline-flex;align-items:center;border-radius:30px;padding:4px 9px;font-size:11px;font-weight:700;line-height:1.3;white-space:nowrap}
+.badge.red{background:var(--red-bg);color:var(--red)}.badge.green{background:var(--green-bg);color:var(--green)}.badge.gold{background:var(--gold-light);color:#795715}
+.hero-value{font-size:39px;line-height:1.1;letter-spacing:-1.3px;font-weight:750;margin:10px 0 7px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.hero-value small{font-size:15px;letter-spacing:0;font-weight:500;color:#d5dfe5}
+.hero p{font-size:12.5px;color:#d5dfe5;position:relative;z-index:1}
+.hero p .gold{color:#efd49b;font-weight:700}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:16px;padding:13px 12px;min-width:0;box-shadow:var(--shadow)}
+.kpi .label{font-size:12px;color:var(--slate);font-weight:600;line-height:1.3;min-height:31px}
+.kpi .value{font-size:23px;font-weight:750;letter-spacing:-.6px;color:var(--navy);margin-top:5px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.2}
+.kpi .hint{font-size:11.5px;color:var(--muted);margin-top:4px;line-height:1.35}
+.kpi.alert .value{color:var(--red)}
+.field{margin-top:16px}.field:first-child{margin-top:0}
+.field-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:5px}
+label,.lab{font-size:13px;font-weight:650;color:var(--ink)}
+.output{font-size:14px;font-weight:750;color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
+.money{display:flex;align-items:center;background:var(--bg);border:1px solid #d9e0e5;border-radius:11px;min-height:46px;padding:0 11px;width:100%;min-width:0}
+.money:focus-within{border-color:var(--gold);box-shadow:0 0 0 2px rgba(200,155,60,.18)}
+.money>span{color:var(--slate);font-weight:650;margin-right:5px}
+.money input{border:0;background:transparent;width:100%;min-width:0;height:44px;font-size:16px;font-weight:700;outline:none;font-variant-numeric:tabular-nums;padding:0}
+.money.compact{width:145px;flex:none}
+.money.suffix>span{margin:0 0 0 4px;font-size:13px}
+input[type=range]{-webkit-appearance:none;appearance:none;display:block;width:100%;height:44px;background:transparent;margin:0;cursor:pointer;touch-action:pan-y}
+input[type=range]:focus{outline:none}
+input[type=range]:focus-visible{outline:3px solid #b88724;outline-offset:0;border-radius:8px}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:10px;background:linear-gradient(to right,var(--navy) 0%,var(--navy) var(--p,50%),#dfe5e9 var(--p,50%),#dfe5e9 100%)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:#fff;border:3px solid var(--gold);box-shadow:0 1px 5px rgba(15,37,55,.25);margin-top:-10px}
+input[type=range]::-moz-range-track{height:6px;border-radius:10px;background:#dfe5e9}
+input[type=range]::-moz-range-progress{height:6px;border-radius:10px;background:var(--navy)}
+input[type=range]::-moz-range-thumb{width:21px;height:21px;border-radius:50%;background:#fff;border:3px solid var(--gold)}
+input[type=range]:disabled{opacity:.4;cursor:default}
+.ticks{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;margin-top:-7px;gap:4px}
+.threshold{position:relative;height:23px;color:var(--muted);font-size:11px;margin-top:-6px}
+.threshold span{position:absolute;top:0;white-space:nowrap}
+.threshold .mid{left:50%;transform:translateX(-50%);color:var(--gold-dark);font-weight:700}
+.threshold .end{right:0}
+.segment{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#edf0f3;padding:4px;border-radius:13px;margin-top:8px}
+.segment button{min-height:46px;border-radius:10px;padding:7px 6px;font-size:12.5px;font-weight:650;color:var(--slate);line-height:1.2}
+.segment button[aria-pressed=true]{background:var(--navy);color:#fff;box-shadow:0 2px 5px rgba(15,37,55,.15)}
+.note{font-size:12px;color:var(--slate);line-height:1.5;margin-top:8px}
+.notice{background:var(--gold-light);border:1px solid #eadcbb;color:#634b20;border-radius:13px;padding:11px 12px;font-size:12px;line-height:1.5;margin:12px 0 0}
+.notice.red{background:var(--red-bg);border-color:#f0d2cb;color:#8d382b}
+.notice.green{background:var(--green-bg);border-color:#cce5d9;color:#185d46}
+.tariffs{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px}
+.tariff{background:var(--bg);border-radius:12px;padding:11px;text-align:center}
+.tariff small{display:block;font-size:11.5px;color:var(--slate)}
+.tariff strong{display:block;font-size:20px;color:var(--navy);margin:3px 0 1px}
+.tariff span{font-size:11px;color:var(--muted)}
+.ratio{font-size:12px;font-weight:750;color:var(--gold-dark)}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;padding:11px 14px;border-radius:13px;background:var(--navy);color:#fff;font-size:14px;font-weight:700;text-decoration:none;text-align:center}
+.btn.gold{background:var(--gold);color:#0F2537}
+.btn.secondary{background:#fff;color:var(--navy);border:1px solid #d5dde2}
+.btn+.btn{margin-top:9px}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-row{display:grid;grid-template-columns:1fr 1fr;gap:9px}.btn-row .btn+.btn{margin-top:0}
+details{margin-top:12px;border-top:1px solid var(--line);padding-top:2px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:700;color:var(--navy);list-style:none;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:20px;color:var(--gold-dark);font-weight:400}
+details[open]>summary:after{content:"−"}
+details .inner{padding-top:5px}
+.foot{font-size:11px;line-height:1.55;color:var(--muted);padding:3px 3px 8px;overflow-wrap:anywhere}
+.foot p+p{margin-top:7px}
+a{color:#245777;text-underline-offset:2px}
+nav{display:grid;grid-template-columns:repeat(5,1fr);background:#fff;border-top:1px solid var(--line);padding:5px 4px calc(5px + env(safe-area-inset-bottom));flex:none;z-index:5}
+nav button{min-height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#647180;font-size:10px;font-weight:600;border-radius:12px;padding:3px 1px}
+nav svg{width:21px;height:21px;stroke-width:1.8}
+.scenario-bar{display:flex;align-items:center;gap:6px;padding:8px 10px;background:#fff;border-bottom:1px solid var(--line);flex:none}
+.scenario-bar select{flex:1;min-width:0;height:40px;border:1px solid #d5dde2;border-radius:10px;padding:0 8px;background:var(--bg);font-weight:650;color:var(--navy)}
+.scenario-bar button{flex:none;min-width:40px;height:40px;border-radius:10px;background:var(--bg);border:1px solid var(--line);font-size:11px;font-weight:700;color:var(--navy);padding:0 8px}
+.season{display:inline-flex;align-items:center;border-radius:999px;padding:2px 8px;font-size:10.5px;font-weight:700;letter-spacing:.02em}
+.season.peak{background:#f8e8c8;color:#795715}.season.shoulder{background:#e8eef3;color:#345066}.season.quiet{background:#e7f4ee;color:#185d46}
+.plan-month{padding:12px 13px}
+.plan-month-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.plan-month-top h2{font-size:15px;margin:0}
+.plan-fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.plan-fields label{display:block;font-size:11.5px;margin-bottom:4px}
+.plan-fields input{width:100%;height:42px;border:1px solid #d9e0e5;border-radius:10px;padding:0 10px;background:var(--bg);font-weight:700;font-variant-numeric:tabular-nums}
+.mode3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;background:#edf0f3;padding:4px;border-radius:12px;margin-top:10px}
+.mode3 button{min-height:44px;border-radius:9px;padding:6px 4px;font-size:11px;font-weight:700;color:var(--slate);line-height:1.2}
+.mode3 button[aria-pressed=true]{background:var(--navy);color:#fff}
+.plan-long{margin-top:8px}
+.kpi.good .value{color:var(--green)}.kpi.warn .value{color:#9a6b12}.kpi.bad .value{color:var(--red)}
+.status-pill{display:inline-flex;align-items:center;border-radius:999px;padding:3px 8px;font-size:11px;font-weight:750}
+.status-pill.good{background:var(--green-bg);color:var(--green)}.status-pill.warn{background:#f7efdd;color:#795715}.status-pill.bad{background:var(--red-bg);color:var(--red)}
+.quote-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 13px;margin:0 0 10px;box-shadow:var(--shadow)}
+.quote-card .eyebrow{margin-bottom:8px}
+.quote{margin:0 0 8px;padding:0 0 0 10px;border-left:3px solid var(--gold)}
+.quote:last-of-type{margin-bottom:8px}
+.quote p{font-size:12px;line-height:1.4;color:var(--navy);font-weight:600}
+.quote cite{display:block;margin-top:4px;font-size:10.5px;font-style:normal;color:var(--muted);font-weight:650}
+.lead-in{font-size:13px;line-height:1.45;color:var(--slate);margin:0 0 12px}
+.lead-in strong{color:var(--navy)}
+nav button[aria-selected=true]{color:var(--navy);font-weight:750;background:#f6efdf}
+nav button[aria-selected=true] svg{color:#9b7225}
+.stack{display:flex;height:14px;border-radius:20px;overflow:hidden;background:#e8edf0;margin:12px 0 10px}
+.stack i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:11px;color:var(--slate)}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block;flex:none}
+.meter{height:9px;background:#e8edf0;border-radius:20px;position:relative;margin:12px 0 8px}
+.meter>i{display:block;height:100%;border-radius:20px;background:var(--green)}
+.meter:after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:2px;background:var(--navy)}
+.compare{width:100%;border-collapse:collapse;table-layout:fixed;font-size:12px;font-variant-numeric:tabular-nums}
+.compare th,.compare td{padding:10px 5px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.compare th:first-child,.compare td:first-child{text-align:left;padding-left:0;width:34%;color:var(--slate);font-weight:500}
+.compare th{font-size:11.5px;line-height:1.3;color:var(--navy);font-weight:700;vertical-align:bottom}
+.compare th:last-child,.compare td:last-child{background:#f8f3e8;padding-right:7px}
+.compare th:last-child{border-radius:8px 8px 0 0;padding-top:9px}
+.compare tr:last-child td{border-bottom:0;font-weight:750;color:var(--navy);font-size:13px;padding-top:12px}
+.stepper{display:flex;align-items:center;gap:8px}
+.stepper button{width:44px;height:44px;border:1px solid var(--line);background:var(--bg);border-radius:11px;font-size:21px;color:var(--navy)}
+.stepper output{min-width:25px;text-align:center;font-weight:750}
+.progress{height:9px;background:rgba(255,255,255,.16);border-radius:20px;overflow:hidden;margin-top:14px}
+.progress i{display:block;height:100%;background:var(--gold);border-radius:20px;transition:width .2s}
+.month{padding:0;overflow:hidden}
+.month-head{display:flex;align-items:center;gap:10px;padding:13px 14px 9px}
+.month-date{width:43px;height:43px;border-radius:11px;background:var(--navy);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;flex:none;line-height:1}
+.month-date b{font-size:12px;text-transform:uppercase;letter-spacing:.3px}.month-date small{font-size:10px;color:#e4c98f;margin-top:3px}
+.month-head h2{font-size:14.5px;margin:0;flex:1}
+.month-count{font-size:11px;color:var(--muted);white-space:nowrap}
+.check{display:flex;align-items:flex-start;gap:11px;width:100%;text-align:left;padding:12px 14px;min-height:58px;border-top:1px solid #eef0f2}
+.check-box{width:23px;height:23px;border:1.5px solid #aab5be;border-radius:7px;flex:none;display:grid;place-items:center;margin-top:1px;background:#fff}
+.check[aria-checked=true] .check-box{background:var(--green);border-color:var(--green)}
+.check-box svg{width:16px;height:16px;stroke:#fff;visibility:hidden}
+.check[aria-checked=true] .check-box svg{visibility:visible}
+.check strong{display:block;font-size:13.5px;line-height:1.3;color:var(--ink);font-weight:650}
+.check .desc{display:block;font-size:12px;color:var(--slate);margin-top:3px;line-height:1.4}
+.check[aria-checked=true] strong{text-decoration:line-through;color:var(--muted)}
+.line{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}
+.line:last-child{border-bottom:0;padding-bottom:0}
+.line span:first-child{color:var(--slate)}
+.line strong{text-align:right;color:var(--navy);font-variant-numeric:tabular-nums}
+.offer{padding:13px 0;border-top:1px solid var(--line)}
+.offer:first-of-type{border-top:0;padding-top:0}
+.offer h3{font-size:14px;color:var(--navy)}
+.offer .price{font-size:21px;font-weight:750;color:var(--navy);letter-spacing:-.4px;margin:4px 0}
+.offer .price small{font-size:12px;font-weight:500;color:var(--slate);letter-spacing:0}
+.contact{background:var(--navy);color:#fff;border-color:var(--navy)}
+.contact .eyebrow{color:#e4c98f}
+.contact h2{color:#fff;font-size:21px;margin-bottom:3px}
+.contact p{color:#d2dde4;font-size:13px}
+.contact .btn{margin-top:14px}
+.avatar{width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-weight:800;font-size:16px;margin-bottom:12px}
+.modal{position:absolute;inset:0;background:rgba(5,17,27,.58);z-index:20;display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:#fff;width:100%;max-height:92%;overflow:auto;border-radius:23px 23px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom))}
+.sheet-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.sheet-head h2{font-size:20px;color:var(--navy)}
+.close{width:44px;height:44px;border-radius:50%;background:var(--bg);font-size:23px;flex:none}
+.summary-actions{margin-top:14px}
+.toast{position:absolute;bottom:85px;left:20px;right:20px;background:var(--navy);color:white;padding:12px 15px;border-radius:12px;text-align:center;font-size:13px;z-index:30;box-shadow:0 5px 20px #0003;pointer-events:none}
+.summary h3{font-size:14px;color:var(--navy);margin:15px 0 3px}
+.summary .line{padding:7px 0}
+.summary textarea{width:100%;min-height:130px;margin-top:10px;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:16px}
+.print-only{display:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.two .field-head{display:block;margin-bottom:6px}
+.inline-field{display:flex;align-items:center;justify-content:space-between;gap:10px}
+@media(min-width:700px){
+ body{background:radial-gradient(circle at 20% 10%,#24465d 0,#0F2537 55%,#091b29 100%);padding:24px 0}
+ .app{width:430px;height:calc(100dvh - 48px);min-height:560px;border-radius:36px;border:8px solid #071722;box-shadow:0 0 0 1px #456071,0 30px 80px rgba(0,0,0,.4)}
+ header{padding-top:18px}
+ nav{padding-bottom:10px}
+ .scenario-bar{padding-left:12px;padding-right:12px}
+}
+@media(max-width:360px){
+ main{padding-left:12px;padding-right:12px}.card{padding:13px}.kpi .value{font-size:20px}.money.compact{width:128px}h1{font-size:24px}.hero-value{font-size:33px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{
+ @page{size:A4;margin:14mm}
+ html,body{background:#fff!important;padding:0!important;height:auto!important}
+ .app{display:none!important}
+ header,main,nav,.modal,.toast{display:none!important}
+ .print-only{display:block!important}
+ .print-only h1{margin-bottom:8px}
+ .print-only .line{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<div class="app" id="app">
+<header>
+ <div class="brand"><div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c5-1 8-5 9-12 2 5 5 7 9 7-3 2-5 3-7 3 2 3 4 4 6 5-6 1-10-1-12-3l-5 0Z"/></svg></div><div><strong>THORNBIRD</strong><small>Cape Town · Short-term letting</small></div></div>
+ <span class="demo-pill">Example demo</span>
+</header>
+<div class="scenario-bar" role="region" aria-label="Saved owner scenarios">
+ <select id="scenarioSelect" aria-label="Switch owner scenario"></select>
+ <button type="button" id="scenarioNew">New</button>
+ <button type="button" id="scenarioRename">Rename</button>
+ <button type="button" id="scenarioDelete">Delete</button>
+</div>
+<main id="main">
+
+<section class="screen active" id="screen-rates" role="tabpanel" aria-labelledby="tab-rates">
+ <div class="eyebrow">Before 1 July 2027</div>
+ <h1>The rates cliff</h1>
+ <div class="quote-card">
+  <div class="eyebrow">Mayor Geordin Hill-Lewis</div>
+  <blockquote class="quote">
+   <p>“Commercial rates do not apply to people part-time letting some of their residence to supplement income, or to long-term rentals, as these properties are considered the primary residence of the tenant.”</p>
+   <cite>Mayor Geordin Hill-Lewis, 4 August 2026 Memorandum to Cape Town Residents &amp; Ratepayers</cite>
+  </blockquote>
+  <blockquote class="quote">
+   <p>“If you are buying five apartments and letting them out full time, whether through Airbnb or whoever, you are running a hotel… there must be an equal playing field between those businesses and hotel businesses.”</p>
+   <cite>Mayor Geordin Hill-Lewis, Daily Maverick, October 2025</cite>
+  </blockquote>
+ </div>
+ <p class="lead-in">The City's stated target is large commercial operators running decentralised hotels — not smaller hosts and part-time operators. Still, the 50% / 183-day room-night test and mandatory registration rules are mechanical, so smaller owners can easily fall foul of the red tape and land with a <strong>2.41× commercial rates account</strong> from 1 July 2027. Model your occupancy and quiet months below to work out the optimal strategy.</p>
+ <div class="villa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10M10 20v-6h4v6"/></svg><span class="villa-name">Example Camps Bay 6-Bed Villa — R28m valuation</span></div>
+
+ <div class="card">
+  <h2>Your villa</h2>
+  <div class="field">
+   <div class="field-head"><label for="valuation">Municipal property valuation</label><div class="money compact"><span>R</span><input id="valuation" data-money="valuation" type="text" inputmode="numeric" autocomplete="off"></div></div>
+   <input type="range" id="valuationRange" aria-label="Municipal property valuation slider" min="8000000" max="60000000" step="100000">
+   <div class="ticks"><span>R8m</span><span>R60m</span></div>
+  </div>
+  <div class="field">
+   <div class="lab" id="typeLabel">Property type</div>
+   <div class="segment" role="group" aria-labelledby="typeLabel">
+    <button type="button" data-type="primary" aria-pressed="true">Primary Residence</button>
+    <button type="button" data-type="investment" aria-pressed="false">Non-Primary / Investment Villa</button>
+   </div>
+  </div>
+  <div class="field" id="f-days"><div class="field-head"><label for="days">Short-term letting days available / year</label><output class="output" id="days-out" for="days"></output></div><input type="range" id="days" data-key="days" min="0" max="365" step="1"><div class="threshold"><span>0</span><span class="mid">183 days · 50%</span><span class="end">365</span></div></div>
+  <p class="note" id="daysNote"></p>
+  <div style="height:16px"></div>
+  <div class="field"><div class="field-head"><label for="revenue">Annual gross STR revenue</label><div class="money compact "><span>R</span><input id="revenue" data-money="revenue" type="text" inputmode="numeric" autocomplete="off"></div></div></div>
+  <details>
+   <summary>Peak-night and commission assumptions</summary>
+   <div class="inner">
+    <div class="field"><div class="field-head"><label for="peak">Peak nightly rate, whole villa</label><div class="money compact "><span>R</span><input id="peak" data-money="peak" type="text" inputmode="numeric" autocomplete="off"></div></div></div>
+    <div class="field" id="f-ota"><div class="field-head"><label for="ota">OTA commission</label><output class="output" id="ota-out" for="ota"></output></div><input type="range" id="ota" data-key="ota" min="15" max="18" step="0.5"></div>
+    <div class="field"><div class="field-head"><label for="shortCost">Variable cost per short-stay night</label><div class="money compact "><span>R</span><input id="shortCost" data-money="shortCost" type="text" inputmode="numeric" autocomplete="off"></div></div></div>
+    <p class="note">Break-even nights = extra rates ÷ what the owner keeps from one extra whole-villa peak night, after OTA commission and variable costs. Rounded up.</p>
+   </div>
+  </details>
+ </div>
+
+ <div class="hero">
+  <div class="hero-top"><span class="hero-label">Annual Cash Shock</span><span class="badge red" id="rateBadge">Commercial</span></div>
+  <div class="hero-value" id="heroShock"></div>
+  <p id="heroText"></p>
+ </div>
+ <div class="kpis">
+  <div class="kpi"><div class="label">Current Residential Rates/yr</div><div class="value" id="kCurrent"></div><div class="hint" id="kCurrentHint"></div></div>
+  <div class="kpi"><div class="label">Projected 1 July 2027 Commercial Rates/yr</div><div class="value" id="kCommercial"></div><div class="hint" id="kCommercialHint"></div></div>
+  <div class="kpi alert"><div class="label">Annual Cash Shock (R &amp; %)</div><div class="value" id="kShock"></div><div class="hint" id="kShockHint"></div></div>
+  <div class="kpi"><div class="label">Extra Peak Nights Needed Just to Break Even</div><div class="value" id="kNights"></div><div class="hint" id="kNightsHint"></div></div>
+ </div>
+
+ <div class="card">
+  <h2>City of Cape Town rates, 2026/27</h2>
+  <div class="tariffs">
+   <div class="tariff"><small>Residential</small><strong>0.7010c</strong><span>per rand · 0.007010</span></div>
+   <div class="ratio">2.41×</div>
+   <div class="tariff"><small>Commercial</small><strong>1.6910c</strong><span>per rand · 0.016910</span></div>
+  </div>
+  <p class="note">The commercial rate is 2.41 times the residential rate. The increase can reach about 3 times for lower-value homes that also lose a larger residential reduction. These are 2026/27 rates; the City has not yet set 2027/28 rates.</p>
+ </div>
+ <button class="btn" data-go="strategy">Test a 31+ night plan →</button>
+ <button class="btn secondary" data-go="planner">Open the quiet-months planner →</button>
+ <div class="foot" style="margin-top:14px"></div>
+</section>
+
+<section class="screen" id="screen-strategy" role="tabpanel" aria-labelledby="tab-strategy">
+ <div class="eyebrow">Calendar simulator</div>
+ <h1>31+ night strategy</h1>
+ <p class="sub">Keep peak short stays, and use direct 31+ night stays for part of the year.</p>
+ <div class="villa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10M10 20v-6h4v6"/></svg><span class="villa-name">Example Camps Bay 6-Bed Villa — R28m valuation</span></div>
+ <div class="hero">
+  <div class="hero-top"><span class="hero-label" id="saveLabel">Net annual cash saved</span><span class="badge gold" id="planBadge"></span></div>
+  <div class="hero-value" id="saveValue"></div>
+  <p id="saveText"></p>
+ </div>
+
+ <div class="card">
+  <h2>Build the letting plan</h2>
+  <div class="segment" role="group" aria-label="Splitting method" style="margin:0 0 16px">
+   <button type="button" data-mode="calendar" aria-pressed="true">Split by calendar</button>
+   <button type="button" data-mode="bedrooms" aria-pressed="false">Split by bedrooms</button>
+  </div>
+  <div class="inline-field">
+   <span class="lab" id="bedsLabel">Total bedrooms</span>
+   <div class="stepper" role="group" aria-labelledby="bedsLabel"><button type="button" id="bedsMinus" aria-label="Remove a bedroom">−</button><output id="bedsOut">6</output><button type="button" id="bedsPlus" aria-label="Add a bedroom">+</button></div>
+  </div>
+  <div class="field" id="f-shortBeds"><div class="field-head"><label for="shortBeds">Bedrooms offered for short stays</label><output class="output" id="shortBeds-out" for="shortBeds"></output></div><input type="range" id="shortBeds" data-key="shortBeds" min="0" max="6" step="1"></div>
+  <div class="field" id="f-shortDays"><div class="field-head"><label for="shortDays">Days open for short stays</label><output class="output" id="shortDays-out" for="shortDays"></output></div><input type="range" id="shortDays" data-key="shortDays" min="0" max="365" step="1"></div>
+  <div class="field" id="f-longBeds"><div class="field-head"><label for="longBeds">Bedrooms offered for 31+ night stays</label><output class="output" id="longBeds-out" for="longBeds"></output></div><input type="range" id="longBeds" data-key="longBeds" min="0" max="6" step="1"></div>
+  <div class="field" id="f-longBlocks"><div class="field-head"><label for="longBlocks">Direct 31+ night stays</label><output class="output" id="longBlocks-out" for="longBlocks"></output></div><input type="range" id="longBlocks" data-key="longBlocks" min="0" max="11" step="1"></div>
+  <div class="stack" aria-hidden="true"><i id="barShort" style="background:#0F2537"></i><i id="barLong" style="background:#C89B3C"></i><i id="barFree" style="background:#e3e7ec"></i></div>
+  <div class="legend"><span><i class="dot" style="background:#0F2537"></i>Short stays</span><span><i class="dot" style="background:#C89B3C"></i>31+ night direct stays</span><span><i class="dot" style="background:#d5dce1"></i>Owner use / closed</span></div>
+  <p class="note" id="modeNote"></p>
+  <div class="meter"><i id="planMeter"></i></div>
+  <div class="inline-field"><span class="lab">Short-term share of bedroom-nights</span><strong id="planShare"></strong></div>
+  <div class="notice" id="planNotice"></div>
+ </div>
+
+ <div class="card">
+  <h2>Annual comparison</h2>
+  <table class="compare">
+   <thead><tr><th scope="col">Per year</th><th scope="col">Status Quo<br>Commercial Rates + Full OTA</th><th scope="col" id="planCol">Balanced<br>&lt;50% / 31+ Night Plan</th></tr></thead>
+   <tbody id="compareBody"></tbody>
+  </table>
+  <p class="note" id="compareNote"></p>
+ </div>
+
+ <div class="card">
+  <h2>Booking assumptions</h2>
+  <div class="field" id="f-shortOcc"><div class="field-head"><label for="shortOcc">Short-stay occupancy of open days</label><output class="output" id="shortOcc-out" for="shortOcc"></output></div><input type="range" id="shortOcc" data-key="shortOcc" min="0" max="100" step="5"></div>
+  <div class="field"><div class="field-head"><label for="peak2">Peak nightly rate, whole villa</label><div class="money compact "><span>R</span><input id="peak2" data-money="peak" type="text" inputmode="numeric" autocomplete="off"></div></div></div>
+  <div class="field"><div class="field-head"><label for="longRent">Direct rent per 31 nights, whole villa</label><div class="money compact "><span>R</span><input id="longRent" data-money="longRent" type="text" inputmode="numeric" autocomplete="off"></div></div></div>
+  <div class="field" id="f-ota2"><div class="field-head"><label for="ota2">OTA commission</label><output class="output" id="ota2-out" for="ota2"></output></div><input type="range" id="ota2" data-key="ota" min="15" max="18" step="0.5"></div>
+  <details>
+   <summary>More assumptions</summary>
+   <div class="inner">
+    <div class="field" id="f-baseBooked"><div class="field-head"><label for="baseBooked">Current booked nights per year</label><output class="output" id="baseBooked-out" for="baseBooked"></output></div><input type="range" id="baseBooked" data-key="baseBooked" min="0" max="365" step="1"></div>
+    <div class="field" id="f-directFee"><div class="field-head"><label for="directFee">Direct booking and payment costs</label><output class="output" id="directFee-out" for="directFee"></output></div><input type="range" id="directFee" data-key="directFee" min="0" max="10" step="0.5"></div>
+    <div class="field"><div class="field-head"><label for="longCost">Variable cost per long-stay night</label><div class="money compact "><span>R</span><input id="longCost" data-money="longCost" type="text" inputmode="numeric" autocomplete="off"></div></div></div>
+    <p class="note">Variable costs are for the whole villa and are reduced in proportion when only some bedrooms are let. Partial-bedroom revenue is also proportional to the number of bedrooms; actual room prices may differ.</p>
+   </div>
+  </details>
+ </div>
+ <div class="notice" style="margin:0 0 12px"><strong>Confirm with the City before relying on this plan.</strong> The planning by-law treats stays of up to 30 consecutive days as transient guests. The Rates Policy does not itself set a 30-day limit. This model excludes direct 31+ night stays only when those dates are closed on every booking platform. The City measures listed availability, not just booked nights.</div>
+ <button class="btn" data-go="planner">Plan quiet-month close-outs →</button>
+ <button class="btn secondary" data-go="checklist">Open the Jan–Jun checklist →</button>
+ <div class="foot" style="margin-top:14px"></div>
+</section>
+
+<section class="screen" id="screen-planner" role="tabpanel" aria-labelledby="tab-planner">
+ <div class="eyebrow">Last 12 months · close-out planner</div>
+ <h1>Quiet-months planner</h1>
+ <p class="sub">Use last year’s occupancy to close quiet short-stay months, or replace them with 31+ night stays.</p>
+ <div class="villa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10M10 20v-6h4v6"/></svg><span id="plannerVillaLabel">Example Camps Bay Villa (Last 12 Months)</span></div>
+ <div class="hero">
+  <div class="hero-top"><span class="hero-label">STL Days Open</span><span class="status-pill bad" id="plannerStatus">Above 183</span></div>
+  <div class="hero-value" id="plannerDaysOpen">365<small> / 365</small></div>
+  <p id="plannerHeroText"></p>
+ </div>
+ <div class="kpis">
+  <div class="kpi" id="kpiStlDays"><div class="label">STL Days Open (out of 365)</div><div class="value" id="pStlDays"></div><div class="hint" id="pStlDaysHint"></div></div>
+  <div class="kpi"><div class="label">Lost Quiet-Month STL Revenue (R)</div><div class="value" id="pLostRev"></div><div class="hint">Occupied nights × ADR in months no longer on STL</div></div>
+  <div class="kpi"><div class="label">Rates + OTA Commission Saved (R)</div><div class="value" id="pSaved"></div><div class="hint" id="pSavedHint"></div></div>
+  <div class="kpi"><div class="label">31+ Night Replacement Income (R)</div><div class="value" id="pLongInc"></div><div class="hint">Sum of edited monthly long-stay rents</div></div>
+  <div class="kpi"><div class="label">Net Annual Cash Impact (R)</div><div class="value" id="pNet"></div><div class="hint">Replacement income + savings − lost STL revenue</div></div>
+ </div>
+ <div class="card">
+  <h2>Example Camps Bay Villa (Last 12 Months)</h2>
+  <p class="note">Pre-filled seasonality for a Camps Bay villa: high summer peak Dec–Mar, shoulder Apr and Sep–Nov, quiet winter May–Aug. Edit occupied nights and average daily rate for each month.</p>
+  <button class="btn gold" id="autoCloseBtn" style="margin-top:12px">Auto-Close Quietest Months</button>
+  <p class="note" id="autoCloseNote">Ranks months by lowest revenue per available day and closes just enough quiet months to bring annual STL availability below 183 days. The &lt;50% / 183-day rule applies to primary residences. City treatment of 31+ night stays still requires confirmation.</p>
+ </div>
+ <div id="plannerMonths"></div>
+ <div class="notice" id="plannerNotice"></div>
+ <div class="foot" style="margin-top:14px"></div>
+</section>
+
+<section class="screen" id="screen-checklist" role="tabpanel" aria-labelledby="tab-checklist">
+ <div class="eyebrow">January – June 2027</div>
+ <h1>Ready for 1 July</h1>
+ <p class="sub">Six months to prepare. Tap each task when it is done.</p>
+ <div class="villa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10M10 20v-6h4v6"/></svg><span class="villa-name">Example Camps Bay 6-Bed Villa — R28m valuation</span></div>
+ <div class="hero">
+  <div class="hero-top"><span class="hero-label">Preparation progress</span><span class="badge gold" id="checkCount"></span></div>
+  <div class="hero-value" id="checkPercent">0%</div>
+  <div class="progress" role="progressbar" aria-label="Checklist completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="checkProgress"><i id="checkBar"></i></div>
+  <p style="margin-top:10px">Saved on this device. No information is sent anywhere.</p>
+ </div>
+ <div id="checkList"></div>
+ <div class="foot"><p>This monthly schedule is a suggested preparation plan, not a set of City deadlines. The Short-Term Letting By-Law was published as a draft; check the final by-law and the City's registration notice. Category changes start from 1 July 2027 and may be backdated to the date the threshold was exceeded.</p></div>
+</section>
+
+<section class="screen" id="screen-agency" role="tabpanel" aria-labelledby="tab-agency">
+ <div class="eyebrow">For villa-management agencies</div>
+ <h1>Agency portfolio</h1>
+ <p class="sub">See the rates exposure across the villas you manage.</p>
+ <div class="villa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10M10 20v-6h4v6"/></svg><span class="villa-name">Example Camps Bay 6-Bed Villa — R28m valuation</span></div>
+ <div class="card">
+  <h2>Agency Portfolio Rollup</h2>
+  <div class="field" id="f-villas"><div class="field-head"><label for="villas">Villas under management</label><output class="output" id="villas-out" for="villas"></output></div><input type="range" id="villas" data-key="villas" min="5" max="60" step="1"><div class="ticks"><span>5 villas</span><span>60 villas</span></div></div>
+  <div class="field" id="f-exposed"><div class="field-head"><label for="exposed">Villas expected to move to commercial rates</label><output class="output" id="exposed-out" for="exposed"></output></div><input type="range" id="exposed" data-key="exposed" min="0" max="100" step="5"></div>
+  <p class="note">Every villa is modelled on the valuation entered on the Rates screen. Adjust the percentage to reflect your own book.</p>
+ </div>
+ <div class="hero">
+  <div class="hero-top"><span class="hero-label">Extra annual rates across the portfolio</span><span class="badge gold" id="agencyBadge"></span></div>
+  <div class="hero-value" id="agencyShock"></div>
+  <p id="agencyText"></p>
+ </div>
+ <div class="card">
+  <div class="line"><span>Current residential rates / year</span><strong id="aCurrent"></strong></div>
+  <div class="line"><span>Projected rates from July 2027 / year</span><strong id="aProjected"></strong></div>
+  <div class="line"><span>Extra rates per affected villa / year</span><strong id="aPerVilla"></strong></div>
+ </div>
+ <div class="card">
+  <h2>Owner retention and management fees</h2>
+  <div class="field" id="f-agencyFee"><div class="field-head"><label for="agencyFee">Assumed agency management fee</label><output class="output" id="agencyFee-out" for="agencyFee"></output></div><input type="range" id="agencyFee" data-key="agencyFee" min="5" max="30" step="1"></div>
+  <div class="line"><span>Estimated agency fees / year</span><strong id="aFees"></strong></div>
+  <div class="line"><span>Annual agency fee from one villa</span><strong id="aOneFee"></strong></div>
+  <p class="note">Owners facing a higher rates bill may cut availability, change managers or stop letting. Giving each owner a clear calculation and a letting plan helps the agency answer those questions and keep the management contract. Retention is not guaranteed.</p>
+ </div>
+ <div class="card">
+  <h2>Work with Thornbird</h2>
+  <div class="offer"><h3>Rates &amp; Margin Stress-Test</h3><div class="price">R12,500–R22,500 <small>once-off</small></div><p class="note">Review the villa's rates bill, valuation and booking income. Compare commercial rates with a short-stay and 31+ night plan.</p></div>
+  <div class="offer"><h3>STR Cash &amp; Rates Radar</h3><div class="price">R2,500–R4,500 <small>/ month</small></div><p class="note">Monthly tracking of available nights, booking commissions, rates and cash flow, with a report for the owner.</p></div>
+  <div class="offer"><div class="line"><span>Stress-test as % of one villa's extra annual rates</span><strong id="feeRatio"></strong></div><div class="line"><span>Radar, 12 months, one villa</span><strong>R30,000–R54,000</strong></div></div>
+  <p class="note">Indicative fees per villa. An agency can refer individual owners or offer the service under its own brand; agree portfolio pricing before starting.</p>
+ </div>
+ <button class="btn gold" id="summaryBtn" style="margin-bottom:12px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2"/><path d="M6 14h12v7H6z"/></svg>Print / Share Summary</button>
+ <div class="card contact">
+  <div class="avatar">AF</div>
+  <div class="eyebrow">Your local contact</div>
+  <h2>Adrian Funkey · Thornbird</h2>
+  <p>Thornbird (Camps Bay, Cape Town)</p>
+  <a class="btn gold" href="mailto:adrian@thornbird97.com?subject=Cape%20Town%20STR%20rates%20demo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>adrian@thornbird97.com</a>
+ </div>
+ <button class="btn secondary" id="resetBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>Reset Demo</button>
+ <div class="foot" style="margin-top:14px"></div>
+</section>
+</main>
+<nav role="tablist" aria-label="App screens">
+ <button role="tab" id="tab-rates" data-tab="rates" aria-controls="screen-rates" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Rates</span></button>
+ <button role="tab" id="tab-strategy" data-tab="strategy" aria-controls="screen-strategy" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18M8 15h3"/></svg><span>31+ Nights</span></button>
+ <button role="tab" id="tab-planner" data-tab="planner" aria-controls="screen-planner" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V9M9 19V5M14 19v-6M20 19H3"/><path d="M16 8h5v5"/></svg><span>Planner</span></button>
+ <button role="tab" id="tab-checklist" data-tab="checklist" aria-controls="screen-checklist" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8 12 3 3 5-6"/></svg><span>Checklist</span></button>
+ <button role="tab" id="tab-agency" data-tab="agency" aria-controls="screen-agency" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V5h10v16M15 10h4v11M8 9h4M8 13h4M8 17h4"/></svg><span>Agency</span></button>
+</nav>
+
+<div class="modal" id="summaryModal" hidden role="dialog" aria-modal="true" aria-labelledby="summaryTitle">
+ <div class="sheet">
+  <div class="sheet-head"><h2 id="summaryTitle">Villa summary</h2><button class="close" data-close aria-label="Close summary">×</button></div>
+  <div class="summary" id="summaryContent"></div>
+  <div class="summary-actions">
+   <div class="btn-row"><button class="btn" id="printBtn">Print / Save PDF</button><button class="btn gold" id="shareBtn">Share summary</button></div>
+   <button class="btn secondary" id="copyBtn">Copy summary text</button>
+   <textarea id="copyFallback" aria-label="Summary text to copy" hidden readonly></textarea>
+  </div>
+ </div>
+</div>
+<div class="modal" id="resetModal" hidden role="dialog" aria-modal="true" aria-labelledby="resetTitle">
+ <div class="sheet">
+  <div class="sheet-head"><h2 id="resetTitle">Reset this demo?</h2><button class="close" data-close aria-label="Cancel reset">×</button></div>
+  <p class="sub" style="margin-bottom:18px">All saved scenarios, inputs and checklist ticks will return to the original example.</p>
+  <button class="btn" id="confirmReset">Reset Demo</button>
+  <button class="btn secondary" data-close>Cancel</button>
+ </div>
+</div>
+<div class="modal" id="scenarioModal" hidden role="dialog" aria-modal="true" aria-labelledby="scenarioModalTitle">
+ <div class="sheet">
+  <div class="sheet-head"><h2 id="scenarioModalTitle">New scenario</h2><button class="close" data-close aria-label="Cancel scenario edit">×</button></div>
+  <div class="field">
+   <div class="field-head"><label for="scenarioNameInput">Scenario name</label></div>
+   <div class="money"><input id="scenarioNameInput" type="text" maxlength="60" autocomplete="off" placeholder="e.g. Coffee meeting villa"></div>
+  </div>
+  <p class="note" id="scenarioModalNote">Saved on this device only. No information is sent anywhere.</p>
+  <button class="btn" id="scenarioModalSave">Save scenario</button>
+  <button class="btn secondary" data-close>Cancel</button>
+ </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</div>
+<div class="print-only summary" id="printContent"></div>
+
+<script>
+(function(){
+"use strict";
+const RES=0.007010, COM=0.016910, KEY="thornbird-cpt-str-demo-v1", BOOK="thornbird-cpt-str-scenarios-v1";
+const EXAMPLE_NAME="Example Camps Bay 6-Bed";
+const defaults={
+ valuation:28000000,type:"primary",days:300,revenue:2400000,
+ peak:16000,ota:16,shortCost:1200,
+ mode:"calendar",beds:6,shortBeds:6,shortDays:120,longBeds:6,longBlocks:4,
+ shortOcc:75,longRent:180000,baseBooked:180,directFee:2,longCost:400,
+ villas:20,exposed:100,agencyFee:15
+};
+const PLANNER_MONTHS=[
+ {m:"Jan",days:31,season:"peak",nights:28,adr:20000},
+ {m:"Feb",days:28,season:"peak",nights:24,adr:18000},
+ {m:"Mar",days:31,season:"peak",nights:22,adr:16000},
+ {m:"Apr",days:30,season:"shoulder",nights:16,adr:12000},
+ {m:"May",days:31,season:"quiet",nights:8,adr:8000},
+ {m:"Jun",days:30,season:"quiet",nights:6,adr:7500},
+ {m:"Jul",days:31,season:"quiet",nights:7,adr:7500},
+ {m:"Aug",days:31,season:"quiet",nights:8,adr:8000},
+ {m:"Sep",days:30,season:"shoulder",nights:14,adr:11000},
+ {m:"Oct",days:31,season:"shoulder",nights:16,adr:12000},
+ {m:"Nov",days:30,season:"shoulder",nights:18,adr:13000},
+ {m:"Dec",days:31,season:"peak",nights:26,adr:18000}
+];
+const SEASON_LABEL={peak:"Peak · Dec–Mar",shoulder:"Shoulder",quiet:"Quiet · May–Aug"};
+const months=[
+ {m:"Jan",title:"Municipal STR registration",items:[
+  ["List every property and listing","Collect the erf number, municipal account, bedroom count and all Airbnb, Booking.com and other listing links."],
+  ["Prepare for City registration","Check the final by-law and registration notice. Once registration opens, register each property and display its City number on every listing."]
+ ]},
+ {m:"Feb",title:"Zoning & title-deed check",items:[
+  ["Check zoning and title deed","Review approved land use, title conditions and any consent needed for guest accommodation."],
+  ["Check estate and building rules","Confirm body corporate or homeowners' association rules. Keep proof if the villa is the owner's primary residence. Gather rental records before the 28 February tax year-end."]
+ ]},
+ {m:"Mar",title:"Municipal valuation review",items:[
+  ["Check the municipal valuation","Compare the City valuation roll and latest rates bill with the property's details and current rates category."],
+  ["Prepare evidence for an objection","Gather comparable values and approved plans. Note the objection deadline on any valuation notice; an objection does not put payment on hold."]
+ ]},
+ {m:"Apr",title:"OTA calendar & 31+ night split",items:[
+  ["Count available bedroom-nights","Export every channel calendar and calculate availability over a rolling 365 days. Count open dates, including those not yet booked."],
+  ["Set the new letting calendar","Choose peak short-stay dates and 31+ night direct stays. Close long-stay dates on all booking platforms and ask the City to confirm their treatment."]
+ ]},
+ {m:"May",title:"Direct lease template",items:[
+  ["Prepare a written 31+ night agreement","Have an attorney review terms for rent, deposit, utilities, cancellation, house rules and the guest's use of the property."],
+  ["Contact repeat and executive guests","Offer direct longer stays to suitable guests and keep signed agreements with the calendar records."]
+ ]},
+ {m:"Jun",title:"SARS/entity tax & cash-flow review",items:[
+  ["Review tax and ownership records","Check rental income, expenses, VAT and the owner entity's SARS records with your tax adviser. Include any trust deadlines already due."],
+  ["Approve the July cash-flow budget","Set aside cash for the expected rates bill and agree who will watch supplementary valuation notices from 1 July 2027."]
+ ]}
+];
+const $=id=>document.getElementById(id);
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+const num=v=>Math.round(v).toLocaleString("en-US").replace(/,/g," ");
+const money=v=>(v<0?"−":"")+"R"+num(Math.abs(v));
+const pct=(v,d=1)=>(v*100).toFixed(d).replace(/\.0$/,"")+"%";
+const signed=v=>(v>0?"+":"")+money(v);
+let book, state, tab="rates", lastFocus=null, toastTimer=null, scenarioModalMode="new";
+function text(id,v){$(id).textContent=v;}
+function defaultPlanner(){return PLANNER_MONTHS.map(m=>({nights:m.nights,adr:m.adr,mode:"open",longRent:180000}));}
+function fresh(){return {...defaults,checks:{},planner:defaultPlanner()};}
+function uid(){return "s"+Date.now().toString(36)+Math.random().toString(36).slice(2,7);}
+function cleanName(v){return String(v||"").replace(/\s+/g," ").trim().slice(0,60);}
+function cloneState(s){return JSON.parse(JSON.stringify(s));}
+function readState(p){
+ const s=fresh();
+ if(!p||typeof p!=="object")return s;
+ for(const k of Object.keys(defaults)){
+  if(typeof p[k]===typeof defaults[k] && (typeof p[k]!=="number"||Number.isFinite(p[k])))s[k]=p[k];
+ }
+ if(p.checks&&typeof p.checks==="object")s.checks=p.checks;
+ if(!["primary","investment"].includes(s.type))s.type=defaults.type;
+ if(!["calendar","bedrooms"].includes(s.mode))s.mode=defaults.mode;
+ if(Array.isArray(p.planner)&&p.planner.length===12){
+  s.planner=PLANNER_MONTHS.map((m,i)=>{
+   const row=p.planner[i]||{}, out=defaultPlanner()[i];
+   if(Number.isFinite(row.nights))out.nights=clamp(Math.round(row.nights),0,m.days);
+   if(Number.isFinite(row.adr))out.adr=clamp(Math.round(row.adr),0,200000);
+   if(["open","close","long"].includes(row.mode))out.mode=row.mode;
+   if(Number.isFinite(row.longRent))out.longRent=clamp(Math.round(row.longRent),0,2000000);
+   return out;
+  });
+ }
+ return s;
+}
+function exampleBook(){return {activeId:"example",scenarios:[{id:"example",name:EXAMPLE_NAME,state:fresh()}]};}
+function loadBook(){
+ try{
+  const raw=localStorage.getItem(BOOK);
+  if(raw){
+   const p=JSON.parse(raw);
+   if(p&&Array.isArray(p.scenarios)&&p.scenarios.length){
+    const scenarios=p.scenarios.map((sc,i)=>({
+     id:typeof sc.id==="string"&&sc.id?sc.id:("s"+i),
+     name:cleanName(sc.name)||("Scenario "+(i+1)),
+     state:readState(sc.state)
+    }));
+    const activeId=scenarios.some(sc=>sc.id===p.activeId)?p.activeId:scenarios[0].id;
+    return {activeId,scenarios};
+   }
+  }
+  const legacy=localStorage.getItem(KEY);
+  if(legacy){
+   const b=exampleBook();
+   b.scenarios[0].state=readState(JSON.parse(legacy));
+   return b;
+  }
+ }catch(e){}
+ return exampleBook();
+}
+function activeScenario(){return book.scenarios.find(sc=>sc.id===book.activeId)||book.scenarios[0];}
+function activeState(){return activeScenario().state;}
+book=loadBook();
+state=activeState();
+function save(){
+ try{
+  activeScenario().state=state;
+  localStorage.setItem(BOOK,JSON.stringify(book));
+  localStorage.setItem(KEY,JSON.stringify(state));
+ }catch(e){}
+}
+function limits(k){
+ const fixed={
+ valuation:[8000000,60000000],days:[0,365],revenue:[0,100000000],peak:[0,200000],ota:[15,18],shortCost:[0,200000],
+ beds:[1,12],shortDays:[0,365],shortOcc:[0,100],longRent:[0,2000000],baseBooked:[0,365],directFee:[0,10],longCost:[0,200000],
+ villas:[5,60],exposed:[0,100],agencyFee:[5,30]
+ };
+ if(k==="shortBeds")return [0,state.beds];
+ if(k==="longBeds")return [0,state.beds];
+ if(k==="longBlocks")return [0,state.mode==="calendar"?Math.floor((365-state.shortDays)/31):11];
+ return fixed[k]||[0,100];
+}
+function normalise(){
+ for(const k of Object.keys(defaults)){
+  if(typeof defaults[k]==="number"){const [a,b]=limits(k);state[k]=clamp(state[k],a,b);}
+ }
+}
+function residential(v,type){
+ // R15,000 statutory reduction; additional R605,000 for qualifying primary residences up to R8m.
+ const reduction=15000+(type==="primary"&&v<=8000000?605000:0);
+ return Math.max(0,v-reduction)*RES;
+}
+function calc(){
+ const s=state;
+ const current=residential(s.valuation,s.type);
+ const commercial=s.valuation*COM;
+ const currentShare=s.days/365;
+ const isCommercial=s.days>0&&(s.type==="investment"||currentShare>0.5);
+ const applicable=isCommercial?commercial:current;
+ const shock=Math.max(0,applicable-current);
+ const contribution=s.peak*(1-s.ota/100)-s.shortCost;
+ const nights=shock<=0?0:(contribution>0?Math.ceil(shock/contribution-1e-9):null);
+
+ const longDays=s.longBlocks*31;
+ const longBeds=s.mode==="bedrooms"?Math.min(s.longBeds,s.beds-s.shortBeds):s.longBeds;
+ const capacity=s.beds*365;
+ const shortRN=s.shortBeds*s.shortDays;
+ const longRN=longBeds*longDays;
+ const share=shortRN/capacity;
+ let planCommercial;
+ if(s.type==="primary")planCommercial=share>0.5;
+ else planCommercial=shortRN>0||longRN<capacity;
+ // A non-primary villa is modelled as residential only if the whole property is on long-term leases all year.
+ const planRates=planCommercial?commercial:current;
+
+ const baseBooked=Math.min(s.baseBooked,s.days);
+ const base={
+  short:s.revenue,long:0,ota:s.revenue*s.ota/100,direct:0,
+  costs:baseBooked*s.shortCost,rates:commercial
+ };
+ base.net=base.short-base.ota-base.costs-base.rates;
+ const shortBooked=s.shortDays*s.shortOcc/100;
+ const plan={
+  short:shortBooked*s.peak*s.shortBeds/s.beds,
+  long:s.longBlocks*s.longRent*longBeds/s.beds,
+  ota:0,direct:0,costs:0,rates:planRates,net:0
+ };
+ plan.ota=plan.short*s.ota/100;
+ plan.direct=plan.long*s.directFee/100;
+ plan.costs=shortBooked*s.shortCost*s.shortBeds/s.beds+longDays*s.longCost*longBeds/s.beds;
+ plan.net=plan.short+plan.long-plan.ota-plan.direct-plan.costs-plan.rates;
+
+ const affected=s.villas*s.exposed/100;
+ const fullShock=commercial-current;
+ return {current,commercial,currentShare,isCommercial,applicable,shock,contribution,nights,longDays,longBeds,capacity,shortRN,longRN,share,planCommercial,base,plan,saved:plan.net-base.net,baseBooked,affected,fullShock};
+}
+function plannerCalc(){
+ const s=state,c=calc();
+ let stlDays=0,lost=0,longInc=0;
+ s.planner.forEach((row,i)=>{
+  const days=PLANNER_MONTHS[i].days;
+  const rev=row.nights*row.adr;
+  if(row.mode==="open")stlDays+=days;
+  else{
+   lost+=rev;
+   if(row.mode==="long")longInc+=row.longRent;
+  }
+ });
+ const share=stlDays/365;
+ const plannerCommercial=stlDays>0&&(s.type==="investment"||share>0.5);
+ const ratesSaved=(!plannerCommercial&&c.isCommercial)?(c.commercial-c.current):0;
+ const otaSaved=lost*s.ota/100;
+ const saved=ratesSaved+otaSaved;
+ const net=longInc+saved-lost;
+ let status="bad",statusLabel="Above 183";
+ if(stlDays<183){status="good";statusLabel="Below 183";}
+ else if(stlDays<=200){status="warn";statusLabel="On the 183 line";}
+ return {stlDays,lost,longInc,ratesSaved,otaSaved,saved,net,share,plannerCommercial,status,statusLabel};
+}
+function villaName(){
+ const v=state.valuation/1000000;
+ const vs=Number.isInteger(v)?String(v):v.toFixed(1);
+ return activeScenario().name+" — R"+vs+"m valuation";
+}
+function setBadge(id,label,kind){const e=$(id);e.textContent=label;e.className="badge "+kind;}
+function render(){
+ normalise();
+ const s=state,c=calc();
+ document.querySelectorAll(".villa-name").forEach(e=>e.textContent=villaName());
+ $("plannerVillaLabel").textContent=activeScenario().name===EXAMPLE_NAME?"Example Camps Bay Villa (Last 12 Months)":activeScenario().name+" (Last 12 Months)";
+ renderScenarios();
+ document.querySelectorAll("[data-key]").forEach(e=>{
+  const k=e.dataset.key;
+  let [a,b]=limits(k);
+  let val=s[k];
+  if(k==="longBeds"&&s.mode==="bedrooms"){b=s.beds-s.shortBeds;val=c.longBeds;e.disabled=true;}
+  else e.disabled=false;
+  e.min=a;e.max=b;e.value=val;
+  const p=b>a?(val-a)/(b-a)*100:0;
+  e.style.setProperty("--p",p+"%");
+  let out=String(val);
+  if(k==="days"||k==="shortDays")out=val+" days";
+  if(k==="shortBeds"||k==="longBeds")out=val+" of "+s.beds;
+  if(["ota","shortOcc","directFee","exposed","agencyFee"].includes(k))out=val+"%";
+  if(k==="longBlocks")out=val+" × 31 = "+(val*31)+" nights";
+  if(k==="baseBooked")out=c.baseBooked+" nights";
+  if(k==="villas")out=val+" villas";
+  text(e.id+"-out",out);
+ });
+ document.querySelectorAll("[data-money]").forEach(e=>{
+  if(document.activeElement!==e)e.value=num(s[e.dataset.money]);
+ });
+ $("valuationRange").value=s.valuation;
+ $("valuationRange").style.setProperty("--p",((s.valuation-8000000)/52000000*100)+"%");
+ document.querySelectorAll("[data-type]").forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.type===s.type)));
+ document.querySelectorAll("[data-mode]").forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.mode===s.mode)));
+ text("bedsOut",s.beds);
+ $("bedsMinus").disabled=s.beds<=1;$("bedsPlus").disabled=s.beds>=12;
+
+ setBadge("rateBadge",c.isCommercial?"Commercial from July 2027":"Remains residential",c.isCommercial?"red":"green");
+ $("heroShock").innerHTML=money(c.shock)+"<small> / year</small>";
+ $("heroText").innerHTML=c.isCommercial?'<span class="gold">'+pct(c.shock/c.current)+' increase</span> · '+money(c.shock/12)+' more per month':'This villa stays within the residential rules on the information entered.';
+ text("kCurrent",money(c.current));
+ text("kCurrentHint",money(c.current/12)+" per month");
+ text("kCommercial",money(c.commercial));
+ text("kCommercialHint",c.isCommercial?"Expected if reclassified":"Only if reclassified; not expected here");
+ text("kShock",money(c.shock));
+ text("kShockHint",c.shock>0?"+"+pct(c.shock/c.current)+" on current rates":"0% · no increase expected");
+ text("kNights",c.nights===null?"N/A":String(c.nights)+(c.nights===1?" night":" nights"));
+ text("kNightsHint",c.nights===null?"A peak night leaves no positive cash":c.nights===0?"No extra nights needed":money(c.contribution)+" kept per extra peak night");
+ let dn="The City counts days the villa is listed as available, not only nights booked. This screen assumes the whole villa is offered.";
+ if(s.type==="investment")dn+=" A non-primary villa used for commercial short-term letting is commercial regardless of the 183-day line.";
+ else dn+=" A primary residence becomes commercial above 50% (183 days or more for a whole villa).";
+ text("daysNote",dn);
+
+ // Strategy
+ text("saveLabel",c.saved>=0?"Net annual cash saved":"Net annual cash reduction");
+ $("saveValue").innerHTML=money(Math.abs(c.saved))+"<small> / year</small>";
+ text("saveText",c.saved>=0?"Compared with commercial rates and all bookings through OTAs.":"This plan leaves less cash than the status quo. Adjust the dates, prices or occupancy.");
+ setBadge("planBadge",c.planCommercial?"Commercial rates":"Residential rates",c.planCommercial?"red":"green");
+ $("barShort").style.width=(c.shortRN/c.capacity*100)+"%";
+ $("barLong").style.width=(c.longRN/c.capacity*100)+"%";
+ $("barFree").style.width=Math.max(0,100-(c.shortRN+c.longRN)/c.capacity*100)+"%";
+ $("planMeter").style.width=Math.min(100,c.share*100)+"%";
+ $("planMeter").style.background=c.share>.5?"#ad3d2d":"#176b50";
+ text("planShare",pct(c.share));
+ text("modeNote",s.mode==="calendar"?
+  "Calendar split: short stays and direct long stays use separate dates. "+(365-s.shortDays-c.longDays)+" days remain outside these two periods. Short stays are bookings of fewer than 30 nights.":
+  "Bedroom split: the bedrooms not offered for short stays are reserved for direct 31+ night stays. Both groups can run at the same time. Short stays are under 30 nights.");
+ let notice="",kind="green";
+ if(s.type==="investment"){
+  if(c.planCommercial){notice="This is a non-primary villa. Staying below 50% does not by itself keep it residential. Commercial rates remain in this plan. A fully long-term let property may be treated differently; confirm with the City.";kind="";}
+  else notice="The whole villa is modelled as long-term residential letting for the full year. Confirm residential treatment with the City.";
+ }else if(c.share>.5){notice="Above 50%: this plan would still attract commercial rates. Reduce short-stay bedrooms or available days.";kind="red";}
+ else{
+  notice="At or below 50%: modelled as residential, provided this remains a primary residence and is not a guest house or similar business.";
+  const withLong=(c.shortRN+c.longRN)/c.capacity;
+  if(withLong>.5){notice+=" If the City also counted the 31+ night stays, the share would be "+pct(withLong)+" and rates would be commercial ("+money(c.commercial-c.current)+" more per year).";kind="";}
+ }
+ $("planNotice").textContent=notice;$("planNotice").className="notice "+kind;
+ const b=c.base,p=c.plan;
+ $("planCol").innerHTML=c.share<=.5?"Balanced<br>&lt;50% / 31+ Night Plan":"Your plan<br>Above 50% threshold";
+ const deduct=v=>v===0?money(0):"−"+money(v);
+ const rows=[
+ ["Short-stay revenue",money(b.short),money(p.short)],
+ ["31+ night revenue",money(b.long),money(p.long)],
+ ["OTA commission",deduct(b.ota),deduct(p.ota)],
+ ["Direct booking costs",deduct(b.direct),deduct(p.direct)],
+ ["Variable stay costs",deduct(b.costs),deduct(p.costs)],
+ ["Property rates",deduct(b.rates),deduct(p.rates)],
+ ["Net annual cash",money(b.net),money(p.net)]
+ ];
+ $("compareBody").innerHTML=rows.map(r=>"<tr><td>"+r[0]+"</td><td>"+r[1]+"</td><td>"+r[2]+"</td></tr>").join("");
+ text("compareNote","Illustrative annual cash before income tax, agency management fees, utilities and fixed running costs. Status quo assumes the villa is reclassified as commercial and every booking pays OTA commission."+(!c.isCommercial?" On the Rates screen, this villa currently remains residential, so compare carefully before changing its letting.":"")+(s.baseBooked>s.days?" Current booked nights are capped at the "+s.days+" days available.":""));
+
+ // Checklist
+ const total=months.reduce((n,m)=>n+m.items.length,0);
+ const done=Object.keys(s.checks).filter(k=>s.checks[k]).length;
+ const progress=Math.round(done/total*100);
+ text("checkCount",done+" of "+total+" done");
+ text("checkPercent",progress+"%");
+ $("checkBar").style.width=progress+"%";
+ $("checkProgress").setAttribute("aria-valuenow",String(progress));
+ document.querySelectorAll("[data-check]").forEach(e=>e.setAttribute("aria-checked",String(!!s.checks[e.dataset.check])));
+ months.forEach((m,i)=>{
+  const n=m.items.filter((_,j)=>s.checks[i+"-"+j]).length;
+  text("month-"+i,n+"/"+m.items.length);
+ });
+
+ // Agency
+ text("agencyBadge",s.villas+" villas","gold");
+ $("agencyShock").innerHTML=money(c.affected*c.fullShock)+"<small> / year</small>";
+ text("agencyText",(Number.isInteger(c.affected)?c.affected:c.affected.toFixed(1))+" of "+s.villas+" villas move to commercial rates · "+money(c.affected*c.fullShock/12)+" per month");
+ text("aCurrent",money(s.villas*c.current));
+ text("aProjected",money(s.villas*c.current+c.affected*c.fullShock));
+ text("aPerVilla",money(c.fullShock));
+ text("aFees",money(s.villas*s.revenue*s.agencyFee/100));
+ text("aOneFee",money(s.revenue*s.agencyFee/100));
+ text("feeRatio",c.fullShock>0?pct(12500/c.fullShock)+"–"+pct(22500/c.fullShock):"N/A");
+
+ // Planner
+ const pc=plannerCalc();
+ $("plannerDaysOpen").innerHTML=pc.stlDays+"<small> / 365</small>";
+ $("plannerStatus").textContent=pc.statusLabel;
+ $("plannerStatus").className="status-pill "+pc.status;
+ text("plannerHeroText",pc.stlDays<183?
+  (s.type==="primary"?"Below the 183-day / 50% line modelled for a primary residence.":"STL availability is below 183 days. A non-primary villa can still be commercial; confirm with the City."):
+  "At or above 183 days. Close quiet months or switch them to 31+ night stays to get below the line.");
+ $("kpiStlDays").className="kpi "+(pc.status==="good"?"good":pc.status==="warn"?"warn":"bad");
+ text("pStlDays",pc.stlDays+" / 365");
+ text("pStlDaysHint",pc.stlDays<183?"Below the 183-day line":pc.stlDays===183?"On the 183-day line":(pc.stlDays-183)+" days above the 183-day line");
+ text("pLostRev",money(pc.lost));
+ text("pSaved",money(pc.saved));
+ text("pSavedHint","Rates "+money(pc.ratesSaved)+" · OTA "+money(pc.otaSaved));
+ text("pLongInc",money(pc.longInc));
+ text("pNet",(pc.net>0?"+":"")+money(pc.net));
+ s.planner.forEach((row,i)=>{
+  const nights=$("pn-"+i), adr=$("pa-"+i), rent=$("pl-"+i);
+  if(nights&&document.activeElement!==nights)nights.value=String(row.nights);
+  if(adr&&document.activeElement!==adr)adr.value=num(row.adr);
+  if(rent&&document.activeElement!==rent)rent.value=num(row.longRent);
+  document.querySelectorAll('[data-pmode="'+i+'"]').forEach(btn=>btn.setAttribute("aria-pressed",String(btn.dataset.mode===row.mode)));
+  const longWrap=$("plong-"+i); if(longWrap)longWrap.hidden=row.mode!=="long";
+  const rev=$("pr-"+i); if(rev)rev.textContent=money(row.nights*row.adr)+" · "+money(PLANNER_MONTHS[i].days?row.nights*row.adr/PLANNER_MONTHS[i].days:0)+"/day";
+ });
+ let pNotice="Open months count every calendar day as STL availability, including unbooked nights. Close STL removes those days from availability. 31+ night stays sit above the City's 30-day short-term threshold, but City treatment still requires confirmation.";
+ if(s.type==="investment")pNotice+=" This villa is marked non-primary, so the 183-day rule does not by itself restore residential rates.";
+ else if(pc.stlDays<183)pNotice+=" This primary-residence plan is modelled as residential while STL days stay below 183.";
+ $("plannerNotice").textContent=pNotice;
+ $("plannerNotice").className="notice "+(pc.status==="good"&&s.type==="primary"?"green":pc.status==="bad"?"red":"");
+
+ if(!$("summaryModal").hidden)fillSummary();
+ save();
+}
+function renderScenarios(){
+ const sel=$("scenarioSelect");
+ const current=sel.value;
+ sel.innerHTML=book.scenarios.map(sc=>'<option value="'+sc.id+'">'+sc.name.replace(/[&<>"]/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[ch]))+'</option>').join("");
+ sel.value=book.activeId;
+ $("scenarioDelete").disabled=book.scenarios.length<2;
+ if(current&&sel.value!==book.activeId)sel.value=book.activeId;
+}
+function summaryHTML(){
+ const s=state,c=calc(),pc=plannerCalc();
+ const line=(a,b)=>'<div class="line"><span>'+a+'</span><strong>'+b+'</strong></div>';
+ const done=Object.values(s.checks).filter(Boolean).length;
+ const closed=s.planner.map((row,i)=>row.mode==="open"?null:PLANNER_MONTHS[i].m+" · "+(row.mode==="close"?"Close STL":"31+ night stay")).filter(Boolean);
+ return '<div class="eyebrow">Thornbird · Illustrative example</div><h3>'+villaName()+'</h3>'+
+ line("Saved scenario",activeScenario().name)+
+ line("Property type",s.type==="primary"?"Primary residence":"Non-primary / investment")+
+ line("Current short-term availability",s.days+" days / year")+
+ line("Current residential rates / year",money(c.current))+
+ line("Commercial rates / year",money(c.commercial))+
+ line("Expected rates from 1 July 2027",money(c.applicable))+
+ line("Annual cash shock",money(c.shock)+" ("+pct(c.current?c.shock/c.current:0)+")")+
+ line("Extra peak nights to break even",c.nights===null?"N/A":String(c.nights))+
+ '<h3>31+ night strategy</h3>'+
+ line("Short-term plan",s.shortBeds+" bedrooms × "+s.shortDays+" days ("+pct(c.share)+")")+
+ line("Direct long-stay plan",c.longBeds+" bedrooms × "+c.longDays+" nights")+
+ line("Status quo net annual cash",money(c.base.net))+
+ line("Planned net annual cash",money(c.plan.net))+
+ line(c.saved>=0?"Net annual cash saved":"Net annual cash reduction",money(Math.abs(c.saved)))+
+ '<h3>Quiet-months planner</h3>'+
+ line("STL days open",pc.stlDays+" / 365")+
+ line("183-day status",pc.statusLabel)+
+ line("Lost quiet-month STL revenue",money(pc.lost))+
+ line("Rates + OTA commission saved",money(pc.saved))+
+ line("31+ night replacement income",money(pc.longInc))+
+ line("Net annual cash impact",money(pc.net))+
+ line("Months taken off STL",closed.length?closed.join("; "):"None")+
+ '<h3>Agency portfolio</h3>'+
+ line("Villas under management",String(s.villas))+
+ line("Villas expected to become commercial",s.exposed+"%")+
+ line("Extra portfolio rates / year",money(c.affected*c.fullShock))+
+ line("Checklist completed",done+" of 12")+
+ '<p class="note">City of Cape Town 2026/27 rates: residential 0.007010; business and commercial 0.016910. July 2027 figures use these rates as an illustration. Booking figures are assumptions. Confirm classification and the treatment of 31+ night stays with the City.</p>'+
+ '<p class="note">Adrian Funkey · Thornbird (Camps Bay, Cape Town)<br>adrian@thornbird97.com</p>';
+}
+function summaryText(){
+ const temp=document.createElement("div");temp.innerHTML=summaryHTML();
+ return Array.from(temp.children).map(e=>{
+  if(e.classList.contains("line"))return e.children[0].textContent+": "+e.children[1].textContent;
+  return e.textContent;
+ }).join("\n");
+}
+function fillSummary(){const h=summaryHTML();$("summaryContent").innerHTML=h;$("printContent").innerHTML=h;}
+function toast(msg){const t=$("toast");t.textContent=msg;t.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.hidden=true,2600);}
+function openModal(id){lastFocus=document.activeElement;$(id).hidden=false;$(id).querySelector("button").focus();}
+function closeModals(){document.querySelectorAll(".modal").forEach(m=>m.hidden=true);if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+function go(name){
+ tab=name;
+ document.querySelectorAll(".screen").forEach(e=>e.classList.toggle("active",e.id==="screen-"+name));
+ document.querySelectorAll("[data-tab]").forEach(e=>{const on=e.dataset.tab===name;e.setAttribute("aria-selected",String(on));e.tabIndex=on?0:-1;});
+ $("main").scrollTop=0;
+}
+function parse(v){return Number(String(v).replace(/[^0-9.]/g,""));}
+
+// Build checklist once so keyboard focus remains on the tapped control.
+$("checkList").innerHTML=months.map((m,i)=>'<div class="card month"><div class="month-head"><div class="month-date"><b>'+m.m+'</b><small>2027</small></div><h2>'+m.title+'</h2><span class="month-count" id="month-'+i+'"></span></div>'+
+ m.items.map((it,j)=>'<button type="button" class="check" role="checkbox" aria-checked="false" data-check="'+i+'-'+j+'"><span class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span><span><strong>'+it[0]+'</strong><span class="desc">'+it[1]+'</span></span></button>').join("")+'</div>').join("");
+
+$("plannerMonths").innerHTML=PLANNER_MONTHS.map((m,i)=>'<div class="card plan-month"><div class="plan-month-top"><h2>'+m.m+' · '+m.days+' days</h2><span class="season '+m.season+'">'+SEASON_LABEL[m.season]+'</span></div><div class="plan-fields"><div><label for="pn-'+i+'">Occupied nights</label><input id="pn-'+i+'" data-pn="'+i+'" type="text" inputmode="numeric" autocomplete="off"></div><div><label for="pa-'+i+'">Average daily rate (R)</label><input id="pa-'+i+'" data-pa="'+i+'" type="text" inputmode="numeric" autocomplete="off"></div></div><p class="note" id="pr-'+i+'"></p><div class="mode3" role="group" aria-label="'+m.m+' letting mode"><button type="button" data-pmode="'+i+'" data-mode="open">Open (STL)</button><button type="button" data-pmode="'+i+'" data-mode="close">Close STL</button><button type="button" data-pmode="'+i+'" data-mode="long">31+ Night Stay</button></div><div class="plan-long" id="plong-'+i+'" hidden><div class="field-head"><label for="pl-'+i+'">Monthly 31+ night rent</label></div><div class="money"><span>R</span><input id="pl-'+i+'" data-pl="'+i+'" type="text" inputmode="numeric" autocomplete="off"></div></div></div>').join("");
+
+const footer='<p><strong>Tariff source:</strong> City of Cape Town, <a href="https://www.capetown.gov.za/media/zzulpmqh/budget-2026-27-advert-eng.pdf" target="_blank" rel="noopener noreferrer">Approved Budget 2026/27 and tariffs notice</a>, property rates items 1.1–1.2; Budget 2026/27 (June 2026), Annexure 2, Property (Tax) Rates. Residential R0.007010; business and commercial R0.016910 per rand of value.</p>'+
+ '<p>Residential calculation deducts R15,000. For a qualifying primary residence valued at R8,000,000, an additional R605,000 reduction is applied. Other rebates, special rating area charges and municipal services are excluded. Commercial calculation uses the full valuation.</p>'+
+ '<p><strong>Policy:</strong> <a href="https://capetown.gov.za/media/5xnj5o50/rates-policy.pdf" target="_blank" rel="noopener noreferrer">City Rates Policy 2026/27</a> and <a href="https://www.capetown.gov.za/media/rzafr043/cct-short-term-letting-faqs.pdf" target="_blank" rel="noopener noreferrer">City short-term letting FAQs</a>. Guest houses, B&amp;Bs and similar establishments are commercial. This is an illustrative demo, not a tax, legal or municipal determination. All villa and booking figures are examples.</p>'+
+ '<p><strong>Sources:</strong> Mayor Geordin Hill-Lewis, 4 August 2026 Memorandum to Cape Town Residents &amp; Ratepayers; Mayor Geordin Hill-Lewis, Daily Maverick, October 2025.</p>';
+document.querySelectorAll(".foot").forEach((e,i,arr)=>{if(!e.innerHTML.trim())e.innerHTML=footer;});
+
+document.querySelectorAll("[data-tab]").forEach(e=>e.addEventListener("click",()=>go(e.dataset.tab)));
+document.querySelectorAll("[data-go]").forEach(e=>e.addEventListener("click",()=>go(e.dataset.go)));
+document.querySelector("nav").addEventListener("keydown",e=>{
+ if(!["ArrowLeft","ArrowRight","Home","End"].includes(e.key))return;
+ const tabs=Array.from(document.querySelectorAll("[data-tab]"));let i=tabs.findIndex(t=>t.dataset.tab===tab);
+ if(e.key==="ArrowRight")i=(i+1)%tabs.length;
+ if(e.key==="ArrowLeft")i=(i+tabs.length-1)%tabs.length;
+ if(e.key==="Home")i=0;if(e.key==="End")i=tabs.length-1;
+ e.preventDefault();go(tabs[i].dataset.tab);tabs[i].focus();
+});
+document.querySelectorAll("[data-key]").forEach(e=>e.addEventListener("input",()=>{
+ const k=e.dataset.key;state[k]=Number(e.value);
+ 
+ render();
+}));
+$("valuationRange").addEventListener("input",e=>{state.valuation=Number(e.target.value);render();});
+document.querySelectorAll("[data-money]").forEach(e=>{
+ e.addEventListener("input",()=>{
+  if(e.value.trim()==="")return;
+  const v=parse(e.value),k=e.dataset.money,[a,b]=limits(k);
+  if(Number.isFinite(v)&&v>=a&&v<=b){state[k]=v;render();}
+ });
+ e.addEventListener("change",()=>{
+  const k=e.dataset.money,[a,b]=limits(k);let v=parse(e.value);
+  if(e.value.trim()===""||!Number.isFinite(v))v=state[k];
+  const bounded=clamp(v,a,b);
+  if(bounded!==v)toast("Enter a value from "+money(a)+" to "+money(b)+".");
+  state[k]=bounded;e.value=num(bounded);render();
+ });
+ e.addEventListener("blur",()=>{e.value=num(state[e.dataset.money]);});
+});
+document.querySelectorAll("[data-type]").forEach(e=>e.addEventListener("click",()=>{state.type=e.dataset.type;render();}));
+document.querySelectorAll("[data-mode]").forEach(e=>e.addEventListener("click",()=>{
+ const mode=e.dataset.mode;if(mode===state.mode)return;
+ state.mode=mode;
+ if(mode==="bedrooms"){
+  state.shortBeds=Math.min(3,Math.max(1,state.beds-1));
+  if(state.beds===1)state.shortBeds=0;
+  state.shortDays=180;
+  state.longBeds=state.beds-state.shortBeds;
+  state.longBlocks=6;
+ }else{
+  state.shortBeds=state.beds;state.shortDays=120;state.longBeds=state.beds;state.longBlocks=4;
+ }
+ render();
+}));
+function changeBeds(delta){
+ const old=state.beds,next=clamp(old+delta,1,12);if(old===next)return;
+ const shortAll=state.shortBeds===old,longAll=state.longBeds===old;
+ state.beds=next;
+ state.shortBeds=shortAll?next:Math.min(state.shortBeds,next);
+ state.longBeds=longAll?next:Math.min(state.longBeds,next);
+ render();
+}
+$("bedsMinus").addEventListener("click",()=>changeBeds(-1));
+$("bedsPlus").addEventListener("click",()=>changeBeds(1));
+$("checkList").addEventListener("click",e=>{
+ const b=e.target.closest("[data-check]");if(!b)return;
+ const k=b.dataset.check;
+ if(state.checks[k])delete state.checks[k];else state.checks[k]=true;
+ render();
+});
+$("summaryBtn").addEventListener("click",()=>{fillSummary();$("copyFallback").hidden=true;openModal("summaryModal");});
+$("printBtn").addEventListener("click",()=>{fillSummary();window.print();});
+async function copySummary(){
+ const t=summaryText();
+ try{
+  if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(t);toast("Summary copied.");return;}
+ }catch(e){}
+ const f=$("copyFallback");f.hidden=false;f.value=t;f.focus();f.select();
+ let ok=false;try{ok=document.execCommand("copy");}catch(e){}
+ toast(ok?"Summary copied.":"Select and copy the summary text.");
+}
+$("copyBtn").addEventListener("click",copySummary);
+$("shareBtn").addEventListener("click",async()=>{
+ if(navigator.share){
+  try{await navigator.share({title:"Thornbird — Cape Town STR rates",text:summaryText()});}
+  catch(e){if(e.name!=="AbortError")await copySummary();}
+ }else await copySummary();
+});
+$("resetBtn").addEventListener("click",()=>openModal("resetModal"));
+$("confirmReset").addEventListener("click",()=>{
+ try{localStorage.removeItem(KEY);localStorage.removeItem(BOOK);}catch(e){}
+ book=exampleBook();state=activeState();closeModals();render();go("rates");toast("Demo reset to the example villa.");
+});
+function openScenarioModal(mode){
+ scenarioModalMode=mode;
+ $("scenarioModalTitle").textContent=mode==="rename"?"Rename scenario":"New scenario";
+ $("scenarioModalSave").textContent=mode==="rename"?"Save name":"Save scenario";
+ $("scenarioNameInput").value=mode==="rename"?activeScenario().name:"";
+ $("scenarioModalNote").textContent=mode==="rename"?"The new name stays on this device only.":"Copies the current figures into a new named scenario on this device.";
+ openModal("scenarioModal");
+ $("scenarioNameInput").focus();
+}
+$("scenarioNew").addEventListener("click",()=>openScenarioModal("new"));
+$("scenarioRename").addEventListener("click",()=>openScenarioModal("rename"));
+$("scenarioDelete").addEventListener("click",()=>{
+ if(book.scenarios.length<2){toast("Keep at least one scenario.");return;}
+ const name=activeScenario().name;
+ book.scenarios=book.scenarios.filter(sc=>sc.id!==book.activeId);
+ book.activeId=book.scenarios[0].id;
+ state=activeState();
+ render();toast("Deleted "+name+".");
+});
+$("scenarioSelect").addEventListener("change",()=>{
+ const next=book.scenarios.find(sc=>sc.id===$("scenarioSelect").value);
+ if(!next)return;
+ activeScenario().state=state;
+ book.activeId=next.id;
+ state=activeState();
+ render();toast("Switched to "+next.name+".");
+});
+$("scenarioModalSave").addEventListener("click",()=>{
+ const name=cleanName($("scenarioNameInput").value);
+ if(!name){toast("Enter a scenario name.");$("scenarioNameInput").focus();return;}
+ if(scenarioModalMode==="rename"){
+  activeScenario().name=name;
+  closeModals();render();toast("Scenario renamed.");
+  return;
+ }
+ activeScenario().state=cloneState(state);
+ const id=uid();
+ book.scenarios.push({id,name,state:cloneState(state)});
+ book.activeId=id;
+ state=activeState();
+ closeModals();render();toast("Saved "+name+" on this device.");
+});
+$("plannerMonths").addEventListener("click",e=>{
+ const b=e.target.closest("[data-pmode]");if(!b)return;
+ state.planner[Number(b.dataset.pmode)].mode=b.dataset.mode;
+ render();
+});
+$("plannerMonths").addEventListener("input",e=>{
+ const t=e.target;
+ if(t.dataset.pn!=null){
+  const i=Number(t.dataset.pn),v=parse(t.value);
+  if(t.value.trim()==="")return;
+  if(Number.isFinite(v)){state.planner[i].nights=clamp(Math.round(v),0,PLANNER_MONTHS[i].days);render();}
+ }
+ if(t.dataset.pa!=null){
+  const i=Number(t.dataset.pa),v=parse(t.value);
+  if(t.value.trim()==="")return;
+  if(Number.isFinite(v)&&v>=0&&v<=200000){state.planner[i].adr=Math.round(v);render();}
+ }
+ if(t.dataset.pl!=null){
+  const i=Number(t.dataset.pl),v=parse(t.value);
+  if(t.value.trim()==="")return;
+  if(Number.isFinite(v)&&v>=0&&v<=2000000){state.planner[i].longRent=Math.round(v);render();}
+ }
+});
+$("plannerMonths").addEventListener("change",e=>{
+ const t=e.target;
+ if(t.dataset.pn!=null){const i=Number(t.dataset.pn);let v=parse(t.value);if(!Number.isFinite(v))v=state.planner[i].nights;state.planner[i].nights=clamp(Math.round(v),0,PLANNER_MONTHS[i].days);render();}
+ if(t.dataset.pa!=null){const i=Number(t.dataset.pa);let v=parse(t.value);if(!Number.isFinite(v))v=state.planner[i].adr;state.planner[i].adr=clamp(Math.round(v),0,200000);render();}
+ if(t.dataset.pl!=null){const i=Number(t.dataset.pl);let v=parse(t.value);if(!Number.isFinite(v))v=state.planner[i].longRent;state.planner[i].longRent=clamp(Math.round(v),0,2000000);render();}
+});
+$("autoCloseBtn").addEventListener("click",()=>{
+ let pc=plannerCalc();
+ if(pc.stlDays<183){toast("STL availability is already below 183 days.");return;}
+ const ranked=state.planner.map((row,i)=>({i,revpar:row.nights*row.adr/PLANNER_MONTHS[i].days,open:row.mode==="open"}))
+  .filter(x=>x.open).sort((a,b)=>a.revpar-b.revpar||a.i-b.i);
+ for(const item of ranked){
+  if(plannerCalc().stlDays<183)break;
+  state.planner[item.i].mode="close";
+ }
+ render();
+ toast(plannerCalc().stlDays<183?"Quietest months closed to get below 183 STL days.":"Not enough open months left to get below 183 days.");
+});
+document.querySelectorAll("[data-close]").forEach(e=>e.addEventListener("click",closeModals));
+document.querySelectorAll(".modal").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)closeModals();}));
+document.addEventListener("keydown",e=>{
+ const m=Array.from(document.querySelectorAll(".modal")).find(x=>!x.hidden);
+ if(!m)return;
+ if(e.key==="Escape")closeModals();
+ if(e.key==="Tab"){
+  const f=Array.from(m.querySelectorAll("button,a[href],textarea,input")).filter(x=>!x.hidden&&!x.disabled);
+  if(!f.length)return;
+  if(e.shiftKey&&document.activeElement===f[0]){e.preventDefault();f[f.length-1].focus();}
+  else if(!e.shiftKey&&document.activeElement===f[f.length-1]){e.preventDefault();f[0].focus();}
+ }
+});
+window.addEventListener("beforeprint",fillSummary);
+render();go("rates");
+})();
+</script>
+<script>
+if(location.pathname==="/cpt-str-rates"){history.replaceState(null,"","/cpt-str-rates/"+location.search+location.hash);}
+if("serviceWorker" in navigator){
+ window.addEventListener("load",function(){
+  navigator.serviceWorker.register("/cpt-str-rates/sw.js",{scope:"/cpt-str-rates/"}).catch(function(){});
+ });
+}
+</script>
+</body>
+</html>
