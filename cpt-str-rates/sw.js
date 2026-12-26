@@ -1,4 +1,4 @@
-const CACHE = "thornbird-cpt-str-rates-v1";
+const CACHE = "thornbird-cpt-str-rates-v3";
 const SCOPE = "/cpt-str-rates/";
 const SHELL = [
   "/cpt-str-rates/",
