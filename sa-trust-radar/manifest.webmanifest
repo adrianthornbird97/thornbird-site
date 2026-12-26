@@ -1,0 +1,32 @@
+{
+  "name": "Thornbird SA Trust & 7C Radar",
+  "short_name": "Trust Radar",
+  "description": "Illustrative South African family-trust Section 7C and SARS penalty planner from Thornbird.",
+  "start_url": "/sa-trust-radar/",
+  "scope": "/sa-trust-radar/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0F2537",
+  "background_color": "#0F2537",
+  "lang": "en-ZA",
+  "icons": [
+    {
+      "src": "/sa-trust-radar/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/sa-trust-radar/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/sa-trust-radar/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
