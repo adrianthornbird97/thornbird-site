@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0F2537">
+<meta name="theme-color" content="#0F2340">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -19,7 +19,7 @@
 <link rel="icon" type="image/png" sizes="512x512" href="/sa-gaming-radar/icon-512.png">
 <title>Thornbird | SA Gaming RAG Radar</title>
 <style>
-:root{--navy:#0F2537;--navy2:#19384e;--slate:#475569;--muted:#5d6b79;--gold:#C89B3C;--gold-dark:#8a651c;--gold-light:#f7efdd;--bg:#F7F8FA;--line:#e3e7ec;--ink:#142838;--green:#176b50;--green-bg:#e7f4ee;--amber:#9a6b12;--amber-bg:#f7efdd;--red:#ad3d2d;--red-bg:#fbece8;--white:#fff;--shadow:0 2px 10px rgba(15,37,55,.045)}
+:root{--navy:#0F2340;--navy2:#19384e;--slate:#475569;--muted:#5d6b79;--gold:#C9973B;--gold-dark:#8a651c;--gold-light:#f7efdd;--bg:#F7F8FA;--line:#e3e7ec;--ink:#142838;--green:#176b50;--green-bg:#e7f4ee;--amber:#9a6b12;--amber-bg:#f7efdd;--red:#ad3d2d;--red-bg:#fbece8;--white:#fff;--shadow:0 2px 10px rgba(15,35,64,.045)}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html{background:#e8edf0;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:1.4;-webkit-text-size-adjust:100%}
 body{min-height:100vh;min-height:100dvh}
@@ -41,8 +41,8 @@ h1{font-size:27px;line-height:1.12;letter-spacing:-.7px;color:var(--navy);font-w
 .sub{color:var(--slate);font-size:13.5px;margin-top:7px;line-height:1.45}
 .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px;box-shadow:var(--shadow);min-width:0}
 .card h2,.section-title{font-size:16px;line-height:1.25;letter-spacing:-.2px;color:var(--navy);margin-bottom:12px;font-weight:700}
-.hero{background:linear-gradient(135deg,#0F2537,#1c3d53);color:#fff;border-radius:20px;padding:18px;margin-bottom:12px;position:relative;overflow:hidden}
-.hero:after{content:"";position:absolute;width:150px;height:150px;border:1px solid rgba(200,155,60,.22);border-radius:50%;right:-55px;top:-65px;box-shadow:0 0 0 22px rgba(200,155,60,.05);pointer-events:none}
+.hero{background:linear-gradient(135deg,#0F2340,#1c3d53);color:#fff;border-radius:20px;padding:18px;margin-bottom:12px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:150px;height:150px;border:1px solid rgba(201,151,59,.22);border-radius:50%;right:-55px;top:-65px;box-shadow:0 0 0 22px rgba(201,151,59,.05);pointer-events:none}
 .hero-top{display:flex;justify-content:space-between;align-items:center;gap:8px;position:relative;z-index:1}
 .hero-label{font-size:12px;color:#d5dfe5;font-weight:600}
 .badge{display:inline-flex;align-items:center;border-radius:30px;padding:4px 9px;font-size:11px;font-weight:700;line-height:1.3;white-space:nowrap}
@@ -83,7 +83,7 @@ input[type=range]::-moz-range-thumb{width:21px;height:21px;border-radius:50%;bac
 .notice.red{background:var(--red-bg);border-color:#f0d2cb;color:#8d382b}
 .notice.green{background:var(--green-bg);border-color:#cce5d9;color:#185d46}
 .btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;padding:11px 14px;border-radius:13px;background:var(--navy);color:#fff;font-size:14px;font-weight:700;text-decoration:none;text-align:center}
-.btn.gold{background:var(--gold);color:#0F2537}
+.btn.gold{background:var(--gold);color:#0F2340}
 .btn.secondary{background:#fff;color:var(--navy);border:1px solid #d5dde2}
 .btn+.btn{margin-top:9px}
 .btn svg{width:18px;height:18px;flex:none}
@@ -97,9 +97,10 @@ details .inner{padding-top:5px}
 .foot{font-size:11px;line-height:1.55;color:var(--muted);padding:3px 3px 8px;overflow-wrap:anywhere}
 .foot p+p{margin-top:7px}
 a{color:#245777;text-underline-offset:2px}
-nav{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-top:1px solid var(--line);padding:5px 4px calc(5px + env(safe-area-inset-bottom));flex:none;z-index:5}
-nav button{min-height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#647180;font-size:10px;font-weight:600;border-radius:12px;padding:3px 1px}
-nav svg{width:21px;height:21px;stroke-width:1.8}
+nav{display:grid;grid-template-columns:repeat(6,1fr);background:#fff;border-top:1px solid var(--line);padding:5px 2px calc(5px + env(safe-area-inset-bottom));flex:none;z-index:5}
+nav button{min-height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#647180;font-size:9.5px;font-weight:600;border-radius:12px;padding:3px 1px;min-width:0}
+nav svg{width:19px;height:19px;stroke-width:1.8}
+nav span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 nav button[aria-selected=true]{color:var(--navy);font-weight:750;background:#f6efdf}
 nav button[aria-selected=true] svg{color:#9b7225}
 .scenario-bar{display:flex;align-items:center;gap:6px;padding:8px 10px;background:#fff;border-bottom:1px solid var(--line);flex:none}
@@ -153,6 +154,8 @@ nav button[aria-selected=true] svg{color:#9b7225}
 .chart-wrap{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;margin-bottom:12px}
 .chart-wrap svg{width:min(220px,100%);height:auto;display:block;margin:0 auto}
 .bar-row{display:grid;grid-template-columns:88px 1fr 52px;align-items:center;gap:8px;margin:7px 0;font-size:12px}
+.prov-bar{width:100%;background:none;border:0;padding:0;text-align:left;grid-template-columns:108px 1fr 48px}
+.prov-bar span{overflow-wrap:anywhere}
 .bar-track{height:10px;background:#e8edf0;border-radius:20px;overflow:hidden}
 .bar-fill{height:100%;border-radius:20px}
 .donut-legend{display:grid;gap:6px;margin-top:10px;font-size:12px}
@@ -166,8 +169,53 @@ nav button[aria-selected=true] svg{color:#9b7225}
 .headline strong{display:block;color:var(--navy);font-size:12.5px;margin-bottom:3px}
 .headline span{color:var(--slate)}
 .filter-label{font-size:11px;font-weight:750;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:8px 0 4px}
+.flip-wrap{margin:8px 0 4px}
+.flip-year{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:12px;font-weight:700;color:var(--navy);margin:10px 0 5px}
+.flip-year span{font-weight:600;color:var(--slate);font-size:11px}
+.stack.tall{height:28px;border-radius:10px;margin:0}
+.stack.tall i{display:flex;align-items:center;justify-content:center;color:#fff;font-size:10px;font-weight:750;min-width:0;overflow:hidden}
+.callout{background:#f4f7f9;border:1px solid var(--line);border-radius:12px;padding:10px 11px;font-size:12px;line-height:1.45;color:var(--slate);margin-top:10px}
+.callout strong{color:var(--navy)}
+.growth-grid{display:grid;gap:8px}
+.growth-card{background:var(--bg);border-radius:12px;padding:10px 11px}
+.growth-head{display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin-bottom:6px;background:transparent;color:inherit;padding:0}
+.growth-card strong{color:var(--navy);font-size:13px}
+.growth-card em{font-style:normal;font-size:11px;font-weight:750;color:var(--gold-dark)}
+.spark{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;align-items:end;height:54px}
+.spark i{display:block;border-radius:6px 6px 2px 2px;min-height:4px}
+.spark-labs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:4px;font-size:10px;color:var(--muted);text-align:center}
+.pair{display:grid;gap:10px;margin-top:4px}
+.pair-row{display:grid;gap:4px}
+.pair-head{display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:700;color:var(--navy)}
+.pair-bars{display:grid;gap:4px}
+.pair-line{display:grid;grid-template-columns:62px 1fr 46px;align-items:center;gap:6px;font-size:11px;color:var(--slate)}
+.sa-grid{display:grid;grid-template-columns:1.15fr .72fr .95fr .95fr;grid-template-rows:auto auto auto auto;gap:6px;margin:10px 0}
+.sa-tile{min-height:58px;border-radius:12px;border:2px solid transparent;padding:7px 6px;text-align:left;color:#fff;display:flex;flex-direction:column;justify-content:space-between;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.sa-tile small{font-size:10px;font-weight:700;letter-spacing:.02em;opacity:.92}
+.sa-tile strong{font-size:12px;font-variant-numeric:tabular-nums;line-height:1.2}
+.sa-tile[aria-pressed=true]{border-color:#fff;box-shadow:0 0 0 2px var(--gold),inset 0 0 0 1px rgba(255,255,255,.2)}
+.sa-tile.lp{grid-column:2/5;grid-row:1}
+.sa-tile.nw{grid-column:1;grid-row:2}
+.sa-tile.gp{grid-column:2;grid-row:2}
+.sa-tile.mp{grid-column:3/5;grid-row:2}
+.sa-tile.nc{grid-column:1/3;grid-row:3}
+.sa-tile.fs{grid-column:3;grid-row:3}
+.sa-tile.kzn{grid-column:4;grid-row:3}
+.sa-tile.wc{grid-column:1/3;grid-row:4}
+.sa-tile.ec{grid-column:3/5;grid-row:4}
+.heat-legend{display:flex;align-items:center;gap:8px;font-size:11px;color:var(--slate);margin:4px 0 8px}
+.heat-scale{flex:1;height:8px;border-radius:20px;background:linear-gradient(90deg,#d9c48a,#C9973B,#3d5d78,#0F2340)}
+.prov-detail{background:var(--bg);border-radius:13px;padding:11px 12px;margin-top:8px}
+.prov-detail h3{font-size:14px;color:var(--navy);margin-bottom:6px}
+.sort-row{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.shock-btns{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.shock-btns button{min-height:36px;border-radius:999px;padding:6px 12px;font-size:12px;font-weight:700;border:1px solid var(--line);background:#fff;color:var(--navy)}
+.shock-btns button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.compare .metric strong{font-size:14px}
+.delta-up{color:var(--green)}.delta-down{color:var(--red)}
 @media(min-width:700px){
- body{background:radial-gradient(circle at 20% 10%,#24465d 0,#0F2537 55%,#091b29 100%);padding:24px 0}
+ body{background:radial-gradient(circle at 20% 10%,#24465d 0,#0F2340 55%,#091b29 100%);padding:24px 0}
  .app{width:430px;height:calc(100dvh - 48px);min-height:560px;border-radius:36px;border:8px solid #071722;box-shadow:0 0 0 1px #456071,0 30px 80px rgba(0,0,0,.4)}
  header{padding-top:18px}
  nav{padding-bottom:10px}
@@ -175,6 +223,7 @@ nav button[aria-selected=true] svg{color:#9b7225}
 }
 @media(max-width:360px){
  main{padding-left:12px;padding-right:12px}.card{padding:13px}.kpi .value{font-size:20px}h1{font-size:24px}.hero-value{font-size:33px}
+ nav button{font-size:8.5px} .sa-tile{min-height:52px;padding:6px 5px} .sa-tile strong{font-size:11px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{
@@ -226,6 +275,10 @@ nav button[aria-selected=true] svg{color:#9b7225}
  </div>
  <div id="ragCards"></div>
  <div class="notice">Illustrative benchmark profiles only — editable with live property data. Never treat these inputs as audited property-level EBITDA. Verified NGB 2025/26 and JSE group headlines are cited separately.</div>
+ <div class="btn-row" style="margin-top:12px">
+  <button class="btn secondary" data-go="market">NGB market panels</button>
+  <button class="btn secondary" data-go="lpm">LPM route RAG</button>
+ </div>
  <div class="foot" style="margin-top:14px"></div>
 </section>
 
@@ -293,6 +346,130 @@ nav button[aria-selected=true] svg{color:#9b7225}
  <div class="foot" style="margin-top:14px"></div>
 </section>
 
+<section class="screen" id="screen-market" role="tabpanel" aria-labelledby="tab-market">
+ <div class="eyebrow">NGB audited · FY ending 31 March 2026</div>
+ <h1>Market structure</h1>
+ <p class="sub">National Gambling Board statistics published 3 November 2026. Figures below are audited public GGR and collections — not statutory levy rates.</p>
+ <div class="hero">
+  <div class="hero-top"><span class="hero-label">10-year structural flip</span><span class="badge gold">NGB verified</span></div>
+  <div class="hero-value">73.6%<small> betting share</small></div>
+  <p>Casinos fell from <span class="gold">~70.3%</span> of GGR in FY2015/16 to <span class="gold">19.5%</span> in FY2025/26. Betting rose from <span class="gold">~17.1%</span> to <span class="gold">73.6%</span>, with online betting alone at <span class="gold">66.0%</span> of all GGR.</p>
+ </div>
+ <div class="card">
+  <h2>FY2015/16 vs FY2025/26 mode share</h2>
+  <div class="flip-wrap" id="flipChart"></div>
+  <div class="legend" id="flipLegend"></div>
+  <div class="callout"><strong>Online 66.0% callout:</strong> Online betting GGR was R55.77bn in FY2025/26 — 66.0% of all SA GGR and 89.7% of betting GGR. Retail betting was R6.39bn (7.6% of all GGR). Betting turnover was R1,401.57bn; betting GGR was 4.4% of turnover.</div>
+  <p class="note">FY2015/16 NGB shares cited here are Casinos ~70.3% and Betting ~17.1%. The remaining ~12.6% is shown as LPM, bingo and other combined — the 2015/16 LPM/bingo split is not restated in this panel.</p>
+ </div>
+ <div class="card">
+  <h2>FY22/23–FY25/26 growth &amp; CAGR</h2>
+  <p class="note" style="margin-top:0;margin-bottom:10px">Three published years only. FY2023/24 is omitted because it is not in the verified extract used here.</p>
+  <div class="growth-grid" id="growthStrip"></div>
+ </div>
+ <div class="card">
+  <h2>GGR share vs tax share</h2>
+  <p class="note" style="margin-top:0">Taxes collected ÷ GGR — effective collections, not statutory rates.</p>
+  <div class="pair" id="taxShareChart"></div>
+  <div class="callout">Betting produced <strong>73.6%</strong> of GGR and <strong>63.8%</strong> of gambling taxes (6.6% effective). Casinos produced <strong>19.5%</strong> of GGR and <strong>25.7%</strong> of taxes (10.0% effective). LPMs collected 12.7% of LPM GGR. Total taxes/levies were R6.45bn, 7.6% of R84.46bn GGR.</div>
+ </div>
+ <div class="card">
+  <h2>National footprint · 31 March 2026</h2>
+  <div class="kpis" style="margin-bottom:0">
+   <div class="kpi"><div class="label">Active LPMs</div><div class="value">15,988</div><div class="hint">Up from 10,934 in Mar 2016 and 15,743 in Mar 2025</div></div>
+   <div class="kpi"><div class="label">LPM site operators</div><div class="value">2,594</div><div class="hint">NGB year-end count</div></div>
+   <div class="kpi"><div class="label">Casino slots</div><div class="value">20,981</div><div class="hint">36 casinos nationwide</div></div>
+   <div class="kpi"><div class="label">Electronic bingo terminals</div><div class="value">8,413</div><div class="hint">EBTs at 31 March 2026</div></div>
+  </div>
+ </div>
+ <div class="card">
+  <h2>9-province GGR heat map</h2>
+  <p class="note" style="margin-top:0">Tap a province for the exact four-mode breakdown and share of the SA total. Intensity follows the selected mode.</p>
+  <div class="filter-label">Mode</div>
+  <div class="pills" role="group" aria-label="Heat map mode">
+   <button type="button" class="pill" data-heat="total" aria-pressed="true">Total GGR</button>
+   <button type="button" class="pill" data-heat="casino" aria-pressed="false">Casino</button>
+   <button type="button" class="pill" data-heat="betting" aria-pressed="false">Betting</button>
+   <button type="button" class="pill" data-heat="lpm" aria-pressed="false">LPM</button>
+   <button type="button" class="pill" data-heat="bingo" aria-pressed="false">Bingo</button>
+  </div>
+  <div class="heat-legend"><span>Lower</span><div class="heat-scale" aria-hidden="true"></div><span>Higher</span></div>
+  <div class="sa-grid" id="saHeat" role="group" aria-label="South Africa province heat map"></div>
+  <div class="prov-detail" id="provDetail" aria-live="polite"></div>
+  <div class="notice">Provincial GGR is booked where the operator is licensed and reports revenue — not where players live. Online betting was reported by six provinces (Gauteng and KZN recorded no online betting GGR), explaining Mpumalanga's and the Western Cape's lead. Gauteng remains SA's largest casino market (R7.22bn).</div>
+  <div class="filter-label">Ranked heat bars</div>
+  <div class="sort-row" role="group" aria-label="Sort province bars">
+   <button type="button" class="pill" data-sort="value" aria-pressed="true">By GGR</button>
+   <button type="button" class="pill" data-sort="name" aria-pressed="false">By name</button>
+   <button type="button" class="pill" data-sort="share" aria-pressed="false">By SA share</button>
+  </div>
+  <div id="provBars"></div>
+ </div>
+ <div class="foot" style="margin-top:14px"></div>
+</section>
+
+<section class="screen" id="screen-lpm" role="tabpanel" aria-labelledby="tab-lpm">
+ <div class="eyebrow">LPM route · illustrative operating model</div>
+ <h1>LPM profitability RAG</h1>
+ <p class="sub">Audited March 2026 national LPM footprint, then an editable route and site-profitability calculator with a GGR operating-leverage stress test.</p>
+ <div class="kpis">
+  <div class="kpi"><div class="label">Active LPMs · Mar 2026</div><div class="value">15,988</div><div class="hint">10,934 in March 2016</div></div>
+  <div class="kpi"><div class="label">Site operators</div><div class="value">2,594</div><div class="hint">NGB year-end footprint</div></div>
+  <div class="kpi"><div class="label">Approx. national yield</div><div class="value">~R730/day</div><div class="hint">~R266,000/machine/yr using year-end active machines</div></div>
+  <div class="kpi"><div class="label">LPM GGR FY2025/26</div><div class="value">R4.26bn</div><div class="hint">5.0% of national GGR · +2.6% YoY</div></div>
+ </div>
+ <div class="hero">
+  <div class="hero-top"><span class="hero-label">Route RAG on current inputs</span><span class="badge gold" id="lpmRagBadge">Amber</span></div>
+  <div class="hero-value" id="lpmHero"></div>
+  <p id="lpmHeroText"></p>
+ </div>
+ <div class="kpis">
+  <div class="kpi"><div class="label">Route EBITDA (R)</div><div class="value" id="lpmEbitda"></div><div class="hint" id="lpmEbitdaHint"></div></div>
+  <div class="kpi"><div class="label">After-tax profit (R)</div><div class="value" id="lpmAt"></div><div class="hint" id="lpmAtHint"></div></div>
+  <div class="kpi"><div class="label">Equity value (R)</div><div class="value" id="lpmEq"></div><div class="hint" id="lpmEqHint"></div></div>
+  <div class="kpi"><div class="label">Operating leverage</div><div class="value" id="lpmLev"></div><div class="hint" id="lpmLevHint"></div></div>
+ </div>
+ <div class="card">
+  <h2>LPM Route &amp; Site-Profitability Calculator</h2>
+  <div class="notice" style="margin-top:0">Illustrative editable assumptions — verify current provincial levy rates before relying on outputs. Defaults below are modelling starting points, not current statutory rates or a named operator’s accounts.</div>
+  <div class="field"><div class="field-head"><label for="lpmCount">Active LPMs</label><output class="output" id="lpmCount-out" for="lpmCount"></output></div><input type="range" id="lpmCount" data-lpm="lpmCount" min="50" max="2000" step="10"><div class="ticks"><span>50</span><span>2,000</span></div></div>
+  <div class="field"><div class="field-head"><label for="lpmGgrDay">GGR / machine / day (R)</label><output class="output" id="lpmGgrDay-out" for="lpmGgrDay"></output></div><input type="range" id="lpmGgrDay" data-lpm="lpmGgrDay" min="200" max="2000" step="10"><div class="ticks"><span>R200</span><span>R2,000</span></div><p class="note">Default R730 matches the approximate national yield using FY2025/26 LPM GGR and 15,988 year-end active machines.</p></div>
+  <div class="field"><div class="field-head"><label for="lpmLevy">Provincial gaming levy % (editable)</label><output class="output" id="lpmLevy-out" for="lpmLevy"></output></div><input type="range" id="lpmLevy" data-lpm="lpmLevy" min="0" max="20" step="0.1"><div class="ticks"><span>0%</span><span>20%</span></div><p class="note">Illustrative default 10%. Not a current statutory rate — provincial levies differ and change.</p></div>
+  <div class="field"><div class="field-head"><label for="lpmMonitor">Central monitoring fee % (editable)</label><output class="output" id="lpmMonitor-out" for="lpmMonitor"></output></div><input type="range" id="lpmMonitor" data-lpm="lpmMonitor" min="0" max="15" step="0.1"><div class="ticks"><span>0%</span><span>15%</span></div><p class="note">Illustrative default 6%. Confirm the contracted monitoring fee before use.</p></div>
+  <div class="field"><div class="field-head"><label for="lpmRouteShare">Route-operator share of Net Gaming Revenue %</label><output class="output" id="lpmRouteShare-out" for="lpmRouteShare"></output></div><input type="range" id="lpmRouteShare" data-lpm="lpmRouteShare" min="40" max="80" step="1"><div class="ticks"><span>40%</span><span>80%</span></div><p class="note">Illustrative default 60% route / 40% site owner. Commercial splits are contract-specific.</p></div>
+  <div class="field"><div class="field-head"><label for="lpmOverheads">Monthly fixed route overheads (R)</label><output class="output" id="lpmOverheads-out" for="lpmOverheads"></output></div><input type="range" id="lpmOverheads" data-lpm="lpmOverheads" min="0" max="2500000" step="10000"><div class="ticks"><span>R0</span><span>R2.5m</span></div></div>
+  <div class="field"><div class="field-head"><label for="lpmLease">Machine lease / month per machine (R)</label><output class="output" id="lpmLease-out" for="lpmLease"></output></div><input type="range" id="lpmLease" data-lpm="lpmLease" min="0" max="8000" step="50"><div class="ticks"><span>R0</span><span>R8,000</span></div></div>
+  <div class="field"><div class="field-head"><label for="lpmTax">Illustrative company tax rate %</label><output class="output" id="lpmTax-out" for="lpmTax"></output></div><input type="range" id="lpmTax" data-lpm="lpmTax" min="0" max="35" step="0.5"><div class="ticks"><span>0%</span><span>35%</span></div><p class="note">Default 27% is an illustrative company-tax assumption for after-tax profit, not tax advice.</p></div>
+  <div class="field"><div class="field-head"><label for="lpmMultiple">EV/EBITDA valuation multiple</label><output class="output" id="lpmMultiple-out" for="lpmMultiple"></output></div><input type="range" id="lpmMultiple" data-lpm="lpmMultiple" min="4" max="10" step="0.1"><div class="ticks"><span>4.0×</span><span>10.0×</span></div></div>
+  <div class="field"><div class="field-head"><label for="lpmNetDebt">Net debt (R)</label><output class="output" id="lpmNetDebt-out" for="lpmNetDebt"></output></div><input type="range" id="lpmNetDebt" data-lpm="lpmNetDebt" min="0" max="400000000" step="1000000"><div class="ticks"><span>R0</span><span>R400m</span></div></div>
+ </div>
+ <div class="card">
+  <h2>GGR shock stress test</h2>
+  <div class="field"><div class="field-head"><label for="lpmShock">GGR shock (%)</label><output class="output" id="lpmShock-out" for="lpmShock"></output></div><input type="range" id="lpmShock" data-lpm="lpmShock" min="-15" max="15" step="0.5"><div class="ticks"><span>−15%</span><span>+15%</span></div></div>
+  <div class="shock-btns">
+   <button type="button" data-shock="0" aria-pressed="true">Base 0%</button>
+   <button type="button" data-shock="-5" aria-pressed="false">−5%</button>
+   <button type="button" data-shock="-10" aria-pressed="false">−10%</button>
+   <button type="button" data-shock="-15" aria-pressed="false">−15%</button>
+  </div>
+  <div class="compare" id="lpmCompare"></div>
+  <p class="note">Fixed overheads and machine leases do not fall with GGR, so EBITDA, after-tax profit and equity value move by more than the GGR shock. That is the operating-leverage effect. RAG uses the shocked result: Green if after-tax profit and equity stay positive and a −10% GGR case still covers EBITDA; Amber if still profitable but thinner; Red if EBITDA, after-tax profit or equity turns non-positive.</p>
+ </div>
+ <div class="card">
+  <h2>Workings</h2>
+  <div class="line"><span>Annual GGR</span><strong id="wGgr"></strong></div>
+  <div class="line"><span>Provincial levy (illustrative)</span><strong id="wLevy"></strong></div>
+  <div class="line"><span>Monitoring fee (illustrative)</span><strong id="wMon"></strong></div>
+  <div class="line"><span>Net Gaming Revenue</span><strong id="wNgr"></strong></div>
+  <div class="line"><span>Route-operator share</span><strong id="wRoute"></strong></div>
+  <div class="line"><span>Site-owner share</span><strong id="wSite"></strong></div>
+  <div class="line"><span>Annual leases + overheads</span><strong id="wFixed"></strong></div>
+  <div class="line"><span>Enterprise value</span><strong id="wEv"></strong></div>
+ </div>
+ <button class="btn secondary" data-go="market">← Back to NGB market panels</button>
+ <div class="foot" style="margin-top:14px"></div>
+</section>
+
 <section class="screen" id="screen-brief" role="tabpanel" aria-labelledby="tab-brief">
  <div class="eyebrow">On-device scenarios · analyst brief</div>
  <h1>Scenarios &amp; Contact</h1>
@@ -327,6 +504,8 @@ nav button[aria-selected=true] svg{color:#9b7225}
  <button role="tab" id="tab-map" data-tab="map" aria-controls="screen-map" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg><span>RAG Map</span></button>
  <button role="tab" id="tab-value" data-tab="value" aria-controls="screen-value" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Valuation</span></button>
  <button role="tab" id="tab-board" data-tab="board" aria-controls="screen-board" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V9M9 19V5M14 19v-6M20 19H3"/><path d="M16 8h5v5"/></svg><span>Board</span></button>
+ <button role="tab" id="tab-market" data-tab="market" aria-controls="screen-market" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15l3-4 3 2 5-7"/></svg><span>NGB</span></button>
+ <button role="tab" id="tab-lpm" data-tab="lpm" aria-controls="screen-lpm" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 12h8M8 15h5"/></svg><span>LPM</span></button>
  <button role="tab" id="tab-brief" data-tab="brief" aria-controls="screen-brief" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8 12 3 3 5-6"/></svg><span>Brief</span></button>
 </nav>
 
@@ -366,8 +545,29 @@ const VERIFIED={
  totalGgr:84464936791, totalGgrBn:84.46, onlineBn:55.77, onlineShare:0.66,
  casinoGgr:16504172110, bettingGgr:62159200898, bingoGgr:1543907806, lpmGgr:4257655977,
  taxes:{casino:1657275213,betting:4113967779,bingo:131716890,lpm:542772421,total:6445732303},
- yoy:0.134, retailBn:6.39, landOtherBn:28.69
+ yoy:0.134, retailBn:6.39, landOtherBn:28.69,
+ bettingTurnoverBn:1401.57, bettingHold:0.044, onlineOfBetting:0.897,
+ lpmMachines:15988, lpmMachines2016:10934, lpmMachines2025:15743, lpmSites:2594,
+ casinoSlots:20981, ebts:8413, casinos:36, lpmYieldDay:730, lpmYieldYear:266000
 };
+const MODES=[
+ {id:"betting",name:"Betting",fy2223:23.75,fy2425:51.97,fy2526:62.16,share:73.6,yoy:19.6,cagr:37.8,taxBn:4.11,taxShare:63.8,eff:6.6,color:"#176b50"},
+ {id:"casino",name:"Casino",fy2223:17.34,fy2425:16.65,fy2526:16.50,share:19.5,yoy:-0.9,cagr:-1.6,taxBn:1.66,taxShare:25.7,eff:10.0,color:"#0F2340"},
+ {id:"lpm",name:"LPM",fy2223:4.23,fy2425:4.15,fy2526:4.26,share:5.0,yoy:2.6,cagr:0.2,taxBn:0.54,taxShare:null,eff:12.7,color:"#C9973B"},
+ {id:"bingo",name:"Bingo",fy2223:1.85,fy2425:1.73,fy2526:1.54,share:1.8,yoy:-10.7,cagr:-5.8,taxBn:0.13,taxShare:null,eff:8.5,color:"#ad3d2d"}
+];
+const PROVINCES=[
+ {id:"MP",cls:"mp",name:"Mpumalanga",casino:413.4,betting:28353.4,lpm:363.3,bingo:104.1,total:29234.1},
+ {id:"WC",cls:"wc",name:"Western Cape",casino:2563.5,betting:21183.6,lpm:908.7,bingo:0.0,total:24655.9},
+ {id:"GP",cls:"gp",name:"Gauteng",casino:7223.9,betting:3768.8,lpm:878.1,bingo:477.1,total:12347.8},
+ {id:"KZN",cls:"kzn",name:"KwaZulu-Natal",casino:3870.2,betting:1399.8,lpm:895.9,bingo:347.9,total:6513.8},
+ {id:"LP",cls:"lp",name:"Limpopo",casino:335.7,betting:4160.9,lpm:328.6,bingo:104.3,total:4929.4},
+ {id:"EC",cls:"ec",name:"Eastern Cape",casino:1042.3,betting:1459.1,lpm:391.6,bingo:344.6,total:3237.6},
+ {id:"NW",cls:"nw",name:"North West",casino:678.7,betting:1285.3,lpm:260.3,bingo:166.0,total:2390.2},
+ {id:"NC",cls:"nc",name:"Northern Cape",casino:118.9,betting:482.0,lpm:50.1,bingo:0.0,total:650.9},
+ {id:"FS",cls:"fs",name:"Free State",casino:257.7,betting:66.3,lpm:181.2,bingo:0.0,total:505.1}
+];
+const PROV_TOTAL=PROVINCES.reduce((s,p)=>s+p.total,0);
 const ARCHETYPES=[
  {id:"wc-t1",name:"Tier 1 Urban Flagship — Western Cape (GrandWest archetype)",province:"Western Cape",tier:"Tier 1",rag:"Green",ggrTrend:"+2.1% to +4.8%",margin:32,capex:4.2,online:18,notes:"Urban catchment, diversified F&B and events. Illustrative benchmark only."},
  {id:"gp-t1",name:"Tier 1 Urban Flagship — Gauteng (Montecasino / Time Square archetype)",province:"Gauteng",tier:"Tier 1",rag:"Green",ggrTrend:"+1.5% to +3.6%",margin:31,capex:4.5,online:22,notes:"Large metro flagship. Slot pressure cited at group level by Tsogo Sun. Illustrative benchmark only."},
@@ -376,7 +576,7 @@ const ARCHETYPES=[
  {id:"strand",name:"Regional Stranded Casino (Flamingo / small regional archetype)",province:"Multi",tier:"Regional",rag:"Red",ggrTrend:"−4% to −8%",margin:18,capex:6.5,online:28,notes:"Sun International closed Flamingo Casino with effect from 31 October 2026. Casino Lite applied at smaller properties. Illustrative benchmark only."},
  {id:"wc-reg",name:"Western Cape Regional Mid-Tier (illustrative)",province:"Western Cape",tier:"Mid-tier",rag:"Amber",ggrTrend:"−2% to +1%",margin:24,capex:5.4,online:26,notes:"Illustrative WC regional profile for board screening. Not a named property disclosure."}
 ];
-const DEFAULTS={ggr:850000000,margin:28,capex:4.8,cannib:8,taxPass:6,multiple:6.5,netDebt:420000000,migrate:12,provShare:88,loadedId:""};
+const DEFAULTS={ggr:850000000,margin:28,capex:4.8,cannib:8,taxPass:6,multiple:6.5,netDebt:420000000,migrate:12,provShare:88,loadedId:"",lpmCount:500,lpmGgrDay:730,lpmLevy:10,lpmMonitor:6,lpmRouteShare:60,lpmOverheads:850000,lpmLease:3200,lpmTax:27,lpmMultiple:7,lpmNetDebt:80000000,lpmShock:0};
 const $=id=>document.getElementById(id);
 const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
 const num=v=>Math.round(v).toLocaleString("en-US").replace(/,/g," ");
@@ -385,6 +585,7 @@ const moneyBn=v=>"R"+(v/1e9).toFixed(2)+"bn";
 const pct=(v,d=1)=>(v*100).toFixed(d).replace(/\.0$/,"")+"%";
 const pctRaw=(v,d=1)=>Number(v).toFixed(d).replace(/\.0$/,"")+"%";
 let book,state,tab="map",lastFocus=null,toastTimer=null,scenarioModalMode="new",filters={rag:"all",province:"all",tier:"all"};
+let heatMode="total",heatProv="MP",heatSort="value";
 function text(id,v){$(id).textContent=v;}
 function fresh(){return {...DEFAULTS};}
 function uid(){return "s"+Date.now().toString(36)+Math.random().toString(36).slice(2,7);}
@@ -423,7 +624,7 @@ function save(){
  try{activeScenario().state=state;localStorage.setItem(BOOK,JSON.stringify(book));localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}
 }
 function limits(k){
- const fixed={ggr:[50000000,3000000000],margin:[5,45],capex:[1,12],cannib:[0,35],taxPass:[0,25],multiple:[4,9],netDebt:[0,2000000000],migrate:[0,40],provShare:[40,100]};
+ const fixed={ggr:[50000000,3000000000],margin:[5,45],capex:[1,12],cannib:[0,35],taxPass:[0,25],multiple:[4,9],netDebt:[0,2000000000],migrate:[0,40],provShare:[40,100],lpmCount:[50,2000],lpmGgrDay:[200,2000],lpmLevy:[0,20],lpmMonitor:[0,15],lpmRouteShare:[40,80],lpmOverheads:[0,2500000],lpmLease:[0,8000],lpmTax:[0,35],lpmMultiple:[4,10],lpmNetDebt:[0,400000000],lpmShock:[-15,15]};
  return fixed[k]||[0,100];
 }
 function normalise(){for(const k of Object.keys(DEFAULTS)){if(typeof DEFAULTS[k]==="number"){const [a,b]=limits(k);state[k]=clamp(state[k],a,b);}}}
@@ -491,9 +692,9 @@ function renderRagCards(){
 function renderCharts(){
  const online=VERIFIED.onlineBn, land=VERIFIED.totalGgrBn-online;
  const onlineDeg=360*(online/VERIFIED.totalGgrBn), landDeg=360-onlineDeg;
- $("ggrDonut").innerHTML='<circle cx="100" cy="100" r="62" fill="none" stroke="#e8edf0" stroke-width="28"/><circle cx="100" cy="100" r="62" fill="none" stroke="#0F2537" stroke-width="28" stroke-dasharray="'+((onlineDeg/360)*389.5)+' 389.5" transform="rotate(-90 100 100)"/><circle cx="100" cy="100" r="62" fill="none" stroke="#C89B3C" stroke-width="28" stroke-dasharray="'+((landDeg/360)*389.5)+' 389.5" stroke-dashoffset="'+(-((onlineDeg/360)*389.5))+'" transform="rotate(-90 100 100)"/><text x="100" y="96" text-anchor="middle" font-size="16" font-weight="700" fill="#0F2537">66.0%</text><text x="100" y="116" text-anchor="middle" font-size="11" fill="#475569">online share</text>';
- $("donutLegend").innerHTML='<div><span><i class="dot" style="background:#0F2537"></i> Online betting 66.0%</span><strong>R55.77bn</strong></div><div><span><i class="dot" style="background:#C89B3C"></i> Land-based casinos &amp; other 34.0%</span><strong>R28.69bn</strong></div>';
- const modes=[["Casinos",16.50,"#0F2537"],["Betting",62.16,"#176b50"],["LPMs",4.26,"#C89B3C"],["Bingo",1.54,"#ad3d2d"]];
+ $("ggrDonut").innerHTML='<circle cx="100" cy="100" r="62" fill="none" stroke="#e8edf0" stroke-width="28"/><circle cx="100" cy="100" r="62" fill="none" stroke="#0F2340" stroke-width="28" stroke-dasharray="'+((onlineDeg/360)*389.5)+' 389.5" transform="rotate(-90 100 100)"/><circle cx="100" cy="100" r="62" fill="none" stroke="#C9973B" stroke-width="28" stroke-dasharray="'+((landDeg/360)*389.5)+' 389.5" stroke-dashoffset="'+(-((onlineDeg/360)*389.5))+'" transform="rotate(-90 100 100)"/><text x="100" y="96" text-anchor="middle" font-size="16" font-weight="700" fill="#0F2340">66.0%</text><text x="100" y="116" text-anchor="middle" font-size="11" fill="#475569">online share</text>';
+ $("donutLegend").innerHTML='<div><span><i class="dot" style="background:#0F2340"></i> Online betting 66.0%</span><strong>R55.77bn</strong></div><div><span><i class="dot" style="background:#C9973B"></i> Land-based casinos &amp; other 34.0%</span><strong>R28.69bn</strong></div>';
+ const modes=[["Casinos",16.50,"#0F2340"],["Betting",62.16,"#176b50"],["LPMs",4.26,"#C9973B"],["Bingo",1.54,"#ad3d2d"]];
  const max=62.16;
  $("modeBars").innerHTML=modes.map(m=>'<div class="bar-row"><span>'+m[0]+'</span><div class="bar-track"><div class="bar-fill" style="width:'+(m[1]/max*100)+'%;background:'+m[2]+'"></div></div><strong>R'+m[1].toFixed(2)+'bn</strong></div>').join("");
 }
@@ -554,8 +755,143 @@ function renderScenariosUI(){
  text("snapEv",money(c.ev));
  text("snapRag",c.rag+" · "+c.score+"/100");
 }
+function fmtSigned(v,d=1){const n=Number(v);return (n>0?"+":n<0?"−":"")+Math.abs(n).toFixed(d).replace(/\.0$/,"")+"%";}
+function rm(v){return "R"+Number(v).toLocaleString("en-US",{minimumFractionDigits:1,maximumFractionDigits:1}).replace(/,/g," ")+"m";}
+function heatValue(p,mode){return mode==="total"?p.total:p[mode];}
+function heatMax(mode){return Math.max(...PROVINCES.map(p=>heatValue(p,mode)),0.0001);}
+function mixHex(a,b,t){
+ const pa=a.match(/[0-9a-f]{2}/gi).map(x=>parseInt(x,16)), pb=b.match(/[0-9a-f]{2}/gi).map(x=>parseInt(x,16));
+ return "#"+pa.map((v,i)=>Math.round(v+(pb[i]-v)*t).toString(16).padStart(2,"0")).join("");
+}
+function heatTone(v,max){
+ const t=Math.max(0,Math.min(1,v/max));
+ let fill;
+ if(t<0.45)fill=mixHex("d9c48a","C9973B",t/0.45);
+ else if(t<0.75)fill=mixHex("C9973B","3d5d78",(t-0.45)/0.3);
+ else fill=mixHex("3d5d78","0F2340",(t-0.75)/0.25);
+ return {fill,ink:t<0.42?"#0F2340":"#fff"};
+}
+function lpmEngine(shock){
+ const s=state, sh=shock/100;
+ const ggr=s.lpmCount*s.lpmGgrDay*365*(1+sh);
+ const levy=ggr*(s.lpmLevy/100);
+ const mon=ggr*(s.lpmMonitor/100);
+ const ngr=ggr-levy-mon;
+ const route=ngr*(s.lpmRouteShare/100);
+ const site=ngr-route;
+ const fixed=s.lpmOverheads*12+s.lpmLease*s.lpmCount*12;
+ const ebitda=route-fixed;
+ const tax=ebitda>0?ebitda*(s.lpmTax/100):0;
+ const afterTax=ebitda-tax;
+ const ev=ebitda*s.lpmMultiple;
+ const equity=ev-s.lpmNetDebt;
+ return {ggr,levy,mon,ngr,route,site,fixed,ebitda,tax,afterTax,ev,equity,shock};
+}
+function lpmRagOf(r,down10){
+ if(r.ebitda<=0||r.afterTax<=0||r.equity<=0)return {rag:"Red",cls:"red",score:"bad"};
+ if(down10.ebitda>0&&r.ebitda/r.ggr>=0.18)return {rag:"Green",cls:"green",score:"good"};
+ return {rag:"Amber",cls:"amber",score:"warn"};
+}
+function renderMarket(){
+ const oldFlip=[["Casino",70.3,"#0F2340"],["Betting",17.1,"#176b50"],["LPM, bingo & other",12.6,"#C9973B"]];
+ const newFlip=[["Casino",19.5,"#0F2340"],["Betting",73.6,"#176b50"],["LPM",5.0,"#C9973B"],["Bingo",1.8,"#ad3d2d"]];
+ const bar=(rows)=>'<div class="stack tall">'+rows.map(r=>'<i style="width:'+r[1]+'%;background:'+r[2]+'" title="'+r[0]+" "+r[1]+'%">'+(r[1]>=12?r[1].toFixed(1)+"%":"")+'</i>').join("")+"</div>";
+ $("flipChart").innerHTML='<div class="flip-year"><strong>FY2015/16</strong><span>Casinos ~70.3% · Betting ~17.1%</span></div>'+bar(oldFlip)+
+  '<div class="flip-year"><strong>FY2025/26</strong><span>Casinos 19.5% · Betting 73.6%</span></div>'+bar(newFlip);
+ $("flipLegend").innerHTML='<span><i class="dot" style="background:#0F2340"></i> Casino</span><span><i class="dot" style="background:#176b50"></i> Betting</span><span><i class="dot" style="background:#C9973B"></i> LPM / other</span><span><i class="dot" style="background:#ad3d2d"></i> Bingo</span>';
+ const maxG=Math.max(...MODES.map(m=>Math.max(m.fy2223,m.fy2425,m.fy2526)),VERIFIED.totalGgrBn);
+ $("growthStrip").innerHTML=MODES.concat([{name:"Total",fy2223:47.17,fy2425:74.50,fy2526:84.46,yoy:13.4,cagr:21.4,color:"#0F2340"}]).map(m=>{
+  const years=[["FY22/23",m.fy2223],["FY24/25",m.fy2425],["FY25/26",m.fy2526]];
+  return '<div class="growth-card"><div class="growth-head"><strong>'+m.name+'</strong><em>'+fmtSigned(m.yoy)+' YoY · '+fmtSigned(m.cagr)+' CAGR</em></div><div class="spark">'+
+   years.map(y=>'<i style="height:'+Math.max(8,y[1]/maxG*54)+'px;background:'+m.color+'" title="'+y[0]+' R'+y[1].toFixed(2)+'bn"></i>').join('')+
+   '</div><div class="spark-labs">'+years.map(y=>'<span>'+y[0]+'<br>R'+y[1].toFixed(2)+'bn</span>').join('')+'</div></div>';
+ }).join("");
+ const taxMax=73.6;
+ $("taxShareChart").innerHTML=MODES.map(m=>{
+  const taxShare=m.taxShare==null?(m.taxBn/6.45*100):m.taxShare;
+  const taxLabel=m.taxShare==null?taxShare.toFixed(1)+"%*":taxShare.toFixed(1)+"%";
+  return '<div class="pair-row"><div class="pair-head"><span>'+m.name+' · R'+m.taxBn.toFixed(2)+'bn tax</span><span>'+m.eff.toFixed(1)+'% effective</span></div><div class="pair-bars"><div class="pair-line"><span>GGR share</span><div class="bar-track"><div class="bar-fill" style="width:'+(m.share/taxMax*100)+'%;background:'+m.color+'"></div></div><strong>'+m.share.toFixed(1)+'%</strong></div><div class="pair-line"><span>Tax share</span><div class="bar-track"><div class="bar-fill" style="width:'+(taxShare/taxMax*100)+'%;background:#8a651c"></div></div><strong>'+taxLabel+'</strong></div></div></div>';
+ }).join("")+'<p class="note">* LPM and Bingo tax shares are derived from published collections (R0.54bn and R0.13bn) divided by total taxes/levies of R6.45bn. Betting 63.8% and Casino 25.7% are the published tax-share figures.</p>';
+ const max=heatMax(heatMode);
+ $("saHeat").innerHTML=PROVINCES.map(p=>{
+  const v=heatValue(p,heatMode), tone=heatTone(v,max);
+  return '<button type="button" class="sa-tile '+p.cls+'" data-prov="'+p.id+'" aria-pressed="'+(heatProv===p.id)+'" style="background:'+tone.fill+';color:'+tone.ink+'"><small>'+p.id+"</small><strong>"+rm(v)+"</strong></button>";
+ }).join("");
+ const sel=PROVINCES.find(p=>p.id===heatProv)||PROVINCES[0];
+ const modeShareBase=heatMode==="total"?PROV_TOTAL:PROVINCES.reduce((s,p)=>s+p[heatMode],0);
+ const selMode=heatValue(sel,heatMode);
+ $("provDetail").innerHTML="<h3>"+sel.name+" · FY2025/26</h3>"+
+  '<div class="line"><span>Casino</span><strong>'+rm(sel.casino)+" · "+(sel.total? (sel.casino/sel.total*100).toFixed(1):"0.0")+'% of province</strong></div>'+
+  '<div class="line"><span>Betting</span><strong>'+rm(sel.betting)+" · "+(sel.betting/sel.total*100).toFixed(1)+'% of province</strong></div>'+
+  '<div class="line"><span>LPM</span><strong>'+rm(sel.lpm)+" · "+(sel.lpm/sel.total*100).toFixed(1)+'% of province</strong></div>'+
+  '<div class="line"><span>Bingo</span><strong>'+rm(sel.bingo)+" · "+(sel.bingo/sel.total*100).toFixed(1)+'% of province</strong></div>'+
+  '<div class="line"><span>Province total</span><strong>'+rm(sel.total)+" · "+(sel.total/PROV_TOTAL*100).toFixed(1)+'% of SA</strong></div>'+
+  '<div class="line"><span>Selected mode share of SA</span><strong>'+(modeShareBase? (selMode/modeShareBase*100).toFixed(1):"0.0")+"% · "+rm(selMode)+"</strong></div>";
+ const ranked=PROVINCES.slice().sort((a,b)=>{
+  if(heatSort==="name")return a.name.localeCompare(b.name);
+  if(heatSort==="share")return heatValue(b,heatMode)-heatValue(a,heatMode);
+  return heatValue(b,heatMode)-heatValue(a,heatMode);
+ });
+ $("provBars").innerHTML=ranked.map(p=>{
+  const v=heatValue(p,heatMode), share=modeShareBase?v/modeShareBase*100:0;
+  return '<button type="button" class="bar-row prov-bar" data-prov="'+p.id+'"><span>'+p.name+'</span><div class="bar-track"><div class="bar-fill" style="width:'+(v/max*100)+'%;background:'+heatTone(v,max).fill+'"></div></div><strong>'+share.toFixed(1)+'%</strong></button>';
+ }).join("");
+}
+function renderLpm(){
+ normalise();
+ const s=state;
+ [["lpmCount",0],["lpmGgrDay",0],["lpmLevy",1],["lpmMonitor",1],["lpmRouteShare",0],["lpmOverheads",0],["lpmLease",0],["lpmTax",1],["lpmMultiple",1],["lpmNetDebt",0],["lpmShock",1]].forEach(([k,d])=>{
+  const [a,b]=limits(k); setRange(k,s[k],a,b);
+  let out=String(s[k]);
+  if(k==="lpmCount")out=num(s[k]);
+  if(k==="lpmGgrDay"||k==="lpmOverheads"||k==="lpmLease"||k==="lpmNetDebt")out=money(s[k]);
+  if(k==="lpmLevy"||k==="lpmMonitor"||k==="lpmRouteShare"||k==="lpmTax")out=pctRaw(s[k],d);
+  if(k==="lpmMultiple")out=s[k].toFixed(1)+"×";
+  if(k==="lpmShock")out=(s[k]>0?"+":s[k]<0?"−":"")+Math.abs(s[k]).toFixed(1).replace(/\.0$/,"")+"%";
+  text(k+"-out",out);
+ });
+ document.querySelectorAll("[data-shock]").forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.shock)===s.lpmShock)));
+ const base=lpmEngine(0), shocked=lpmEngine(s.lpmShock), down10=lpmEngine(-10);
+ const rag=lpmRagOf(shocked,down10);
+ $("lpmRagBadge").textContent=rag.rag;
+ $("lpmRagBadge").className="badge "+rag.cls;
+ $("lpmHero").innerHTML=money(shocked.ebitda)+"<small> "+(s.lpmShock===0?"EBITDA":"shocked EBITDA")+"</small>";
+ text("lpmHeroText",(s.lpmShock===0?"Base case":((s.lpmShock>0?"+":"−")+Math.abs(s.lpmShock)+"% GGR shock"))+" · "+rag.rag+" screen · route share "+pctRaw(s.lpmRouteShare,0)+" of NGR");
+ text("lpmEbitda",money(shocked.ebitda));
+ text("lpmEbitdaHint","Base "+money(base.ebitda)+" · Δ "+money(shocked.ebitda-base.ebitda));
+ text("lpmAt",money(shocked.afterTax));
+ text("lpmAtHint","Illustrative tax "+money(shocked.tax)+" at "+pctRaw(s.lpmTax,1));
+ text("lpmEq",money(shocked.equity));
+ text("lpmEqHint",s.lpmMultiple.toFixed(1)+"× EBITDA less net debt "+money(s.lpmNetDebt));
+ if(s.lpmShock===0||base.ebitda===0){
+  text("lpmLev","—");
+  text("lpmLevHint","Move the GGR shock slider to measure EBITDA sensitivity");
+ }else{
+  const ggrMove=s.lpmShock/100, ebitdaMove=(shocked.ebitda-base.ebitda)/Math.abs(base.ebitda);
+  const lev=ebitdaMove/ggrMove;
+  text("lpmLev",lev.toFixed(2)+"×");
+  text("lpmLevHint","EBITDA moved "+fmtSigned(ebitdaMove*100)+" vs GGR "+fmtSigned(s.lpmShock));
+ }
+ $("lpmCompare").innerHTML=
+  '<div class="metric"><small>Base EBITDA</small><strong>'+money(base.ebitda)+'</strong></div>'+
+  '<div class="metric"><small>Shocked EBITDA</small><strong class="'+(shocked.ebitda>=base.ebitda?"delta-up":"delta-down")+'">'+money(shocked.ebitda)+'</strong></div>'+
+  '<div class="metric"><small>Base equity value</small><strong>'+money(base.equity)+'</strong></div>'+
+  '<div class="metric"><small>Shocked equity value</small><strong class="'+(shocked.equity>=base.equity?"delta-up":"delta-down")+'">'+money(shocked.equity)+'</strong></div>'+
+  '<div class="metric"><small>Base after-tax</small><strong>'+money(base.afterTax)+'</strong></div>'+
+  '<div class="metric"><small>Shocked after-tax</small><strong>'+money(shocked.afterTax)+'</strong></div>'+
+  '<div class="metric"><small>−10% GGR EBITDA</small><strong>'+money(down10.ebitda)+'</strong></div>'+
+  '<div class="metric"><small>Shocked RAG</small><strong>'+rag.rag+'</strong></div>';
+ text("wGgr",money(shocked.ggr));
+ text("wLevy",money(shocked.levy)+" · "+pctRaw(s.lpmLevy,1));
+ text("wMon",money(shocked.mon)+" · "+pctRaw(s.lpmMonitor,1));
+ text("wNgr",money(shocked.ngr));
+ text("wRoute",money(shocked.route)+" · "+pctRaw(s.lpmRouteShare,0));
+ text("wSite",money(shocked.site)+" · "+pctRaw(100-s.lpmRouteShare,0));
+ text("wFixed",money(shocked.fixed));
+ text("wEv",money(shocked.ev));
+}
 function render(){
- renderHeadlines(); renderRagCards(); renderCharts(); renderBoard(); renderValue(); renderScenariosUI(); save();
+ renderHeadlines(); renderRagCards(); renderCharts(); renderBoard(); renderValue(); renderMarket(); renderLpm(); renderScenariosUI(); save();
  if(!$("summaryModal").hidden)fillSummary();
 }
 function summaryHTML(){
@@ -580,6 +916,13 @@ function summaryHTML(){
  line("Land-to-online migration stress",state.migrate+"%")+
  line("Illustrative provincial levy at risk",money(b.provAtRisk))+
  line("Illustrative national 20% online tax take",money(b.natTax))+
+ '<h3>NGB market &amp; LPM snapshot</h3>'+
+ line("FY2025/26 betting share","73.6% · online 66.0% of GGR")+
+ line("Casino share flip","~70.3% (FY2015/16) → 19.5%")+
+ line("Selected province",(PROVINCES.find(p=>p.id===heatProv)||PROVINCES[0]).name)+
+ line("LPM shocked EBITDA",money(lpmEngine(state.lpmShock).ebitda))+
+ line("LPM shocked equity value",money(lpmEngine(state.lpmShock).equity))+
+ line("LPM RAG",lpmRagOf(lpmEngine(state.lpmShock),lpmEngine(-10)).rag)+
  '<p class="note">Analytical valuation &amp; benchmarking model built on public NGB/JSE disclosures — not regulated FAIS investment advice.</p>'+
  '<p class="note">Adrian Funkey · Thornbird (Cape Town)<br>adrian@thornbird97.com</p>';
 }
@@ -608,8 +951,8 @@ function loadArchetype(id){
  state.multiple=a.rag==="Green"?7.2:a.rag==="Red"?4.8:6.0;
  render(); go("value"); toast("Loaded "+a.name+" into valuation model.");
 }
-const footer='<p><strong>Verified sources:</strong> NGB Annual Report 2025/26; Focus Gaming News, 28 Nov 2026 (NGB data); IOL, 22 Oct 2026 (Treasury tax); Sun International interim results, 4 Sep 2026 &amp; SENS 21 Dec 2026; Tsogo Sun interim disclosures, Nov 2026.</p>'+
- '<p><strong>Illustrative benchmarks:</strong> Property cards and sliders use editable model inputs labelled as illustrative — not audited property-level EBITDA.</p>'+
+const footer='<p><strong>Verified sources:</strong> NGB National Gambling Statistics, FY ending 31 March 2026, published 3 November 2026; NGB Annual Report 2025/26; Focus Gaming News, 28 Nov 2026 (NGB data); IOL, 22 Oct 2026 (Treasury tax); Sun International interim results, 4 Sep 2026 &amp; SENS 21 Dec 2026; Tsogo Sun interim disclosures, Nov 2026.</p>'+
+ '<p><strong>Illustrative benchmarks:</strong> Property cards, LPM levy/split defaults and valuation sliders use editable model inputs labelled as illustrative — not audited property-level EBITDA and not current statutory rates.</p>'+
  '<p>Analytical valuation &amp; benchmarking model built on public NGB/JSE disclosures — not regulated FAIS investment advice.</p>';
 document.querySelectorAll(".foot").forEach(e=>{if(!e.innerHTML.trim())e.innerHTML=footer;});
 
@@ -624,6 +967,18 @@ $("tierFilter").addEventListener("change",e=>{filters.tier=e.target.value;render
 $("ragCards").addEventListener("click",e=>{const b=e.target.closest("[data-load]");if(b)loadArchetype(b.dataset.load);});
 document.querySelectorAll("[data-key]").forEach(e=>e.addEventListener("input",()=>{state[e.dataset.key]=Number(e.value);renderValue();renderScenariosUI();save();}));
 ["migrate","provShare"].forEach(id=>$(id).addEventListener("input",e=>{state[id]=Number(e.target.value);renderBoard();save();}));
+document.querySelectorAll("[data-lpm]").forEach(e=>e.addEventListener("input",()=>{state[e.dataset.lpm]=Number(e.value);renderLpm();renderScenariosUI();save();}));
+document.querySelectorAll("[data-shock]").forEach(e=>e.addEventListener("click",()=>{state.lpmShock=Number(e.dataset.shock);renderLpm();save();}));
+document.querySelectorAll("[data-heat]").forEach(e=>e.addEventListener("click",()=>{
+ document.querySelectorAll("[data-heat]").forEach(b=>b.setAttribute("aria-pressed","false"));
+ e.setAttribute("aria-pressed","true"); heatMode=e.dataset.heat; renderMarket();
+}));
+document.querySelectorAll("[data-sort]").forEach(e=>e.addEventListener("click",()=>{
+ document.querySelectorAll("[data-sort]").forEach(b=>b.setAttribute("aria-pressed","false"));
+ e.setAttribute("aria-pressed","true"); heatSort=e.dataset.sort; renderMarket();
+}));
+$("saHeat").addEventListener("click",e=>{const b=e.target.closest("[data-prov]");if(!b)return;heatProv=b.dataset.prov;renderMarket();});
+$("provBars").addEventListener("click",e=>{const b=e.target.closest("[data-prov]");if(!b)return;heatProv=b.dataset.prov;renderMarket();});
 function openScenarioModal(mode){
  scenarioModalMode=mode;
  $("scenarioModalTitle").textContent=mode==="rename"?"Rename scenario":"New scenario";

@@ -1,4 +1,4 @@
-const CACHE = "thornbird-sa-gaming-radar-v2";
+const CACHE = "thornbird-sa-gaming-radar-v3";
 const SCOPE = "/sa-gaming-radar/";
 const SHELL = [
   "/sa-gaming-radar/",

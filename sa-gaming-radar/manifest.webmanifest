@@ -6,8 +6,8 @@
   "scope": "/sa-gaming-radar/",
   "display": "standalone",
   "orientation": "portrait",
-  "theme_color": "#0F2537",
-  "background_color": "#0F2537",
+  "theme_color": "#0F2340",
+  "background_color": "#0F2340",
   "lang": "en-ZA",
   "icons": [
     {
