@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0F2340">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Health Radar">
+<meta name="application-name" content="Health Radar">
+<meta name="description" content="Thornbird illustrative 2026/27 margin and cash-flow radar for South African independent pharmacies and GP practices.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'none'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://thornbird97.com/sa-health-radar/">
+<link rel="manifest" href="/sa-health-radar/manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="/sa-health-radar/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/sa-health-radar/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/sa-health-radar/icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/sa-health-radar/icon-512.png">
+<title>Thornbird | SA GP &amp; Pharmacy Margin Radar</title>
+<style>
+:root{--navy:#0F2340;--navy2:#19384e;--slate:#475569;--muted:#5d6b79;--gold:#C9973B;--gold-dark:#8a651c;--gold-light:#f7efdd;--bg:#F7F8FA;--line:#e3e7ec;--ink:#142838;--green:#176b50;--green-bg:#e7f4ee;--red:#ad3d2d;--red-bg:#fbece8;--amber:#9a6b12;--amber-bg:#f7efdd;--white:#fff;--shadow:0 2px 10px rgba(15,35,64,.045)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{background:#e8edf0;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:1.4;-webkit-text-size-adjust:100%}
+body{min-height:100vh;min-height:100dvh}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;touch-action:manipulation}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #b88724;outline-offset:2px}
+[hidden]{display:none!important}
+.app{width:100%;max-width:480px;height:100vh;height:100dvh;margin:auto;background:var(--bg);display:flex;flex-direction:column;position:relative;overflow:hidden}
+header{background:var(--navy);color:white;padding:calc(12px + env(safe-area-inset-top)) 18px 12px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex:none}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.logo{width:36px;height:36px;border:1px solid rgba(201,151,59,.7);border-radius:11px;display:grid;place-items:center;color:var(--gold);flex:none}
+.brand strong{display:block;font-size:15px;letter-spacing:2.4px;font-weight:750;line-height:1.1}
+.brand small{display:block;color:#c3ced6;font-size:11px;margin-top:3px;letter-spacing:.2px}
+.demo-pill{border:1px solid #466071;color:#f0d9a8;border-radius:30px;padding:5px 10px;font-size:11px;font-weight:650;white-space:nowrap}
+main{flex:1;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scroll-behavior:auto;padding:18px 16px 24px;scrollbar-width:thin}
+.screen{display:none}.screen.active{display:block}
+.eyebrow{font-size:11px;letter-spacing:1.3px;text-transform:uppercase;font-weight:750;color:var(--gold-dark);margin-bottom:5px}
+h1{font-size:27px;line-height:1.12;letter-spacing:-.7px;color:var(--navy);font-weight:750}
+.sub{color:var(--slate);font-size:13.5px;margin-top:7px;line-height:1.45}
+.villa{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:10px 12px;margin:14px 0 12px;font-size:12.5px;font-weight:650;color:var(--navy)}
+.villa svg{width:19px;height:19px;color:var(--gold-dark);flex:none}
+.villa span{flex:1;min-width:0;overflow-wrap:anywhere}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px;box-shadow:var(--shadow);min-width:0}
+.card h2,.section-title{font-size:16px;line-height:1.25;letter-spacing:-.2px;color:var(--navy);margin-bottom:12px;font-weight:700}
+.hero{background:linear-gradient(135deg,#0F2340,#1c3d53);color:#fff;border-radius:20px;padding:18px;margin-bottom:12px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:150px;height:150px;border:1px solid rgba(201,151,59,.22);border-radius:50%;right:-55px;top:-65px;box-shadow:0 0 0 22px rgba(201,151,59,.05);pointer-events:none}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:8px;position:relative;z-index:1}
+.hero-label{font-size:12px;color:#d5dfe5;font-weight:600}
+.badge{display:inline-flex;align-items:center;border-radius:30px;padding:4px 9px;font-size:11px;font-weight:700;line-height:1.3;white-space:nowrap}
+.badge.red{background:var(--red-bg);color:var(--red)}.badge.green{background:var(--green-bg);color:var(--green)}.badge.gold,.badge.amber{background:var(--gold-light);color:#795715}
+.hero-value{font-size:32px;line-height:1.1;letter-spacing:-1.1px;font-weight:750;margin:10px 0 7px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.hero-value small{font-size:15px;letter-spacing:0;font-weight:500;color:#d5dfe5}
+.hero p{font-size:12.5px;color:#d5dfe5;position:relative;z-index:1}
+.hero p .gold{color:#efd49b;font-weight:700}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:16px;padding:13px 12px;min-width:0;box-shadow:var(--shadow)}
+.kpi .label{font-size:12px;color:var(--slate);font-weight:600;line-height:1.3;min-height:31px}
+.kpi .value{font-size:21px;font-weight:750;letter-spacing:-.5px;color:var(--navy);margin-top:5px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.2}
+.kpi .hint{font-size:11.5px;color:var(--muted);margin-top:4px;line-height:1.35}
+.kpi.alert .value,.kpi.bad .value{color:var(--red)}
+.kpi.good .value{color:var(--green)}.kpi.warn .value{color:var(--amber)}
+.field{margin-top:16px}.field:first-child{margin-top:0}
+.field-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:5px}
+label,.lab{font-size:13px;font-weight:650;color:var(--ink)}
+.output{font-size:14px;font-weight:750;color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
+.money{display:flex;align-items:center;background:var(--bg);border:1px solid #d9e0e5;border-radius:11px;min-height:46px;padding:0 11px;width:100%;min-width:0}
+.money:focus-within{border-color:var(--gold);box-shadow:0 0 0 2px rgba(201,151,59,.18)}
+.money>span{color:var(--slate);font-weight:650;margin-right:5px}
+.money input{border:0;background:transparent;width:100%;min-width:0;height:44px;font-size:16px;font-weight:700;outline:none;font-variant-numeric:tabular-nums;padding:0}
+.money.compact{width:145px;flex:none}
+.money.suffix>span{margin:0 0 0 4px;font-size:13px}
+input[type=range]{-webkit-appearance:none;appearance:none;display:block;width:100%;height:44px;background:transparent;margin:0;cursor:pointer;touch-action:pan-y}
+input[type=range]:focus{outline:none}
+input[type=range]:focus-visible{outline:3px solid #b88724;outline-offset:0;border-radius:8px}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:10px;background:linear-gradient(to right,var(--navy) 0%,var(--navy) var(--p,50%),#dfe5e9 var(--p,50%),#dfe5e9 100%)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:#fff;border:3px solid var(--gold);box-shadow:0 1px 5px rgba(15,35,64,.25);margin-top:-10px}
+input[type=range]::-moz-range-track{height:6px;border-radius:10px;background:#dfe5e9}
+input[type=range]::-moz-range-progress{height:6px;border-radius:10px;background:var(--navy)}
+input[type=range]::-moz-range-thumb{width:21px;height:21px;border-radius:50%;background:#fff;border:3px solid var(--gold)}
+.ticks{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;margin-top:-7px;gap:4px}
+.segment{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#edf0f3;padding:4px;border-radius:13px;margin-top:8px}
+.segment.three{grid-template-columns:1fr 1fr 1fr}
+.segment button{min-height:46px;border-radius:10px;padding:7px 6px;font-size:12.5px;font-weight:650;color:var(--slate);line-height:1.2}
+.segment button[aria-pressed=true]{background:var(--navy);color:#fff;box-shadow:0 2px 5px rgba(15,35,64,.15)}
+.note{font-size:12px;color:var(--slate);line-height:1.5;margin-top:8px}
+.notice{background:var(--gold-light);border:1px solid #eadcbb;color:#634b20;border-radius:13px;padding:11px 12px;font-size:12px;line-height:1.5;margin:12px 0 0}
+.notice.red{background:var(--red-bg);border-color:#f0d2cb;color:#8d382b}
+.notice.green{background:var(--green-bg);border-color:#cce5d9;color:#185d46}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;padding:11px 14px;border-radius:13px;background:var(--navy);color:#fff;font-size:14px;font-weight:700;text-decoration:none;text-align:center}
+.btn.gold{background:var(--gold);color:#0F2340}
+.btn.secondary{background:#fff;color:var(--navy);border:1px solid #d5dde2}
+.btn+.btn{margin-top:9px}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-row{display:grid;grid-template-columns:1fr 1fr;gap:9px}.btn-row .btn+.btn{margin-top:0}
+details{margin-top:12px;border-top:1px solid var(--line);padding-top:2px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:700;color:var(--navy);list-style:none;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:20px;color:var(--gold-dark);font-weight:400}
+details[open]>summary:after{content:"−"}
+details .inner{padding-top:5px}
+.foot{font-size:11px;line-height:1.55;color:var(--muted);padding:3px 3px 8px;overflow-wrap:anywhere}
+.foot p+p{margin-top:7px}
+a{color:#245777;text-underline-offset:2px}
+nav{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-top:1px solid var(--line);padding:5px 4px calc(5px + env(safe-area-inset-bottom));flex:none;z-index:5}
+nav button{min-height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#647180;font-size:10px;font-weight:600;border-radius:12px;padding:3px 1px}
+nav svg{width:21px;height:21px;stroke-width:1.8}
+.scenario-bar{display:flex;align-items:center;gap:6px;padding:8px 10px;background:#fff;border-bottom:1px solid var(--line);flex:none}
+.scenario-bar select{flex:1;min-width:0;height:40px;border:1px solid #d5dde2;border-radius:10px;padding:0 8px;background:var(--bg);font-weight:650;color:var(--navy)}
+.scenario-bar button{flex:none;min-width:40px;height:40px;border-radius:10px;background:var(--bg);border:1px solid var(--line);font-size:11px;font-weight:700;color:var(--navy);padding:0 8px}
+.lead-in{font-size:13px;line-height:1.45;color:var(--slate);margin:0 0 12px}
+.lead-in strong{color:var(--navy)}
+nav button[aria-selected=true]{color:var(--navy);font-weight:750;background:#f6efdf}
+nav button[aria-selected=true] svg{color:#9b7225}
+.stack{display:flex;height:14px;border-radius:20px;overflow:hidden;background:#e8edf0;margin:12px 0 10px}
+.stack i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:11px;color:var(--slate)}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block;flex:none}
+.line{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}
+.line:last-child{border-bottom:0;padding-bottom:0}
+.line span:first-child{color:var(--slate)}
+.line strong{text-align:right;color:var(--navy);font-variant-numeric:tabular-nums}
+.offer{padding:13px 0;border-top:1px solid var(--line)}
+.offer:first-of-type{border-top:0;padding-top:0}
+.offer h3{font-size:14px;color:var(--navy)}
+.offer .price{font-size:21px;font-weight:750;color:var(--navy);letter-spacing:-.4px;margin:4px 0}
+.offer .price small{font-size:12px;font-weight:500;color:var(--slate);letter-spacing:0}
+.contact{background:var(--navy);color:#fff;border-color:var(--navy)}
+.contact .eyebrow{color:#e4c98f}
+.contact h2{color:#fff;font-size:21px;margin-bottom:3px}
+.contact p{color:#d2dde4;font-size:13px}
+.contact .btn{margin-top:14px}
+.avatar{width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-weight:800;font-size:16px;margin-bottom:12px}
+.modal{position:absolute;inset:0;background:rgba(5,17,27,.58);z-index:20;display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:#fff;width:100%;max-height:92%;overflow:auto;border-radius:23px 23px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom))}
+.sheet-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.sheet-head h2{font-size:20px;color:var(--navy)}
+.close{width:44px;height:44px;border-radius:50%;background:var(--bg);font-size:23px;flex:none}
+.summary-actions{margin-top:14px}
+.toast{position:absolute;bottom:85px;left:20px;right:20px;background:var(--navy);color:white;padding:12px 15px;border-radius:12px;text-align:center;font-size:13px;z-index:30;box-shadow:0 5px 20px #0003;pointer-events:none}
+.summary h3{font-size:14px;color:var(--navy);margin:15px 0 3px}
+.summary .line{padding:7px 0}
+.summary textarea{width:100%;min-height:130px;margin-top:10px;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:16px}
+.print-only{display:none}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 12px}
+.fact{background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px 12px;min-width:0}
+.fact small{display:block;font-size:11px;color:var(--slate);font-weight:650;line-height:1.3}
+.fact strong{display:block;font-size:16px;color:var(--navy);margin-top:4px;letter-spacing:-.3px}
+.fact span{display:block;font-size:11px;color:var(--muted);margin-top:3px;line-height:1.35}
+.status-pill{display:inline-flex;align-items:center;border-radius:999px;padding:3px 8px;font-size:11px;font-weight:750}
+.status-pill.good{background:var(--green-bg);color:var(--green)}.status-pill.warn{background:#f7efdd;color:#795715}.status-pill.bad{background:var(--red-bg);color:var(--red)}
+.brief{width:100%;min-height:180px;border:1px solid var(--line);border-radius:12px;padding:10px;font-size:13px;line-height:1.45;background:var(--bg);resize:vertical}
+@media(min-width:700px){
+ body{background:radial-gradient(circle at 20% 10%,#24465d 0,#0F2340 55%,#091b29 100%);padding:24px 0}
+ .app{width:430px;height:calc(100dvh - 48px);min-height:560px;border-radius:36px;border:8px solid #071722;box-shadow:0 0 0 1px #456071,0 30px 80px rgba(0,0,0,.4)}
+ header{padding-top:18px}
+ nav{padding-bottom:10px}
+ .scenario-bar{padding-left:12px;padding-right:12px}
+}
+@media(max-width:360px){
+ main{padding-left:12px;padding-right:12px}.card{padding:13px}.kpi .value{font-size:18px}.money.compact{width:128px}h1{font-size:24px}.hero-value{font-size:26px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{
+ @page{size:A4;margin:14mm}
+ html,body{background:#fff!important;padding:0!important;height:auto!important}
+ .app{display:none!important}
+ header,main,nav,.modal,.toast{display:none!important}
+ .print-only{display:block!important}
+ .print-only h1{margin-bottom:8px}
+ .print-only .line{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<div class="app" id="app">
+<header>
+ <div class="brand"><div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c5-1 8-5 9-12 2 5 5 7 9 7-3 2-5 3-7 3 2 3 4 4 6 5-6 1-10-1-12-3l-5 0Z"/></svg></div><div><strong>THORNBIRD</strong><small>SA · GP &amp; Pharmacy radar</small></div></div>
+ <span class="demo-pill">2026/27 demo</span>
+</header>
+<div class="scenario-bar" role="region" aria-label="Saved practice scenarios">
+ <select id="scenarioSelect" aria-label="Switch practice scenario"></select>
+ <button type="button" id="scenarioNew">New</button>
+ <button type="button" id="scenarioRename">Rename</button>
+ <button type="button" id="scenarioDelete">Delete</button>
+</div>
+<main id="main">
+
+<section class="screen active" id="screen-squeeze" role="tabpanel" aria-labelledby="tab-squeeze">
+ <div class="eyebrow">Live 2026/27 squeeze</div>
+ <h1>Independent practice margins</h1>
+ <p class="lead-in">Plain-English planning for South African independent pharmacy owners and GP practices. Model the cash, tariff and overhead squeeze before the 2027 scheme year locks in.</p>
+ <div class="villa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg><span class="scenario-name">Independent Community Pharmacy (Western Cape)</span></div>
+
+ <div class="hero">
+  <div class="hero-top"><span class="hero-label">Active scenario margin health</span><span class="badge amber" id="homeBadge">Amber</span></div>
+  <div class="hero-value" id="homeHero"></div>
+  <p id="homeHeroText"></p>
+ </div>
+
+ <div class="facts">
+  <div class="fact"><small>Clicks + Link stores</small><strong>26.2%</strong><span>Competition Commission, Nov 2026</span></div>
+  <div class="fact"><small>Dis-Chem + TLC stores</small><strong>14.4%</strong><span>Combined corporate share ~41%</span></div>
+  <div class="fact"><small>Unaffiliated independents</small><strong>26.8%</strong><span>Of SA retail pharmacy stores</span></div>
+  <div class="fact"><small>Discovery Network GP</small><strong>R646.40</strong><span>+4.2% from R620.20 on 1 Jan 2027</span></div>
+ </div>
+
+ <div class="card">
+  <h2>Independent pharmacies</h2>
+  <p class="note" style="margin-top:0">In November 2026 the Competition Commission warned that Clicks plus Link (26.2%) and Dis-Chem plus The Local Choice (14.4%) hold about 41% of South Africa’s roughly R70 billion retail pharmacy market by store count. Unaffiliated independents still run 26.8% of stores, but they compete without the buying power, DSP leverage or front-shop traffic of the two corporate groups.</p>
+ </div>
+ <div class="card">
+  <h2>Independent GPs</h2>
+  <p class="note" style="margin-top:0">From 1 January 2027, Discovery Health’s Network GP consultation rate rises only <strong>+4.2%</strong> (R620.20 → R646.40), while member contributions rise 7.4%–8.9%. Practice overheads in this radar default to 7.5% inflation, so real margins compress unless volume, cash mix or cost control close the gap.</p>
+ </div>
+ <div class="kpis">
+  <div class="kpi" id="homePharmKpi"><div class="label">Pharmacy net margin</div><div class="value" id="homePharmMargin"></div><div class="hint" id="homePharmHint"></div></div>
+  <div class="kpi" id="homeGpKpi"><div class="label">GP net margin before drawings</div><div class="value" id="homeGpMargin"></div><div class="hint" id="homeGpHint"></div></div>
+ </div>
+ <button class="btn" data-go="pharmacy">Open the pharmacy radar →</button>
+ <button class="btn secondary" data-go="gp">Open the GP practice radar →</button>
+ <div class="notice">All default figures are public 2026/27 benchmarks or illustrative defaults for practice planning. This is not clinical, legal, tax or financial advice.</div>
+ <div class="foot" style="margin-top:14px"></div>
+</section>
+
+<section class="screen" id="screen-pharmacy" role="tabpanel" aria-labelledby="tab-pharmacy">
+ <div class="eyebrow">Tab 1 · Independent pharmacy</div>
+ <h1>Margin &amp; cash-flow radar</h1>
+ <p class="sub">Slide script volume, SEP, dispensing margin, front-shop mix, overheads and working-capital days. Figures stay on this device.</p>
+ <div class="villa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><span class="scenario-name">Independent Community Pharmacy (Western Cape)</span></div>
+
+ <div class="hero">
+  <div class="hero-top"><span class="hero-label">RAG margin health</span><span class="badge amber" id="pharmBadge">Amber</span></div>
+  <div class="hero-value" id="pharmHero"></div>
+  <p id="pharmHeroText"></p>
+ </div>
+ <div class="kpis">
+  <div class="kpi"><div class="label">Monthly gross profit</div><div class="value" id="pGpMonth"></div><div class="hint" id="pGpMonthHint"></div></div>
+  <div class="kpi" id="pNopKpi"><div class="label">Net operating profit</div><div class="value" id="pNop"></div><div class="hint" id="pNopHint"></div></div>
+  <div class="kpi"><div class="label">Working capital tied up</div><div class="value" id="pWc"></div><div class="hint">Stock + medical-aid debtors</div></div>
+  <div class="kpi" id="pCashKpi"><div class="label">Cash-release simulator</div><div class="value" id="pCash"></div><div class="hint">−10 stock days and +5% front-shop mix</div></div>
+ </div>
+
+ <div class="card">
+  <h2>Dispensary</h2>
+  <div class="field">
+   <div class="field-head"><label for="scripts">Monthly script volume</label><div class="money compact"><input id="scripts" data-num="scripts" type="text" inputmode="numeric" autocomplete="off"></div></div>
+   <input type="range" id="scriptsRange" data-range="scripts" min="400" max="8000" step="50" aria-label="Monthly script volume slider">
+   <div class="ticks"><span>400</span><span>8 000</span></div>
+  </div>
+  <div class="field">
+   <div class="field-head"><label for="sep">Average SEP per script</label><div class="money compact"><span>R</span><input id="sep" data-money="sep" type="text" inputmode="decimal" autocomplete="off"></div></div>
+   <input type="range" id="sepRange" data-range="sep" min="40" max="600" step="1" aria-label="Average SEP slider">
+  </div>
+  <div class="field">
+   <div class="field-head"><label for="dispFee">Dispensing fee per script</label><div class="money compact"><span>R</span><input id="dispFee" data-money="dispFee" type="text" inputmode="decimal" autocomplete="off"></div></div>
+   <input type="range" id="dispFeeRange" data-range="dispFee" min="10" max="120" step="0.5" aria-label="Dispensing fee slider">
+  </div>
+  <div class="field" id="f-scriptGm"><div class="field-head"><label for="scriptGm">Script gross margin</label><output class="output" id="scriptGm-out" for="scriptGm"></output></div><input type="range" id="scriptGm" data-key="scriptGm" min="8" max="40" step="0.5"><div class="ticks"><span>8%</span><span>40%</span></div></div>
+  <p class="note">Dispensary sales = scripts × (average SEP + dispensing fee). Script gross margin is applied to those sales.</p>
+ </div>
+
+ <div class="card">
+  <h2>Front shop &amp; overheads</h2>
+  <div class="field" id="f-frontShare"><div class="field-head"><label for="frontShare">Front-shop revenue share</label><output class="output" id="frontShare-out" for="frontShare"></output></div><input type="range" id="frontShare" data-key="frontShare" min="5" max="55" step="1"><div class="ticks"><span>5%</span><span>55%</span></div></div>
+  <div class="field" id="f-frontGm"><div class="field-head"><label for="frontGm">Front-shop gross margin</label><output class="output" id="frontGm-out" for="frontGm"></output></div><input type="range" id="frontGm" data-key="frontGm" min="15" max="50" step="0.5"></div>
+  <div class="field">
+   <div class="field-head"><label for="pOverheads">Monthly fixed overheads</label><div class="money compact"><span>R</span><input id="pOverheads" data-money="pOverheads" type="text" inputmode="numeric" autocomplete="off"></div></div>
+   <input type="range" id="pOverheadsRange" data-range="pOverheads" min="40000" max="600000" step="1000" aria-label="Pharmacy overheads slider">
+   <p class="note">Rent, pharmacist salaries, utilities and other fixed monthly costs.</p>
+  </div>
+ </div>
+
+ <div class="card">
+  <h2>Working capital</h2>
+  <div class="field" id="f-stockDays"><div class="field-head"><label for="stockDays">Stock on hand</label><output class="output" id="stockDays-out" for="stockDays"></output></div><input type="range" id="stockDays" data-key="stockDays" min="10" max="90" step="1"><div class="ticks"><span>10 days</span><span>90 days</span></div></div>
+  <div class="field" id="f-pDebtorDays"><div class="field-head"><label for="pDebtorDays">Medical-aid switch / debtor days</label><output class="output" id="pDebtorDays-out" for="pDebtorDays"></output></div><input type="range" id="pDebtorDays" data-key="pDebtorDays" min="7" max="90" step="1"></div>
+  <div class="field" id="f-maShare"><div class="field-head"><label for="maShare">Medical-aid share of dispensary</label><output class="output" id="maShare-out" for="maShare"></output></div><input type="range" id="maShare" data-key="maShare" min="20" max="95" step="1"></div>
+ </div>
+
+ <div class="card">
+  <h2>Gross profit split</h2>
+  <div class="stack" aria-hidden="true"><i id="barDisp" style="background:#0F2340"></i><i id="barFront" style="background:#C9973B"></i></div>
+  <div class="legend"><span><i class="dot" style="background:#0F2340"></i>Dispensary</span><span><i class="dot" style="background:#C9973B"></i>Front shop</span></div>
+  <div class="line"><span>Monthly dispensary gross profit</span><strong id="pDispGp"></strong></div>
+  <div class="line"><span>Monthly front-shop gross profit</span><strong id="pFrontGp"></strong></div>
+  <div class="line"><span>Annual gross profit</span><strong id="pGpYear"></strong></div>
+  <div class="line"><span>Annual net operating profit</span><strong id="pNopYear"></strong></div>
+  <div class="line"><span>Net operating margin</span><strong id="pMargin"></strong></div>
+  <div class="line"><span>Stock tied up</span><strong id="pStock"></strong></div>
+  <div class="line"><span>Medical-aid debtors</span><strong id="pDebtors"></strong></div>
+ </div>
+
+ <div class="card">
+  <h2>Cash-release simulator</h2>
+  <div class="line"><span>Cash released by cutting 10 stock days</span><strong id="pStockRelease"></strong></div>
+  <div class="line"><span>Extra monthly GP from +5% front-shop mix</span><strong id="pMixLift"></strong></div>
+  <div class="line"><span>Combined first-year cash / margin benefit</span><strong id="pCombo"></strong></div>
+  <p class="note" id="pSimNote"></p>
+ </div>
+ <div class="notice" id="pharmNotice"></div>
+ <div class="foot" style="margin-top:14px"></div>
+</section>
+
+<section class="screen" id="screen-gp" role="tabpanel" aria-labelledby="tab-gp">
+ <div class="eyebrow">Tab 2 · Independent GP</div>
+ <h1>Tariff &amp; practice margin radar</h1>
+ <p class="sub">Model Discovery Network, other scheme and cash mix against 2027 overhead inflation. Figures stay on this device.</p>
+ <div class="villa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><span class="scenario-name">Independent Community Pharmacy (Western Cape)</span></div>
+
+ <div class="hero">
+  <div class="hero-top"><span class="hero-label">RAG practice margin</span><span class="badge amber" id="gpBadge">Amber</span></div>
+  <div class="hero-value" id="gpHero"></div>
+  <p id="gpHeroText"></p>
+ </div>
+ <div class="kpis">
+  <div class="kpi" id="gpErodeKpi"><div class="label">Real margin erosion</div><div class="value" id="gpErode"></div><div class="hint">Overhead inflation vs 4.2% tariff hike</div></div>
+  <div class="kpi" id="gpNopKpi"><div class="label">Net profit before drawings</div><div class="value" id="gpNop"></div><div class="hint" id="gpNopHint"></div></div>
+  <div class="kpi"><div class="label">Cash stuck in claims</div><div class="value" id="gpStuck"></div><div class="hint">Rejected + slow medical-aid claims</div></div>
+  <div class="kpi"><div class="label">Offset needed</div><div class="value" id="gpOffset"></div><div class="hint" id="gpOffsetHint"></div></div>
+ </div>
+
+ <div class="card">
+  <h2>Consult volume</h2>
+  <div class="field" id="f-consults"><div class="field-head"><label for="consults">Consultations per day</label><output class="output" id="consults-out" for="consults"></output></div><input type="range" id="consults" data-key="consults" min="8" max="80" step="1"><div class="ticks"><span>8</span><span>80</span></div></div>
+  <div class="field" id="f-workDays"><div class="field-head"><label for="workDays">Working days per month</label><output class="output" id="workDays-out" for="workDays"></output></div><input type="range" id="workDays" data-key="workDays" min="12" max="26" step="1"></div>
+ </div>
+
+ <div class="card">
+  <h2>Scheme mix &amp; tariffs</h2>
+  <div class="field" id="f-discShare"><div class="field-head"><label for="discShare">Discovery Network share</label><output class="output" id="discShare-out" for="discShare"></output></div><input type="range" id="discShare" data-mix="discShare" min="0" max="100" step="1"><p class="note">2027 Network GP consult rate R646.40, up 4.2% from R620.20.</p></div>
+  <div class="field" id="f-schemeShare"><div class="field-head"><label for="schemeShare">Medscheme / Fedhealth / Bonitas share</label><output class="output" id="schemeShare-out" for="schemeShare"></output></div><input type="range" id="schemeShare" data-mix="schemeShare" min="0" max="100" step="1"></div>
+  <div class="line"><span>Cash / private share (remainder)</span><strong id="cashShareOut"></strong></div>
+  <div class="field">
+   <div class="lab" id="repiLabel">REPI2 tier for other schemes</div>
+   <div class="segment three" role="group" aria-labelledby="repiLabel">
+    <button type="button" data-repi="3" aria-pressed="true">Cat 3 · base</button>
+    <button type="button" data-repi="2" aria-pressed="false">Cat 2 · +5%</button>
+    <button type="button" data-repi="1" aria-pressed="false">Cat 1 · +10%</button>
+   </div>
+   <p class="note" id="repiNote">Base planning rate R549, the midpoint of the R538–R560 band.</p>
+  </div>
+  <div class="field">
+   <div class="field-head"><label for="cashRate">Cash / private consult rate</label><div class="money compact"><span>R</span><input id="cashRate" data-money="cashRate" type="text" inputmode="decimal" autocomplete="off"></div></div>
+   <input type="range" id="cashRateRange" data-range="cashRate" min="400" max="1400" step="10" aria-label="Cash consult rate slider">
+  </div>
+  <div class="field">
+   <div class="lab" id="dispDocLabel">Dispensing doctor</div>
+   <div class="segment" role="group" aria-labelledby="dispDocLabel">
+    <button type="button" data-dispdoc="off" aria-pressed="true">Consults only</button>
+    <button type="button" data-dispdoc="on" aria-pressed="false">Dispensing doctor</button>
+   </div>
+  </div>
+  <div class="field" id="dispIncomeField">
+   <div class="field-head"><label for="dispIncome">Dispensing income per consult</label><div class="money compact"><span>R</span><input id="dispIncome" data-money="dispIncome" type="text" inputmode="decimal" autocomplete="off"></div></div>
+  </div>
+ </div>
+
+ <div class="card">
+  <h2>Overheads &amp; claims</h2>
+  <div class="field">
+   <div class="field-head"><label for="gOverheads">Monthly practice overheads</label><div class="money compact"><span>R</span><input id="gOverheads" data-money="gOverheads" type="text" inputmode="numeric" autocomplete="off"></div></div>
+   <input type="range" id="gOverheadsRange" data-range="gOverheads" min="40000" max="500000" step="1000" aria-label="GP overheads slider">
+  </div>
+  <div class="field" id="f-ohInfl"><div class="field-head"><label for="ohInfl">Overhead inflation</label><output class="output" id="ohInfl-out" for="ohInfl"></output></div><input type="range" id="ohInfl" data-key="ohInfl" min="3" max="12" step="0.1"><div class="ticks"><span>3%</span><span>Default 7.5%</span><span>12%</span></div>
+   <p class="note">Compared with the 4.2% Discovery Network tariff hike from 1 January 2027.</p>
+  </div>
+  <div class="field" id="f-gDebtorDays"><div class="field-head"><label for="gDebtorDays">Medical-aid debtor days</label><output class="output" id="gDebtorDays-out" for="gDebtorDays"></output></div><input type="range" id="gDebtorDays" data-key="gDebtorDays" min="7" max="90" step="1"></div>
+  <div class="field" id="f-rejectRate"><div class="field-head"><label for="rejectRate">Claims rejection rate</label><output class="output" id="rejectRate-out" for="rejectRate"></output></div><input type="range" id="rejectRate" data-key="rejectRate" min="0" max="20" step="0.5"></div>
+ </div>
+
+ <div class="card">
+  <h2>2027 real-rate squeeze</h2>
+  <div class="line"><span>Monthly consult + dispensing revenue</span><strong id="gRev"></strong></div>
+  <div class="line"><span>Scheme-linked monthly revenue</span><strong id="gSchemeRev"></strong></div>
+  <div class="line"><span>Missed tariff catch-up vs overhead inflation</span><strong id="gGap"></strong></div>
+  <div class="line"><span>Extra consults / day to offset the squeeze</span><strong id="gNeedConsults"></strong></div>
+  <div class="line"><span>Cash-mix shift needed to offset the squeeze</span><strong id="gNeedCash"></strong></div>
+  <div class="line"><span>Rejected claims cash</span><strong id="gRejected"></strong></div>
+  <div class="line"><span>Slow-claim debtors</span><strong id="gSlow"></strong></div>
+ </div>
+ <div class="notice" id="gpNotice"></div>
+ <div class="foot" style="margin-top:14px"></div>
+</section>
+
+<section class="screen" id="screen-saved" role="tabpanel" aria-labelledby="tab-saved">
+ <div class="eyebrow">Tab 3 · On this device</div>
+ <h1>Saved scenarios &amp; network</h1>
+ <p class="sub">Save, load or delete named pharmacy or GP scenarios. Nothing leaves this phone.</p>
+ <div class="villa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><span class="scenario-name">Independent Community Pharmacy (Western Cape)</span></div>
+ <div class="card">
+  <h2>Saved practice scenarios</h2>
+  <div class="line"><span>Active scenario</span><strong id="cActive"></strong></div>
+  <div class="line"><span>Audience mode</span><strong id="cMode"></strong></div>
+  <div class="line"><span>Saved on this device</span><strong id="cCount"></strong></div>
+  <div class="line"><span>Active RAG status</span><strong id="cRag"></strong></div>
+  <p class="note">Two illustrative presets are preloaded: Independent Community Pharmacy (Western Cape) and 2-Doctor Suburban GP Practice (Cape Town). Use the switcher at the top, or the buttons below.</p>
+  <button class="btn" id="scenarioNew2" style="margin-top:12px">Save current figures as a new scenario</button>
+  <button class="btn secondary" id="scenarioRename2">Rename active scenario</button>
+  <button class="btn secondary" id="scenarioDelete2">Delete active scenario</button>
+ </div>
+ <div class="card">
+  <h2>Executive brief</h2>
+  <p class="note" style="margin-top:0">Copy this plain-text brief into WhatsApp or email.</p>
+  <textarea class="brief" id="briefBox" readonly aria-label="Executive brief text"></textarea>
+  <button class="btn gold" id="copyBrief" style="margin-top:10px">Copy executive brief</button>
+  <button class="btn secondary" id="shareBrief">Share brief</button>
+ </div>
+ <div class="card">
+  <h2>Network &amp; Group Rollout</h2>
+  <div class="offer"><h3>Independent practice subscription</h3><div class="price">R500 <small>/ month</small></div><p class="note">Keep a live margin, cash-flow and 2027 tariff radar on the owner’s phone, with saved scenarios for the accountant or practice manager.</p></div>
+  <div class="offer"><h3>Discounted group licence</h3><div class="price">Network rate <small>on request</small></div><p class="note">Available for ICPA, Link Pharmacy Group, ASAIPA, IPAF and SAPPF member networks that want a shared planning view without handing over patient or claims files.</p></div>
+ </div>
+ <div class="card contact">
+  <div class="avatar">AF</div>
+  <div class="eyebrow">Your local contact</div>
+  <h2>Adrian Funkey · Thornbird</h2>
+  <p>Margin, cash-flow and 2027 tariff planning for independent pharmacies and GP practices.</p>
+  <a class="btn gold" href="mailto:adrian@thornbird97.com?subject=SA%20GP%20and%20Pharmacy%20Margin%20Radar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>adrian@thornbird97.com</a>
+ </div>
+ <button class="btn secondary" id="resetBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>Reset demo presets</button>
+ <div class="notice">All default figures are public 2026/27 benchmarks or illustrative defaults for practice planning. This is not clinical, legal, tax or financial advice.</div>
+ <div class="foot" style="margin-top:14px"></div>
+</section>
+</main>
+<nav role="tablist" aria-label="App screens">
+ <button role="tab" id="tab-squeeze" data-tab="squeeze" aria-controls="screen-squeeze" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Squeeze</span></button>
+ <button role="tab" id="tab-pharmacy" data-tab="pharmacy" aria-controls="screen-pharmacy" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18"/><rect x="4" y="4" width="16" height="16" rx="3"/></svg><span>Pharmacy</span></button>
+ <button role="tab" id="tab-gp" data-tab="gp" aria-controls="screen-gp" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.2"/><path d="M5 20c1.2-3.4 3.6-5 7-5s5.8 1.6 7 5"/></svg><span>GP</span></button>
+ <button role="tab" id="tab-saved" data-tab="saved" aria-controls="screen-saved" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg><span>Saved</span></button>
+</nav>
+
+<div class="modal" id="resetModal" hidden role="dialog" aria-modal="true" aria-labelledby="resetTitle">
+ <div class="sheet">
+  <div class="sheet-head"><h2 id="resetTitle">Reset this demo?</h2><button class="close" data-close aria-label="Cancel reset">×</button></div>
+  <p class="sub" style="margin-bottom:18px">All saved scenarios and inputs will return to the two illustrative 2026/27 presets.</p>
+  <button class="btn" id="confirmReset">Reset demo</button>
+  <button class="btn secondary" data-close>Cancel</button>
+ </div>
+</div>
+<div class="modal" id="scenarioModal" hidden role="dialog" aria-modal="true" aria-labelledby="scenarioModalTitle">
+ <div class="sheet">
+  <div class="sheet-head"><h2 id="scenarioModalTitle">New scenario</h2><button class="close" data-close aria-label="Cancel scenario edit">×</button></div>
+  <div class="field">
+   <div class="field-head"><label for="scenarioNameInput">Scenario name</label></div>
+   <div class="money"><input id="scenarioNameInput" type="text" maxlength="60" autocomplete="off" placeholder="e.g. Bellville pharmacy cash plan"></div>
+  </div>
+  <div class="field">
+   <div class="lab" id="saveModeLabel">Save as</div>
+   <div class="segment" role="group" aria-labelledby="saveModeLabel">
+    <button type="button" data-save-mode="pharmacy" aria-pressed="true">Pharmacy</button>
+    <button type="button" data-save-mode="gp" aria-pressed="false">GP practice</button>
+   </div>
+  </div>
+  <p class="note" id="scenarioModalNote">Saved on this device only. No information is sent anywhere.</p>
+  <button class="btn" id="scenarioModalSave">Save scenario</button>
+  <button class="btn secondary" data-close>Cancel</button>
+ </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</div>
+<div class="print-only summary" id="printContent"></div>
+
+<script>
+(function(){
+"use strict";
+const KEY="thornbird-sa-health-radar-v1", BOOK="thornbird-sa-health-radar-scenarios-v1";
+const PHARM_NAME="Independent Community Pharmacy (Western Cape)";
+const GP_NAME="2-Doctor Suburban GP Practice (Cape Town)";
+const DISC_RATE=646.40, DISC_OLD=620.20, TARIFF_HIKE=4.2, SCHEME_BASE=549;
+const pharmacyDefaults={
+ scripts:2800,sep:185,dispFee:48,scriptGm:24,frontShare:28,frontGm:32,
+ pOverheads:185000,stockDays:45,pDebtorDays:38,maShare:72
+};
+const gpDefaults={
+ consults:36,workDays:21,discShare:42,schemeShare:38,cashRate:820,repi:2,
+ dispDoc:true,dispIncome:95,gOverheads:210000,ohInfl:7.5,gDebtorDays:45,rejectRate:6
+};
+const $=id=>document.getElementById(id);
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+const num=v=>Math.round(v).toLocaleString("en-US").replace(/,/g," ");
+const money=v=>(v<0?"−":"")+"R"+num(Math.abs(v));
+const money1=v=>{
+ const n=Math.abs(v), sign=v<0?"−":"";
+ if(n>=100)return sign+"R"+num(n);
+ return sign+"R"+n.toFixed(2).replace(/\.00$/,"");
+};
+const pct=(v,d=1)=>Number(v).toFixed(d).replace(/\.0$/,"")+"%";
+let book, state, tab="squeeze", lastFocus=null, toastTimer=null, scenarioModalMode="new", saveMode="pharmacy";
+function text(id,v){$(id).textContent=v;}
+function uid(){return "s"+Date.now().toString(36)+Math.random().toString(36).slice(2,7);}
+function cleanName(v){return String(v||"").replace(/\s+/g," ").trim().slice(0,60);}
+function cloneState(s){return JSON.parse(JSON.stringify(s));}
+function freshPharmacy(){return {mode:"pharmacy",pharmacy:{...pharmacyDefaults},gp:{...gpDefaults}};}
+function freshGp(){return {mode:"gp",pharmacy:{...pharmacyDefaults},gp:{...gpDefaults}};}
+function readNums(src, defs){
+ const out={...defs};
+ if(!src||typeof src!=="object")return out;
+ for(const k of Object.keys(defs)){
+  if(typeof defs[k]==="boolean"){if(typeof src[k]==="boolean")out[k]=src[k];}
+  else if(typeof src[k]==="number"&&Number.isFinite(src[k]))out[k]=src[k];
+ }
+ return out;
+}
+function readState(p){
+ const mode=p&&p.mode==="gp"?"gp":"pharmacy";
+ return {mode,pharmacy:readNums(p&&p.pharmacy,pharmacyDefaults),gp:readNums(p&&p.gp,gpDefaults)};
+}
+function exampleBook(){
+ return {activeId:"pharm",scenarios:[
+  {id:"pharm",name:PHARM_NAME,state:freshPharmacy()},
+  {id:"gp",name:GP_NAME,state:freshGp()}
+ ]};
+}
+function loadBook(){
+ try{
+  const raw=localStorage.getItem(BOOK);
+  if(raw){
+   const p=JSON.parse(raw);
+   if(p&&Array.isArray(p.scenarios)&&p.scenarios.length){
+    const scenarios=p.scenarios.map((sc,i)=>({
+     id:typeof sc.id==="string"&&sc.id?sc.id:("s"+i),
+     name:cleanName(sc.name)||("Scenario "+(i+1)),
+     state:readState(sc.state)
+    }));
+    const activeId=scenarios.some(sc=>sc.id===p.activeId)?p.activeId:scenarios[0].id;
+    return {activeId,scenarios};
+   }
+  }
+ }catch(e){}
+ return exampleBook();
+}
+function activeScenario(){return book.scenarios.find(sc=>sc.id===book.activeId)||book.scenarios[0];}
+function activeState(){return activeScenario().state;}
+book=loadBook();
+state=activeState();
+function save(){
+ try{
+  activeScenario().state=state;
+  localStorage.setItem(BOOK,JSON.stringify(book));
+  localStorage.setItem(KEY,JSON.stringify(state));
+ }catch(e){}
+}
+function limits(k){
+ return ({
+  scripts:[400,8000],sep:[40,600],dispFee:[10,120],scriptGm:[8,40],frontShare:[5,55],frontGm:[15,50],
+  pOverheads:[40000,600000],stockDays:[10,90],pDebtorDays:[7,90],maShare:[20,95],
+  consults:[8,80],workDays:[12,26],discShare:[0,100],schemeShare:[0,100],cashRate:[400,1400],
+  dispIncome:[0,250],gOverheads:[40000,500000],ohInfl:[3,12],gDebtorDays:[7,90],rejectRate:[0,20],repi:[1,3]
+ })[k]||null;
+}
+function normalise(){
+ const p=state.pharmacy,g=state.gp;
+ for(const k of Object.keys(pharmacyDefaults)){
+  const lim=limits(k); if(lim)p[k]=clamp(Number(p[k])||0,lim[0],lim[1]);
+ }
+ for(const k of Object.keys(gpDefaults)){
+  if(k==="dispDoc"){g.dispDoc=!!g.dispDoc;continue;}
+  const lim=limits(k); if(lim)g[k]=clamp(Number(g[k])||0,lim[0],lim[1]);
+ }
+ p.scripts=Math.round(p.scripts); p.stockDays=Math.round(p.stockDays); p.pDebtorDays=Math.round(p.pDebtorDays);
+ g.consults=Math.round(g.consults); g.workDays=Math.round(g.workDays); g.repi=[1,2,3].includes(g.repi)?g.repi:2;
+ if(g.discShare+g.schemeShare>100){
+  const extra=g.discShare+g.schemeShare-100;
+  if(g.schemeShare>=extra)g.schemeShare-=extra; else {g.discShare=clamp(g.discShare- (extra-g.schemeShare),0,100); g.schemeShare=0;}
+ }
+ g.discShare=clamp(g.discShare,0,100); g.schemeShare=clamp(g.schemeShare,0,100-g.discShare);
+}
+function ragFromMargin(margin, extraRed){
+ if(extraRed || margin<3)return {key:"red",label:"Red",cls:"red",pill:"bad"};
+ if(margin<8)return {key:"amber",label:"Amber",cls:"amber",pill:"warn"};
+ return {key:"green",label:"Green",cls:"green",pill:"good"};
+}
+function gpRag(margin, erosionShare){
+ if(margin<20 || erosionShare>8)return {key:"red",label:"Red",cls:"red",pill:"bad"};
+ if(margin<35 || erosionShare>3)return {key:"amber",label:"Amber",cls:"amber",pill:"warn"};
+ return {key:"green",label:"Green",cls:"green",pill:"good"};
+}
+function schemeRate(repi){
+ if(repi===1)return SCHEME_BASE*1.10;
+ if(repi===2)return SCHEME_BASE*1.05;
+ return SCHEME_BASE;
+}
+function calcPharmacy(p){
+ const dispSales=p.scripts*(p.sep+p.dispFee);
+ const totalSales=dispSales/Math.max(0.05,1-p.frontShare/100);
+ const frontSales=totalSales-dispSales;
+ const dispGp=dispSales*(p.scriptGm/100);
+ const frontGp=frontSales*(p.frontGm/100);
+ const gp=dispGp+frontGp;
+ const nop=gp-p.pOverheads;
+ const margin=totalSales?nop/totalSales*100:0;
+ const cogs=Math.max(0,totalSales-gp);
+ const stock=cogs/30*p.stockDays;
+ const debtors=dispSales*(p.maShare/100)*p.pDebtorDays/30;
+ const wc=stock+debtors;
+ const stockRelease=cogs/30*10;
+ const newFront=Math.min(55,p.frontShare+5);
+ const newFrontSales=totalSales*(newFront/100);
+ const newDispSales=totalSales-newFrontSales;
+ const mixLift=(newDispSales*(p.scriptGm/100)+newFrontSales*(p.frontGm/100))-gp;
+ const combo=stockRelease+mixLift*12;
+ const rag=ragFromMargin(margin, nop<0 || p.stockDays>70 || p.pDebtorDays>60);
+ return {dispSales,frontSales,totalSales,dispGp,frontGp,gp,nop,margin,cogs,stock,debtors,wc,stockRelease,mixLift,combo,newFront,rag};
+}
+function calcGp(g){
+ const consultsMonth=g.consults*g.workDays;
+ const cashShare=Math.max(0,100-g.discShare-g.schemeShare);
+ const rate=schemeRate(g.repi);
+ const discRev=consultsMonth*(g.discShare/100)*DISC_RATE;
+ const schemeRev=consultsMonth*(g.schemeShare/100)*rate;
+ const cashRev=consultsMonth*(cashShare/100)*g.cashRate;
+ const dispRev=g.dispDoc?consultsMonth*g.dispIncome:0;
+ const revenue=discRev+schemeRev+cashRev+dispRev;
+ const schemeLinked=discRev+schemeRev;
+ const nop=revenue-g.gOverheads;
+ const margin=revenue?nop/revenue*100:0;
+ const gap=schemeLinked*Math.max(0,g.ohInfl-TARIFF_HIKE)/100;
+ const erosionShare=revenue?gap/revenue*100:0;
+ const blended=consultsMonth?revenue/consultsMonth:0;
+ const needConsultsDay=blended?gap/blended/g.workDays:0;
+ const cashUplift=Math.max(0,g.cashRate-DISC_RATE);
+ const needCashPp=cashUplift&&consultsMonth? (gap/cashUplift)/consultsMonth*100 : 0;
+ const rejected=schemeLinked*(g.rejectRate/100);
+ const slow=schemeLinked*g.gDebtorDays/30;
+ const stuck=rejected+slow;
+ const rag=gpRag(margin, erosionShare);
+ return {consultsMonth,cashShare,rate,discRev,schemeRev,cashRev,dispRev,revenue,schemeLinked,nop,margin,gap,erosionShare,blended,needConsultsDay,needCashPp,rejected,slow,stuck,rag};
+}
+function setBadge(id,label,kind){const e=$(id);e.textContent=label;e.className="badge "+kind;}
+function setRange(id,val,min,max){
+ const e=$(id); if(!e)return;
+ e.min=min;e.max=max;e.value=val;
+ e.style.setProperty("--p",(max>min?(val-min)/(max-min)*100:0)+"%");
+}
+function render(){
+ normalise();
+ const s=state, p=s.pharmacy, g=s.gp, pc=calcPharmacy(p), gc=calcGp(g);
+ const activeRag=s.mode==="gp"?gc.rag:pc.rag;
+ document.querySelectorAll(".scenario-name").forEach(e=>e.textContent=activeScenario().name);
+ renderScenarios();
+
+ document.querySelectorAll("[data-key]").forEach(e=>{
+  const k=e.dataset.key, src=(k in pharmacyDefaults)?p:g, lim=limits(k)||[0,100], val=src[k];
+  setRange(e.id,val,lim[0],lim[1]);
+  let out=String(val);
+  if(["scriptGm","frontShare","frontGm","maShare","discShare","schemeShare","ohInfl","rejectRate"].includes(k))out=pct(val, k==="ohInfl"||k==="scriptGm"||k==="frontGm"||k==="rejectRate"?1:0);
+  if(["stockDays","pDebtorDays","gDebtorDays"].includes(k))out=val+" days";
+  if(k==="consults")out=val+" / day";
+  if(k==="workDays")out=val+" days";
+  if($(e.id+"-out"))text(e.id+"-out",out);
+ });
+ setRange("scriptsRange",p.scripts,400,8000);
+ setRange("sepRange",p.sep,40,600);
+ setRange("dispFeeRange",p.dispFee,10,120);
+ setRange("pOverheadsRange",p.pOverheads,40000,600000);
+ setRange("cashRateRange",g.cashRate,400,1400);
+ setRange("gOverheadsRange",g.gOverheads,40000,500000);
+ document.querySelectorAll("[data-num]").forEach(e=>{if(document.activeElement!==e)e.value=num(p[e.dataset.num]);});
+ document.querySelectorAll("[data-money]").forEach(e=>{
+  if(document.activeElement===e)return;
+  const k=e.dataset.money, src=(k in pharmacyDefaults)?p:g;
+  e.value=(k==="sep"||k==="dispFee"||k==="cashRate"||k==="dispIncome")?String(src[k]):num(src[k]);
+ });
+ document.querySelectorAll("[data-repi]").forEach(e=>e.setAttribute("aria-pressed",String(Number(e.dataset.repi)===g.repi)));
+ document.querySelectorAll("[data-dispdoc]").forEach(e=>e.setAttribute("aria-pressed",String((e.dataset.dispdoc==="on")===g.dispDoc)));
+ $("dispIncomeField").hidden=!g.dispDoc;
+ text("cashShareOut",pct(gc.cashShare,0));
+ text("repiNote","Cat "+g.repi+" planning rate "+money1(gc.rate)+" · base R549 is the midpoint of the R538–R560 band.");
+
+ setBadge("homeBadge",activeRag.label+" · "+(s.mode==="gp"?"GP":"Pharmacy"),activeRag.cls);
+ $("homeHero").innerHTML=(s.mode==="gp"?money(gc.nop):money(pc.nop))+"<small> / month</small>";
+ $("homeHeroText").innerHTML=s.mode==="gp"
+  ?'<span class="gold">'+pct(gc.margin)+' margin before drawings</span> · real-rate gap '+money(gc.gap)+' / month'
+  :'<span class="gold">'+pct(pc.margin)+' net margin</span> · '+money(pc.wc)+' working capital tied up';
+ text("homePharmMargin",pct(pc.margin));
+ text("homePharmHint",pc.rag.label+" · "+money(pc.nop)+" net / month");
+ $("homePharmKpi").className="kpi "+(pc.rag.key==="green"?"good":pc.rag.key==="amber"?"warn":"bad");
+ text("homeGpMargin",pct(gc.margin));
+ text("homeGpHint",gc.rag.label+" · "+money(gc.nop)+" before drawings");
+ $("homeGpKpi").className="kpi "+(gc.rag.key==="green"?"good":gc.rag.key==="amber"?"warn":"bad");
+
+ setBadge("pharmBadge",pc.rag.label+" margin",pc.rag.cls);
+ $("pharmHero").innerHTML=money(pc.nop)+"<small> net / month</small>";
+ $("pharmHeroText").innerHTML='<span class="gold">'+pct(pc.margin)+' net operating margin</span> · '+money(pc.totalSales)+' monthly sales';
+ text("pGpMonth",money(pc.gp));
+ text("pGpMonthHint","Dispensary "+money(pc.dispGp)+" · front shop "+money(pc.frontGp));
+ text("pNop",money(pc.nop));
+ text("pNopHint",pct(pc.margin)+" of monthly sales");
+ $("pNopKpi").className="kpi "+(pc.nop<0?"bad":pc.rag.key==="green"?"good":"warn");
+ text("pWc",money(pc.wc));
+ text("pCash",money(pc.combo));
+ $("pCashKpi").className="kpi good";
+ const gpTotal=Math.max(1,pc.gp);
+ $("barDisp").style.width=(pc.dispGp/gpTotal*100)+"%";
+ $("barFront").style.width=(pc.frontGp/gpTotal*100)+"%";
+ text("pDispGp",money(pc.dispGp));
+ text("pFrontGp",money(pc.frontGp));
+ text("pGpYear",money(pc.gp*12));
+ text("pNopYear",money(pc.nop*12));
+ text("pMargin",pct(pc.margin));
+ text("pStock",money(pc.stock));
+ text("pDebtors",money(pc.debtors));
+ text("pStockRelease",money(pc.stockRelease));
+ text("pMixLift",money(pc.mixLift));
+ text("pCombo",money(pc.combo));
+ text("pSimNote","Holding dispensary sales constant, a +5 point front-shop mix lift takes front-shop share from "+pct(p.frontShare,0)+" to "+pct(pc.newFront,0)+". Combined benefit = 10 days of stock cash plus 12 months of the extra gross profit.");
+ $("pharmNotice").className="notice "+(pc.rag.key==="green"?"green":pc.rag.key==="red"?"red":"");
+ $("pharmNotice").textContent=pc.rag.key==="green"
+  ?"Green: net margin is at or above 8% and working-capital days are inside the planning band."
+  :pc.rag.key==="amber"
+   ?"Amber: margin is thin or working capital is stretching. Use the cash-release simulator before adding stock or staff."
+   :"Red: net margin is below 3%, negative, or stock / debtor days are outside a safe independent-pharmacy band.";
+
+ setBadge("gpBadge",gc.rag.label+" practice",gc.rag.cls);
+ $("gpHero").innerHTML=money(gc.nop)+"<small> before drawings</small>";
+ $("gpHeroText").innerHTML='<span class="gold">'+pct(gc.margin)+' margin</span> · '+gc.consultsMonth+' consults / month';
+ text("gpErode",money(gc.gap));
+ $("gpErodeKpi").className="kpi "+(gc.gap>0?"bad":"good");
+ text("gpNop",money(gc.nop));
+ text("gpNopHint",money(gc.revenue)+" revenue − "+money(g.gOverheads)+" overheads");
+ $("gpNopKpi").className="kpi "+(gc.rag.key==="green"?"good":gc.rag.key==="amber"?"warn":"bad");
+ text("gpStuck",money(gc.stuck));
+ text("gpOffset",gc.needConsultsDay.toFixed(1)+" / day");
+ text("gpOffsetHint","or +"+gc.needCashPp.toFixed(1)+" pp cash mix");
+ text("gRev",money(gc.revenue));
+ text("gSchemeRev",money(gc.schemeLinked));
+ text("gGap",money(gc.gap));
+ text("gNeedConsults",gc.needConsultsDay.toFixed(1)+" consults / day");
+ text("gNeedCash","+"+gc.needCashPp.toFixed(1)+" percentage points");
+ text("gRejected",money(gc.rejected));
+ text("gSlow",money(gc.slow));
+ $("gpNotice").className="notice "+(gc.rag.key==="green"?"green":gc.rag.key==="red"?"red":"");
+ $("gpNotice").textContent="Real margin erosion = scheme-linked revenue × (overhead inflation − 4.2% tariff hike). Discovery Network rate used here is R646.40 from 1 January 2027.";
+
+ text("cActive",activeScenario().name);
+ text("cMode",s.mode==="gp"?"Independent GP":"Independent pharmacy");
+ text("cCount",book.scenarios.length+(book.scenarios.length===1?" scenario":" scenarios"));
+ text("cRag",activeRag.label);
+ $("briefBox").value=briefText();
+ $("printContent").textContent=briefText();
+ save();
+}
+function renderScenarios(){
+ const sel=$("scenarioSelect");
+ sel.innerHTML=book.scenarios.map(sc=>'<option value="'+sc.id+'">'+sc.name.replace(/[&<>"]/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[ch]))+'</option>').join("");
+ sel.value=book.activeId;
+ $("scenarioDelete").disabled=book.scenarios.length<2;
+ $("scenarioDelete2").disabled=book.scenarios.length<2;
+}
+function briefText(){
+ const s=state, pc=calcPharmacy(s.pharmacy), gc=calcGp(s.gp);
+ const lines=[
+  "Thornbird SA GP & Pharmacy Margin Radar",
+  "Scenario: "+activeScenario().name,
+  "Mode: "+(s.mode==="gp"?"Independent GP":"Independent pharmacy"),
+  "",
+  "PHARMACY",
+  "Scripts / month: "+num(s.pharmacy.scripts),
+  "Average SEP: "+money1(s.pharmacy.sep)+" · dispensing fee "+money1(s.pharmacy.dispFee),
+  "Monthly sales: "+money(pc.totalSales),
+  "Gross profit: "+money(pc.gp)+" (dispensary "+money(pc.dispGp)+" · front shop "+money(pc.frontGp)+")",
+  "Net operating profit: "+money(pc.nop)+" · margin "+pct(pc.margin),
+  "Working capital: "+money(pc.wc)+" (stock "+money(pc.stock)+" · debtors "+money(pc.debtors)+")",
+  "Cash-release simulator: "+money(pc.combo),
+  "RAG: "+pc.rag.label,
+  "",
+  "GP PRACTICE",
+  "Consults: "+s.gp.consults+"/day × "+s.gp.workDays+" days",
+  "Mix: Discovery "+pct(s.gp.discShare,0)+" · other schemes "+pct(s.gp.schemeShare,0)+" · cash "+pct(gc.cashShare,0),
+  "Discovery Network rate: R646.40 · other-scheme rate "+money1(gc.rate),
+  "Monthly revenue: "+money(gc.revenue),
+  "Net profit before drawings: "+money(gc.nop)+" · margin "+pct(gc.margin),
+  "Real margin erosion: "+money(gc.gap)+" / month",
+  "Cash stuck in claims: "+money(gc.stuck),
+  "Offset: "+gc.needConsultsDay.toFixed(1)+" extra consults/day or +"+gc.needCashPp.toFixed(1)+" pp cash mix",
+  "RAG: "+gc.rag.label,
+  "",
+  "Public 2026/27 benchmarks: Competition Commission Nov 2026 store shares; Discovery Network GP R620.20 → R646.40 (+4.2%) from 1 Jan 2027; member contributions +7.4% to +8.9%.",
+  "Illustrative planning figures only. Not clinical, legal, tax or financial advice.",
+  "Adrian Funkey · Thornbird · adrian@thornbird97.com"
+ ];
+ return lines.join("\n");
+}
+function toast(msg){const t=$("toast");t.textContent=msg;t.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.hidden=true,2600);}
+function openModal(id){lastFocus=document.activeElement;$(id).hidden=false;$(id).querySelector("button").focus();}
+function closeModals(){document.querySelectorAll(".modal").forEach(m=>m.hidden=true);if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+function go(name){
+ tab=name;
+ document.querySelectorAll(".screen").forEach(e=>e.classList.toggle("active",e.id==="screen-"+name));
+ document.querySelectorAll("[data-tab]").forEach(e=>{const on=e.dataset.tab===name;e.setAttribute("aria-selected",String(on));e.tabIndex=on?0:-1;});
+ $("main").scrollTop=0;
+}
+function parse(v){return Number(String(v).replace(/[^0-9.]/g,""));}
+
+const footer='<p><strong>Disclaimer.</strong> All default figures are public 2026/27 benchmarks or illustrative defaults for practice planning. This radar is not clinical, legal, tax or financial advice.</p>'+
+ '<p><strong>Pharmacy market:</strong> Competition Commission impact study published 20 November 2026. By store count, Clicks + Link 26.16%, Dis-Chem + The Local Choice 14.42%, unaffiliated independents 26.81%. Trade press places the retail pharmacy market at about R70 billion a year.</p>'+
+ '<p><strong>GP tariffs:</strong> Discovery Health Network GP consultation rate R620.20 rising 4.2% to R646.40 from 1 January 2027. Discovery Health Medical Scheme 2027 contributions rise 7.4%–8.9% by plan. Other-scheme base R538–R560 is an illustrative planning band; REPI2 tiers apply +5% (Cat 2) or +10% (Cat 1).</p>'+
+ '<p>Confirm scheme rates, SEP, dispensing fees, buying terms and tax with the relevant scheme, SAPC, SARS and your accountant before acting.</p>';
+document.querySelectorAll(".foot").forEach(e=>{if(!e.innerHTML.trim())e.innerHTML=footer;});
+
+document.querySelectorAll("[data-tab]").forEach(e=>e.addEventListener("click",()=>go(e.dataset.tab)));
+document.querySelectorAll("[data-go]").forEach(e=>e.addEventListener("click",()=>go(e.dataset.go)));
+document.querySelector("nav").addEventListener("keydown",e=>{
+ if(!["ArrowLeft","ArrowRight","Home","End"].includes(e.key))return;
+ const tabs=Array.from(document.querySelectorAll("[data-tab]"));let i=tabs.findIndex(t=>t.dataset.tab===tab);
+ if(e.key==="ArrowRight")i=(i+1)%tabs.length;
+ if(e.key==="ArrowLeft")i=(i+tabs.length-1)%tabs.length;
+ if(e.key==="Home")i=0;if(e.key==="End")i=tabs.length-1;
+ e.preventDefault();go(tabs[i].dataset.tab);tabs[i].focus();
+});
+document.querySelectorAll("[data-key]").forEach(e=>e.addEventListener("input",()=>{
+ const k=e.dataset.key, src=(k in pharmacyDefaults)?state.pharmacy:state.gp;
+ src[k]=Number(e.value); render();
+}));
+document.querySelectorAll("[data-range]").forEach(e=>e.addEventListener("input",()=>{
+ const k=e.dataset.range, src=(k in pharmacyDefaults)?state.pharmacy:state.gp;
+ src[k]=Number(e.value); render();
+}));
+document.querySelectorAll("[data-mix]").forEach(e=>e.addEventListener("input",()=>{
+ const k=e.dataset.mix; state.gp[k]=Number(e.value);
+ if(state.gp.discShare+state.gp.schemeShare>100){
+  if(k==="discShare")state.gp.schemeShare=100-state.gp.discShare;
+  else state.gp.discShare=100-state.gp.schemeShare;
+ }
+ render();
+}));
+document.querySelectorAll("[data-num]").forEach(e=>{
+ e.addEventListener("input",()=>{
+  if(e.value.trim()==="")return;
+  const v=parse(e.value),k=e.dataset.num,[a,b]=limits(k);
+  if(Number.isFinite(v)&&v>=a&&v<=b){state.pharmacy[k]=v;render();}
+ });
+ e.addEventListener("change",()=>{
+  const k=e.dataset.num,[a,b]=limits(k);let v=parse(e.value);
+  if(e.value.trim()===""||!Number.isFinite(v))v=state.pharmacy[k];
+  state.pharmacy[k]=clamp(v,a,b);e.value=num(state.pharmacy[k]);render();
+ });
+});
+document.querySelectorAll("[data-money]").forEach(e=>{
+ e.addEventListener("input",()=>{
+  if(e.value.trim()==="")return;
+  const v=parse(e.value),k=e.dataset.money,[a,b]=limits(k);
+  const src=(k in pharmacyDefaults)?state.pharmacy:state.gp;
+  if(Number.isFinite(v)&&v>=a&&v<=b){src[k]=v;render();}
+ });
+ e.addEventListener("change",()=>{
+  const k=e.dataset.money,[a,b]=limits(k);let v=parse(e.value);
+  const src=(k in pharmacyDefaults)?state.pharmacy:state.gp;
+  if(e.value.trim()===""||!Number.isFinite(v))v=src[k];
+  src[k]=clamp(v,a,b);render();
+ });
+});
+document.querySelectorAll("[data-repi]").forEach(e=>e.addEventListener("click",()=>{state.gp.repi=Number(e.dataset.repi);render();}));
+document.querySelectorAll("[data-dispdoc]").forEach(e=>e.addEventListener("click",()=>{state.gp.dispDoc=e.dataset.dispdoc==="on";render();}));
+document.querySelectorAll("[data-save-mode]").forEach(e=>e.addEventListener("click",()=>{
+ saveMode=e.dataset.saveMode;
+ document.querySelectorAll("[data-save-mode]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.saveMode===saveMode)));
+}));
+async function copyBrief(){
+ const t=briefText();
+ try{
+  if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(t);toast("Executive brief copied.");return;}
+ }catch(e){}
+ const f=$("briefBox");f.focus();f.select();
+ let ok=false;try{ok=document.execCommand("copy");}catch(e){}
+ toast(ok?"Executive brief copied.":"Select and copy the brief text.");
+}
+$("copyBrief").addEventListener("click",copyBrief);
+$("shareBrief").addEventListener("click",async()=>{
+ if(navigator.share){
+  try{await navigator.share({title:"Thornbird — SA GP & Pharmacy Margin Radar",text:briefText()});}
+  catch(e){if(e.name!=="AbortError")await copyBrief();}
+ }else await copyBrief();
+});
+$("resetBtn").addEventListener("click",()=>openModal("resetModal"));
+$("confirmReset").addEventListener("click",()=>{
+ try{localStorage.removeItem(KEY);localStorage.removeItem(BOOK);}catch(e){}
+ book=exampleBook();state=activeState();closeModals();render();go("squeeze");toast("Demo reset to the two illustrative presets.");
+});
+function openScenarioModal(mode){
+ scenarioModalMode=mode;
+ saveMode=state.mode;
+ document.querySelectorAll("[data-save-mode]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.saveMode===saveMode)));
+ $("scenarioModalTitle").textContent=mode==="rename"?"Rename scenario":"New scenario";
+ $("scenarioModalSave").textContent=mode==="rename"?"Save name":"Save scenario";
+ $("scenarioNameInput").value=mode==="rename"?activeScenario().name:"";
+ $("scenarioModalNote").textContent=mode==="rename"?"The new name stays on this device only.":"Copies the current figures into a new named scenario on this device.";
+ $("saveModeLabel").parentElement.hidden=mode==="rename";
+ openModal("scenarioModal");
+ $("scenarioNameInput").focus();
+}
+$("scenarioNew").addEventListener("click",()=>openScenarioModal("new"));
+$("scenarioNew2").addEventListener("click",()=>openScenarioModal("new"));
+$("scenarioRename").addEventListener("click",()=>openScenarioModal("rename"));
+$("scenarioRename2").addEventListener("click",()=>openScenarioModal("rename"));
+function deleteScenario(){
+ if(book.scenarios.length<2){toast("Keep at least one scenario.");return;}
+ const name=activeScenario().name;
+ book.scenarios=book.scenarios.filter(sc=>sc.id!==book.activeId);
+ book.activeId=book.scenarios[0].id;
+ state=activeState();
+ render();toast("Deleted "+name+".");
+}
+$("scenarioDelete").addEventListener("click",deleteScenario);
+$("scenarioDelete2").addEventListener("click",deleteScenario);
+$("scenarioSelect").addEventListener("change",()=>{
+ const next=book.scenarios.find(sc=>sc.id===$("scenarioSelect").value);
+ if(!next)return;
+ activeScenario().state=state;
+ book.activeId=next.id;
+ state=activeState();
+ render();
+ go(state.mode==="gp"?"gp":"pharmacy");
+ toast("Switched to "+next.name+".");
+});
+$("scenarioModalSave").addEventListener("click",()=>{
+ const name=cleanName($("scenarioNameInput").value);
+ if(!name){toast("Enter a scenario name.");$("scenarioNameInput").focus();return;}
+ if(scenarioModalMode==="rename"){
+  activeScenario().name=name;
+  closeModals();render();toast("Scenario renamed.");
+  return;
+ }
+ activeScenario().state=cloneState(state);
+ const id=uid();
+ const next=cloneState(state);
+ next.mode=saveMode;
+ book.scenarios.push({id,name,state:next});
+ book.activeId=id;
+ state=activeState();
+ closeModals();render();go(saveMode==="gp"?"gp":"pharmacy");toast("Saved "+name+" on this device.");
+});
+document.querySelectorAll("[data-close]").forEach(e=>e.addEventListener("click",closeModals));
+document.querySelectorAll(".modal").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)closeModals();}));
+document.addEventListener("keydown",e=>{
+ const m=Array.from(document.querySelectorAll(".modal")).find(x=>!x.hidden);
+ if(!m)return;
+ if(e.key==="Escape")closeModals();
+ if(e.key==="Tab"){
+  const f=Array.from(m.querySelectorAll("button,a[href],textarea,input,select")).filter(x=>!x.hidden&&!x.disabled);
+  if(!f.length)return;
+  if(e.shiftKey&&document.activeElement===f[0]){e.preventDefault();f[f.length-1].focus();}
+  else if(!e.shiftKey&&document.activeElement===f[f.length-1]){e.preventDefault();f[0].focus();}
+ }
+});
+window.addEventListener("beforeprint",()=>{$("printContent").textContent=briefText();});
+render();go(state.mode==="gp"?"gp":"squeeze");
+})();
+</script>
+<script>
+if(location.pathname==="/sa-health-radar"){history.replaceState(null,"","/sa-health-radar/"+location.search+location.hash);}
+if("serviceWorker" in navigator){
+ window.addEventListener("load",function(){
+  navigator.serviceWorker.register("/sa-health-radar/sw.js",{scope:"/sa-health-radar/"}).catch(function(){});
+ });
+}
+</script>
+</body>
+</html>
