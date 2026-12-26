@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0F2537">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Trust Radar">
+<meta name="application-name" content="Trust Radar">
+<meta name="description" content="Thornbird illustrative South African family-trust Section 7C and SARS penalty planner.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'none'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://thornbird97.com/sa-trust-radar/">
+<link rel="manifest" href="/sa-trust-radar/manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="/sa-trust-radar/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/sa-trust-radar/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/sa-trust-radar/icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/sa-trust-radar/icon-512.png">
+<title>Thornbird | SA Trust &amp; 7C Radar</title>
+<style>
+:root{--navy:#0F2537;--navy2:#19384e;--slate:#475569;--muted:#5d6b79;--gold:#C89B3C;--gold-dark:#8a651c;--gold-light:#f7efdd;--bg:#F7F8FA;--line:#e3e7ec;--ink:#142838;--green:#176b50;--green-bg:#e7f4ee;--red:#ad3d2d;--red-bg:#fbece8;--amber:#9a6b12;--amber-bg:#f7efdd;--white:#fff;--shadow:0 2px 10px rgba(15,37,55,.045)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{background:#e8edf0;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:1.4;-webkit-text-size-adjust:100%}
+body{min-height:100vh;min-height:100dvh}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;touch-action:manipulation}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #b88724;outline-offset:2px}
+[hidden]{display:none!important}
+.app{width:100%;max-width:480px;height:100vh;height:100dvh;margin:auto;background:var(--bg);display:flex;flex-direction:column;position:relative;overflow:hidden}
+header{background:var(--navy);color:white;padding:calc(12px + env(safe-area-inset-top)) 18px 12px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex:none}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.logo{width:36px;height:36px;border:1px solid rgba(200,155,60,.7);border-radius:11px;display:grid;place-items:center;color:var(--gold);flex:none}
+.brand strong{display:block;font-size:15px;letter-spacing:2.4px;font-weight:750;line-height:1.1}
+.brand small{display:block;color:#c3ced6;font-size:11px;margin-top:3px;letter-spacing:.2px}
+.demo-pill{border:1px solid #466071;color:#f0d9a8;border-radius:30px;padding:5px 10px;font-size:11px;font-weight:650;white-space:nowrap}
+main{flex:1;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scroll-behavior:auto;padding:18px 16px 24px;scrollbar-width:thin}
+.screen{display:none}.screen.active{display:block}
+.eyebrow{font-size:11px;letter-spacing:1.3px;text-transform:uppercase;font-weight:750;color:var(--gold-dark);margin-bottom:5px}
+h1{font-size:27px;line-height:1.12;letter-spacing:-.7px;color:var(--navy);font-weight:750}
+.sub{color:var(--slate);font-size:13.5px;margin-top:7px;line-height:1.45}
+.villa{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:10px 12px;margin:14px 0 12px;font-size:12.5px;font-weight:650;color:var(--navy)}
+.villa svg{width:19px;height:19px;color:var(--gold-dark);flex:none}
+.villa span{flex:1;min-width:0;overflow-wrap:anywhere}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px;box-shadow:var(--shadow);min-width:0}
+.card h2,.section-title{font-size:16px;line-height:1.25;letter-spacing:-.2px;color:var(--navy);margin-bottom:12px;font-weight:700}
+.hero{background:linear-gradient(135deg,#0F2537,#1c3d53);color:#fff;border-radius:20px;padding:18px;margin-bottom:12px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:150px;height:150px;border:1px solid rgba(200,155,60,.22);border-radius:50%;right:-55px;top:-65px;box-shadow:0 0 0 22px rgba(200,155,60,.05);pointer-events:none}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:8px;position:relative;z-index:1}
+.hero-label{font-size:12px;color:#d5dfe5;font-weight:600}
+.badge{display:inline-flex;align-items:center;border-radius:30px;padding:4px 9px;font-size:11px;font-weight:700;line-height:1.3;white-space:nowrap}
+.badge.red{background:var(--red-bg);color:var(--red)}.badge.green{background:var(--green-bg);color:var(--green)}.badge.gold,.badge.amber{background:var(--gold-light);color:#795715}
+.hero-value{font-size:34px;line-height:1.1;letter-spacing:-1.1px;font-weight:750;margin:10px 0 7px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.hero-value small{font-size:15px;letter-spacing:0;font-weight:500;color:#d5dfe5}
+.hero p{font-size:12.5px;color:#d5dfe5;position:relative;z-index:1}
+.hero p .gold{color:#efd49b;font-weight:700}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:16px;padding:13px 12px;min-width:0;box-shadow:var(--shadow)}
+.kpi .label{font-size:12px;color:var(--slate);font-weight:600;line-height:1.3;min-height:31px}
+.kpi .value{font-size:21px;font-weight:750;letter-spacing:-.5px;color:var(--navy);margin-top:5px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.2}
+.kpi .hint{font-size:11.5px;color:var(--muted);margin-top:4px;line-height:1.35}
+.kpi.alert .value,.kpi.bad .value{color:var(--red)}
+.kpi.good .value{color:var(--green)}.kpi.warn .value{color:var(--amber)}
+.field{margin-top:16px}.field:first-child{margin-top:0}
+.field-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:5px}
+label,.lab{font-size:13px;font-weight:650;color:var(--ink)}
+.output{font-size:14px;font-weight:750;color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
+.money{display:flex;align-items:center;background:var(--bg);border:1px solid #d9e0e5;border-radius:11px;min-height:46px;padding:0 11px;width:100%;min-width:0}
+.money:focus-within{border-color:var(--gold);box-shadow:0 0 0 2px rgba(200,155,60,.18)}
+.money>span{color:var(--slate);font-weight:650;margin-right:5px}
+.money input{border:0;background:transparent;width:100%;min-width:0;height:44px;font-size:16px;font-weight:700;outline:none;font-variant-numeric:tabular-nums;padding:0}
+.money.compact{width:145px;flex:none}
+.money.suffix>span{margin:0 0 0 4px;font-size:13px}
+input[type=range]{-webkit-appearance:none;appearance:none;display:block;width:100%;height:44px;background:transparent;margin:0;cursor:pointer;touch-action:pan-y}
+input[type=range]:focus{outline:none}
+input[type=range]:focus-visible{outline:3px solid #b88724;outline-offset:0;border-radius:8px}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:10px;background:linear-gradient(to right,var(--navy) 0%,var(--navy) var(--p,50%),#dfe5e9 var(--p,50%),#dfe5e9 100%)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:#fff;border:3px solid var(--gold);box-shadow:0 1px 5px rgba(15,37,55,.25);margin-top:-10px}
+input[type=range]::-moz-range-track{height:6px;border-radius:10px;background:#dfe5e9}
+input[type=range]::-moz-range-progress{height:6px;border-radius:10px;background:var(--navy)}
+input[type=range]::-moz-range-thumb{width:21px;height:21px;border-radius:50%;background:#fff;border:3px solid var(--gold)}
+.ticks{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;margin-top:-7px;gap:4px}
+.segment{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#edf0f3;padding:4px;border-radius:13px;margin-top:8px}
+.segment button{min-height:46px;border-radius:10px;padding:7px 6px;font-size:12.5px;font-weight:650;color:var(--slate);line-height:1.2}
+.segment button[aria-pressed=true]{background:var(--navy);color:#fff;box-shadow:0 2px 5px rgba(15,37,55,.15)}
+.note{font-size:12px;color:var(--slate);line-height:1.5;margin-top:8px}
+.notice{background:var(--gold-light);border:1px solid #eadcbb;color:#634b20;border-radius:13px;padding:11px 12px;font-size:12px;line-height:1.5;margin:12px 0 0}
+.notice.red{background:var(--red-bg);border-color:#f0d2cb;color:#8d382b}
+.notice.green{background:var(--green-bg);border-color:#cce5d9;color:#185d46}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;padding:11px 14px;border-radius:13px;background:var(--navy);color:#fff;font-size:14px;font-weight:700;text-decoration:none;text-align:center}
+.btn.gold{background:var(--gold);color:#0F2537}
+.btn.secondary{background:#fff;color:var(--navy);border:1px solid #d5dde2}
+.btn+.btn{margin-top:9px}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-row{display:grid;grid-template-columns:1fr 1fr;gap:9px}.btn-row .btn+.btn{margin-top:0}
+details{margin-top:12px;border-top:1px solid var(--line);padding-top:2px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:700;color:var(--navy);list-style:none;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:20px;color:var(--gold-dark);font-weight:400}
+details[open]>summary:after{content:"−"}
+details .inner{padding-top:5px}
+.foot{font-size:11px;line-height:1.55;color:var(--muted);padding:3px 3px 8px;overflow-wrap:anywhere}
+.foot p+p{margin-top:7px}
+a{color:#245777;text-underline-offset:2px}
+nav{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-top:1px solid var(--line);padding:5px 4px calc(5px + env(safe-area-inset-bottom));flex:none;z-index:5}
+nav button{min-height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#647180;font-size:10px;font-weight:600;border-radius:12px;padding:3px 1px}
+nav svg{width:21px;height:21px;stroke-width:1.8}
+.scenario-bar{display:flex;align-items:center;gap:6px;padding:8px 10px;background:#fff;border-bottom:1px solid var(--line);flex:none}
+.scenario-bar select{flex:1;min-width:0;height:40px;border:1px solid #d5dde2;border-radius:10px;padding:0 8px;background:var(--bg);font-weight:650;color:var(--navy)}
+.scenario-bar button{flex:none;min-width:40px;height:40px;border-radius:10px;background:var(--bg);border:1px solid var(--line);font-size:11px;font-weight:700;color:var(--navy);padding:0 8px}
+.lead-in{font-size:13px;line-height:1.45;color:var(--slate);margin:0 0 12px}
+.lead-in strong{color:var(--navy)}
+nav button[aria-selected=true]{color:var(--navy);font-weight:750;background:#f6efdf}
+nav button[aria-selected=true] svg{color:#9b7225}
+.progress{height:9px;background:rgba(255,255,255,.16);border-radius:20px;overflow:hidden;margin-top:14px}
+.progress i{display:block;height:100%;background:var(--gold);border-radius:20px;transition:width .2s}
+.check{display:flex;align-items:flex-start;gap:11px;width:100%;text-align:left;padding:12px 14px;min-height:58px;border-top:1px solid #eef0f2}
+.check-box{width:23px;height:23px;border:1.5px solid #aab5be;border-radius:7px;flex:none;display:grid;place-items:center;margin-top:1px;background:#fff}
+.check[aria-checked=true] .check-box{background:var(--green);border-color:var(--green)}
+.check-box svg{width:16px;height:16px;stroke:#fff;visibility:hidden}
+.check[aria-checked=true] .check-box svg{visibility:visible}
+.check strong{display:block;font-size:13.5px;line-height:1.3;color:var(--ink);font-weight:650}
+.check .desc{display:block;font-size:12px;color:var(--slate);margin-top:3px;line-height:1.4}
+.check[aria-checked=true] strong{text-decoration:line-through;color:var(--muted)}
+.line{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}
+.line:last-child{border-bottom:0;padding-bottom:0}
+.line span:first-child{color:var(--slate)}
+.line strong{text-align:right;color:var(--navy);font-variant-numeric:tabular-nums}
+.offer{padding:13px 0;border-top:1px solid var(--line)}
+.offer:first-of-type{border-top:0;padding-top:0}
+.offer h3{font-size:14px;color:var(--navy)}
+.offer .price{font-size:21px;font-weight:750;color:var(--navy);letter-spacing:-.4px;margin:4px 0}
+.offer .price small{font-size:12px;font-weight:500;color:var(--slate);letter-spacing:0}
+.contact{background:var(--navy);color:#fff;border-color:var(--navy)}
+.contact .eyebrow{color:#e4c98f}
+.contact h2{color:#fff;font-size:21px;margin-bottom:3px}
+.contact p{color:#d2dde4;font-size:13px}
+.contact .btn{margin-top:14px}
+.avatar{width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-weight:800;font-size:16px;margin-bottom:12px}
+.modal{position:absolute;inset:0;background:rgba(5,17,27,.58);z-index:20;display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:#fff;width:100%;max-height:92%;overflow:auto;border-radius:23px 23px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom))}
+.sheet-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.sheet-head h2{font-size:20px;color:var(--navy)}
+.close{width:44px;height:44px;border-radius:50%;background:var(--bg);font-size:23px;flex:none}
+.summary-actions{margin-top:14px}
+.toast{position:absolute;bottom:85px;left:20px;right:20px;background:var(--navy);color:white;padding:12px 15px;border-radius:12px;text-align:center;font-size:13px;z-index:30;box-shadow:0 5px 20px #0003;pointer-events:none}
+.summary h3{font-size:14px;color:var(--navy);margin:15px 0 3px}
+.summary .line{padding:7px 0}
+.summary textarea{width:100%;min-height:130px;margin-top:10px;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:16px}
+.print-only{display:none}
+.bracket{display:grid;gap:6px;margin-top:8px}
+.bracket button{min-height:44px;border:1px solid var(--line);border-radius:11px;padding:8px 10px;text-align:left;background:var(--bg);font-size:12.5px;font-weight:650;color:var(--navy);display:flex;justify-content:space-between;gap:8px}
+.bracket button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.bracket button span{font-variant-numeric:tabular-nums;white-space:nowrap}
+.stepper{display:flex;align-items:center;gap:8px}
+.stepper button{width:44px;height:44px;border:1px solid var(--line);background:var(--bg);border-radius:11px;font-size:21px;color:var(--navy)}
+.stepper output{min-width:25px;text-align:center;font-weight:750}
+.inline-field{display:flex;align-items:center;justify-content:space-between;gap:10px}
+@media(min-width:700px){
+ body{background:radial-gradient(circle at 20% 10%,#24465d 0,#0F2537 55%,#091b29 100%);padding:24px 0}
+ .app{width:430px;height:calc(100dvh - 48px);min-height:560px;border-radius:36px;border:8px solid #071722;box-shadow:0 0 0 1px #456071,0 30px 80px rgba(0,0,0,.4)}
+ header{padding-top:18px}
+ nav{padding-bottom:10px}
+ .scenario-bar{padding-left:12px;padding-right:12px}
+}
+@media(max-width:360px){
+ main{padding-left:12px;padding-right:12px}.card{padding:13px}.kpi .value{font-size:18px}.money.compact{width:128px}h1{font-size:24px}.hero-value{font-size:28px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{
+ @page{size:A4;margin:14mm}
+ html,body{background:#fff!important;padding:0!important;height:auto!important}
+ .app{display:none!important}
+ header,main,nav,.modal,.toast{display:none!important}
+ .print-only{display:block!important}
+ .print-only h1{margin-bottom:8px}
+ .print-only .line{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<div class="app" id="app">
+<header>
+ <div class="brand"><div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c5-1 8-5 9-12 2 5 5 7 9 7-3 2-5 3-7 3 2 3 4 4 6 5-6 1-10-1-12-3l-5 0Z"/></svg></div><div><strong>THORNBIRD</strong><small>Cape Town · Trust &amp; 7C radar</small></div></div>
+ <span class="demo-pill">Example demo</span>
+</header>
+<div class="scenario-bar" role="region" aria-label="Saved trust scenarios">
+ <select id="scenarioSelect" aria-label="Switch trust scenario"></select>
+ <button type="button" id="scenarioNew">New</button>
+ <button type="button" id="scenarioRename">Rename</button>
+ <button type="button" id="scenarioDelete">Delete</button>
+</div>
+<main id="main">
+
+<section class="screen active" id="screen-risk" role="tabpanel" aria-labelledby="tab-risk">
+ <div class="eyebrow">Before 28 February 2027</div>
+ <h1>7C &amp; penalty risk</h1>
+ <p class="lead-in">SARS resumed trust penalty demands in October 2026 ahead of the 28 February 2027 Section 7C and IT3(t) crunch. Model your deemed-donation exposure and late-filing risk in 60 seconds before year-end closes.</p>
+ <div class="villa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg><span class="trust-name">Example Claremont Family Trust</span></div>
+
+ <div class="hero">
+  <div class="hero-top"><span class="hero-label">Year-end exposure</span><span class="badge red" id="riskBadge">Red</span></div>
+  <div class="hero-value" id="heroTax"></div>
+  <p id="heroText"></p>
+ </div>
+ <div class="kpis">
+  <div class="kpi"><div class="label">Section 7C Deemed Donation (R)</div><div class="value" id="kDeemed"></div><div class="hint" id="kDeemedHint"></div></div>
+  <div class="kpi alert"><div class="label">Donations Tax Payable by 31 March 2027 (R)</div><div class="value" id="kTax"></div><div class="hint" id="kTaxHint"></div></div>
+  <div class="kpi"><div class="label">Potential SARS Monthly Late Penalty (R)</div><div class="value" id="kMonthly"></div><div class="hint" id="kMonthlyHint"></div></div>
+  <div class="kpi" id="kpiCumul"><div class="label">Potential SARS Cumulative Late Penalty (R)</div><div class="value" id="kCumul"></div><div class="hint" id="kCumulHint"></div></div>
+ </div>
+
+ <div class="card">
+  <h2>Connected-person loan</h2>
+  <div class="field">
+   <div class="field-head"><label for="loan">Total connected-person loan account</label><div class="money compact"><span>R</span><input id="loan" data-money="loan" type="text" inputmode="numeric" autocomplete="off"></div></div>
+   <input type="range" id="loanRange" aria-label="Loan account slider" min="0" max="30000000" step="50000">
+   <div class="ticks"><span>R0</span><span>R30m</span></div>
+  </div>
+  <div class="field">
+   <div class="field-head"><label for="charged">Interest rate currently charged</label><div class="money compact suffix"><input id="charged" data-rate="charged" type="text" inputmode="decimal" autocomplete="off"><span>%</span></div></div>
+   <input type="range" id="chargedRange" data-key="charged" min="0" max="15" step="0.05">
+  </div>
+  <div class="field">
+   <div class="field-head"><label for="official">Official SARS rate</label><div class="money compact suffix"><input id="official" data-rate="official" type="text" inputmode="decimal" autocomplete="off"><span>%</span></div></div>
+   <input type="range" id="officialRange" data-key="official" min="5" max="15" step="0.05">
+   <p class="note">Default 8.25% = SARB repo 7.25% (held 19 November 2026) + 1%. Edit this if the 28 January 2027 MPC moves repo. A new official rate applies from the first day of the following month.</p>
+  </div>
+  <div class="field">
+   <div class="lab" id="lenderLabel">Natural-person lenders</div>
+   <div class="segment" role="group" aria-labelledby="lenderLabel">
+    <button type="button" data-lenders="1" aria-pressed="true">1 founder · R100k exemption</button>
+    <button type="button" data-lenders="2" aria-pressed="false">2 founders · R100k each</button>
+   </div>
+   <p class="note" id="lenderNote">Each natural-person donor has a separate annual donations-tax exemption. Two founders who each hold a loan each keep their own exemption. This demo splits the loan equally.</p>
+  </div>
+  <details>
+   <summary>Exemption, days outstanding and prior donations</summary>
+   <div class="inner">
+    <div class="field">
+     <div class="lab" id="exemptLabel">Annual exemption per natural person</div>
+     <div class="segment" role="group" aria-labelledby="exemptLabel">
+      <button type="button" data-exempt="100000" aria-pressed="true">R100,000</button>
+      <button type="button" data-exempt="150000" aria-pressed="false">R150,000</button>
+     </div>
+     <p class="note">This calculator defaults to the R100,000 figure in section 56(2)(b) as last promulgated. SARS currently publishes R150,000 after the 2026 Budget. The Rates Bill (B34-2026) passed the National Assembly on 3 December 2026 and, if enacted, is deemed to apply from 1 March 2026. Confirm the figure before filing.</p>
+    </div>
+    <div class="field" id="f-days"><div class="field-head"><label for="days">Days the loan was outstanding this year</label><output class="output" id="days-out" for="days"></output></div><input type="range" id="days" data-key="days" min="1" max="365" step="1"></div>
+    <div class="field">
+     <div class="field-head"><label for="prior">Prior taxable donations per lender since 1 March 2018</label><div class="money compact"><span>R</span><input id="prior" data-money="prior" type="text" inputmode="numeric" autocomplete="off"></div></div>
+     <p class="note">Donations tax is 20% while cumulative taxable donations since 1 March 2018 stay at or below R30 million, and 25% on the excess. The R30 million test is applied after exemptions.</p>
+    </div>
+   </div>
+  </details>
+ </div>
+
+ <div class="card">
+  <h2>Late or outstanding trust returns</h2>
+  <div class="inline-field">
+   <span class="lab" id="returnsLabel">Outstanding ITR12T returns</span>
+   <div class="stepper" role="group" aria-labelledby="returnsLabel"><button type="button" id="returnsMinus" aria-label="Remove a late return">−</button><output id="returnsOut">1</output><button type="button" id="returnsPlus" aria-label="Add a late return">+</button></div>
+  </div>
+  <div class="field" id="f-months"><div class="field-head"><label for="months">Months overdue</label><output class="output" id="months-out" for="months"></output></div><input type="range" id="months" data-key="months" min="0" max="47" step="1"></div>
+  <div class="field">
+   <div class="lab" id="addrLabel">SARS address on file</div>
+   <div class="segment" role="group" aria-labelledby="addrLabel">
+    <button type="button" data-addr="current" aria-pressed="true">Current address · 35 months</button>
+    <button type="button" data-addr="missing" aria-pressed="false">No current address · 47 months</button>
+   </div>
+  </div>
+  <div class="field">
+   <div class="lab">SARS penalty bracket · preceding-year taxable income</div>
+   <div class="bracket" id="bracketList" role="group" aria-label="SARS penalty bracket"></div>
+   <p class="note">Section 211 fixed-amount penalties run from R250 to R16,000 per month, per outstanding return, after a final demand and 21 business days. The monthly amount repeats for each month or part-month, capped at 35 months if SARS can deliver the assessment, or 47 months if it has no current address.</p>
+  </div>
+ </div>
+
+ <div class="card">
+  <h2>Charge interest, or pay donations tax?</h2>
+  <div class="line"><span>Interest at the official rate for the year</span><strong id="cInterest"></strong></div>
+  <div class="line"><span>Donations tax if the loan stays at the charged rate</span><strong id="cStayTax"></strong></div>
+  <div class="line"><span>Illustrative lender tax if that interest is taxed at 45%</span><strong id="cInterestTax"></strong></div>
+  <p class="note">Charging the official rate can remove the Section 7C deemed donation. The interest is then income in the lender’s hands. Many families still prefer the 20% donations-tax cost to interest taxed at a high marginal rate. This comparison is illustrative only.</p>
+ </div>
+ <button class="btn" data-go="planner">Open the pre-28 Feb checklist →</button>
+ <div class="foot" style="margin-top:14px"></div>
+</section>
+
+<section class="screen" id="screen-planner" role="tabpanel" aria-labelledby="tab-planner">
+ <div class="eyebrow">Trustee actions before year-end</div>
+ <h1>Pre-28 Feb planner</h1>
+ <p class="sub">Tap each action when the trustees have signed it off. Progress stays on this device.</p>
+ <div class="villa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg><span class="trust-name">Example Claremont Family Trust</span></div>
+ <div class="hero">
+  <div class="hero-top"><span class="hero-label">Preparation progress</span><span class="badge gold" id="checkCount"></span></div>
+  <div class="hero-value" id="checkPercent">0%</div>
+  <div class="progress" role="progressbar" aria-label="Checklist completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="checkProgress"><i id="checkBar"></i></div>
+  <p style="margin-top:10px">Saved on this device. No information is sent anywhere.</p>
+ </div>
+ <div class="card" style="padding:0;overflow:hidden" id="checkList"></div>
+ <div class="notice">Section 7C treats unpaid official-rate interest as a donation on the last day of the trust’s year of assessment. For a February year-end that date is 28 February 2027, and donations tax is due by 31 March 2027. IT3(t) reporting follows the amounts vested in beneficiaries, so distribution resolutions need to be signed on or before year-end.</div>
+ <div class="foot" style="margin-top:14px"></div>
+</section>
+
+<section class="screen" id="screen-portfolio" role="tabpanel" aria-labelledby="tab-portfolio">
+ <div class="eyebrow">Claremont &amp; Constantia practices</div>
+ <h1>Advisor portfolio</h1>
+ <p class="sub">Roll the current trust’s Section 7C and penalty figures across a wealth-manager or fiduciary book. Built for coffee meetings, with no assets-under-management conflict.</p>
+ <div class="villa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg><span class="trust-name">Example Claremont Family Trust</span></div>
+ <div class="card">
+  <h2>Practice rollup</h2>
+  <div class="field" id="f-trusts"><div class="field-head"><label for="trusts">Family trusts managed</label><output class="output" id="trusts-out" for="trusts"></output></div><input type="range" id="trusts" data-key="trusts" min="5" max="80" step="1"><div class="ticks"><span>5 trusts</span><span>80 trusts</span></div></div>
+  <div class="field" id="f-loanShare"><div class="field-head"><label for="loanShare">Trusts with a below-official-rate loan</label><output class="output" id="loanShare-out" for="loanShare"></output></div><input type="range" id="loanShare" data-key="loanShare" min="0" max="100" step="5"></div>
+  <div class="field" id="f-lateShare"><div class="field-head"><label for="lateShare">Trusts with late or outstanding returns</label><output class="output" id="lateShare-out" for="lateShare"></output></div><input type="range" id="lateShare" data-key="lateShare" min="0" max="100" step="5"></div>
+  <p class="note">Each exposed trust is modelled on the loan, rate, lender and penalty figures on the 7C screen. Adjust the percentages to match the practice book.</p>
+ </div>
+ <div class="hero">
+  <div class="hero-top"><span class="hero-label">Aggregate 7C tax + late penalties</span><span class="badge gold" id="portBadge"></span></div>
+  <div class="hero-value" id="portTotal"></div>
+  <p id="portText"></p>
+ </div>
+ <div class="card">
+  <div class="line"><span>Aggregate Section 7C donations tax</span><strong id="pTax"></strong></div>
+  <div class="line"><span>Aggregate cumulative late penalties</span><strong id="pPen"></strong></div>
+  <div class="line"><span>Donations tax per exposed trust</span><strong id="pOneTax"></strong></div>
+  <div class="line"><span>Penalty per late-filing trust</span><strong id="pOnePen"></strong></div>
+ </div>
+ <div class="card">
+  <h2>Work with Thornbird</h2>
+  <div class="offer"><h3>Pre-Feb 2027 Trust, 7C &amp; Multi-Entity Health Check</h3><div class="price">R15,000–R30,000 <small>once-off</small></div><p class="note">Reconcile inter-entity loan accounts, calculate Section 7C exposure, verify trust filing status, and produce a one-page cash and compliance map for the family group.</p></div>
+  <div class="offer"><h3>Family Group / Practice Finance Hub</h3><div class="price">R4,500–R9,500 <small>/ month</small></div><p class="note">Automated multi-entity consolidation, loan-account tracking and a compliance deadline dashboard. Thornbird does not compete for assets under management.</p></div>
+  <p class="note">Independent Claremont and Constantia wealth managers and fiduciary attorneys can refer families without handing over the investment relationship.</p>
+ </div>
+ <button class="btn gold" id="summaryBtnPort"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2"/><path d="M6 14h12v7H6z"/></svg>Print / Share Summary</button>
+ <div class="foot" style="margin-top:14px"></div>
+</section>
+
+<section class="screen" id="screen-contact" role="tabpanel" aria-labelledby="tab-contact">
+ <div class="eyebrow">On this device</div>
+ <h1>Scenarios &amp; contact</h1>
+ <p class="sub">Save, switch, rename or delete trust scenarios. Nothing leaves this phone.</p>
+ <div class="villa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg><span class="trust-name">Example Claremont Family Trust</span></div>
+ <div class="card">
+  <h2>Saved trust scenarios</h2>
+  <div class="line"><span>Active scenario</span><strong id="cActive"></strong></div>
+  <div class="line"><span>Saved on this device</span><strong id="cCount"></strong></div>
+  <div class="line"><span>Section 7C deemed donation</span><strong id="cDeemed"></strong></div>
+  <div class="line"><span>Donations tax by 31 March 2027</span><strong id="cTax"></strong></div>
+  <p class="note">Use the switcher at the top of the app, or the buttons below. Scenarios stay in this browser’s local storage.</p>
+  <button class="btn" id="scenarioNew2" style="margin-top:12px">Save current figures as a new scenario</button>
+  <button class="btn secondary" id="scenarioRename2">Rename active scenario</button>
+  <button class="btn secondary" id="scenarioDelete2">Delete active scenario</button>
+ </div>
+ <button class="btn gold" id="summaryBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2"/><path d="M6 14h12v7H6z"/></svg>Print / Share 1-page Executive Summary</button>
+ <div class="card contact" style="margin-top:12px">
+  <div class="avatar">AF</div>
+  <div class="eyebrow">Your local contact</div>
+  <h2>Adrian Funkey · Thornbird (Cape Town)</h2>
+  <p>Family-trust, Section 7C and multi-entity clean-up for Claremont, Constantia and the Atlantic Seaboard.</p>
+  <a class="btn gold" href="mailto:adrian@thornbird97.com?subject=SA%20Trust%20and%207C%20Radar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>adrian@thornbird97.com</a>
+ </div>
+ <button class="btn secondary" id="resetBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>Reset Demo</button>
+ <div class="foot" style="margin-top:14px"></div>
+</section>
+</main>
+<nav role="tablist" aria-label="App screens">
+ <button role="tab" id="tab-risk" data-tab="risk" aria-controls="screen-risk" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 7v6c0 5 3.5 7.5 8 9 4.5-1.5 8-4 8-9V7l-8-4Z"/><path d="M12 8v5M12 16h.01"/></svg><span>7C Risk</span></button>
+ <button role="tab" id="tab-planner" data-tab="planner" aria-controls="screen-planner" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8 12 3 3 5-6"/></svg><span>Pre-Feb</span></button>
+ <button role="tab" id="tab-portfolio" data-tab="portfolio" aria-controls="screen-portfolio" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V5h10v16M15 10h4v11M8 9h4M8 13h4M8 17h4"/></svg><span>Portfolio</span></button>
+ <button role="tab" id="tab-contact" data-tab="contact" aria-controls="screen-contact" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg><span>Contact</span></button>
+</nav>
+
+<div class="modal" id="summaryModal" hidden role="dialog" aria-modal="true" aria-labelledby="summaryTitle">
+ <div class="sheet">
+  <div class="sheet-head"><h2 id="summaryTitle">Trust summary</h2><button class="close" data-close aria-label="Close summary">×</button></div>
+  <div class="summary" id="summaryContent"></div>
+  <div class="summary-actions">
+   <div class="btn-row"><button class="btn" id="printBtn">Print / Save PDF</button><button class="btn gold" id="shareBtn">Share summary</button></div>
+   <button class="btn secondary" id="copyBtn">Copy summary text</button>
+   <textarea id="copyFallback" aria-label="Summary text to copy" hidden readonly></textarea>
+  </div>
+ </div>
+</div>
+<div class="modal" id="resetModal" hidden role="dialog" aria-modal="true" aria-labelledby="resetTitle">
+ <div class="sheet">
+  <div class="sheet-head"><h2 id="resetTitle">Reset this demo?</h2><button class="close" data-close aria-label="Cancel reset">×</button></div>
+  <p class="sub" style="margin-bottom:18px">All saved scenarios, inputs and checklist ticks will return to the original Example Claremont Family Trust.</p>
+  <button class="btn" id="confirmReset">Reset Demo</button>
+  <button class="btn secondary" data-close>Cancel</button>
+ </div>
+</div>
+<div class="modal" id="scenarioModal" hidden role="dialog" aria-modal="true" aria-labelledby="scenarioModalTitle">
+ <div class="sheet">
+  <div class="sheet-head"><h2 id="scenarioModalTitle">New scenario</h2><button class="close" data-close aria-label="Cancel scenario edit">×</button></div>
+  <div class="field">
+   <div class="field-head"><label for="scenarioNameInput">Scenario name</label></div>
+   <div class="money"><input id="scenarioNameInput" type="text" maxlength="60" autocomplete="off" placeholder="e.g. Constantia coffee meeting"></div>
+  </div>
+  <p class="note" id="scenarioModalNote">Saved on this device only. No information is sent anywhere.</p>
+  <button class="btn" id="scenarioModalSave">Save scenario</button>
+  <button class="btn secondary" data-close>Cancel</button>
+ </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</div>
+<div class="print-only summary" id="printContent"></div>
+
+<script>
+(function(){
+"use strict";
+const KEY="thornbird-sa-trust-radar-v1", BOOK="thornbird-sa-trust-radar-scenarios-v1";
+const EXAMPLE_NAME="Example Claremont Family Trust";
+const THRESHOLD=30000000;
+const BRACKETS=[
+ {id:"250a",amount:250,label:"Assessed loss"},
+ {id:"250b",amount:250,label:"R0 – R250,000"},
+ {id:"500",amount:500,label:"R250,001 – R500,000"},
+ {id:"1000",amount:1000,label:"R500,001 – R1,000,000"},
+ {id:"2000",amount:2000,label:"R1,000,001 – R5,000,000"},
+ {id:"4000",amount:4000,label:"R5,000,001 – R10,000,000"},
+ {id:"8000",amount:8000,label:"R10,000,001 – R50,000,000"},
+ {id:"16000",amount:16000,label:"Above R50,000,000"}
+];
+const defaults={
+ loan:8500000,charged:0,official:8.25,lenders:1,exempt:100000,days:365,prior:0,
+ returns:1,months:3,addr:"current",bracket:"250b",
+ trusts:18,loanShare:70,lateShare:30
+};
+const checks=[
+ ["Beneficiary distribution resolutions signed on or before 28 Feb","Vest income and capital in named beneficiaries before year-end so the trust return and IT3(t) follow a signed resolution, not a later reconstruction."],
+ ["Section 7C loan-interest election vs donations-tax trade-off","Decide whether to charge official-rate interest or leave the loan cheap and fund donations tax. Record the rate, the loan balance and who the lenders are."],
+ ["IT3(t) beneficiary tax numbers and data readiness","Collect each beneficiary’s tax number, identity details and vested amounts so third-party IT3(t) reporting is complete."],
+ ["Beneficial Ownership register at the Master of the High Court","Confirm the trust’s beneficial-ownership filing with the Master is current, including founders, trustees and beneficiaries."],
+ ["Multi-entity inter-loan reconciliation","Agree trust, company and personal loan accounts to the financial statements before 28 February, including unpaid interest."],
+ ["Independent trustee governance check","Confirm an independent trustee is appointed where required, meetings are minuted, and the trust deed still matches how the family actually runs the structure."]
+];
+const $=id=>document.getElementById(id);
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+const num=v=>Math.round(v).toLocaleString("en-US").replace(/,/g," ");
+const money=v=>(v<0?"−":"")+"R"+num(Math.abs(v));
+const pct=(v,d=2)=>Number(v).toFixed(d).replace(/\.00$/,"").replace(/(\.\d)0$/,"$1")+"%";
+let book, state, tab="risk", lastFocus=null, toastTimer=null, scenarioModalMode="new";
+function text(id,v){$(id).textContent=v;}
+function fresh(){return {...defaults,checks:{}};}
+function uid(){return "s"+Date.now().toString(36)+Math.random().toString(36).slice(2,7);}
+function cleanName(v){return String(v||"").replace(/\s+/g," ").trim().slice(0,60);}
+function cloneState(s){return JSON.parse(JSON.stringify(s));}
+function bracketById(id){return BRACKETS.find(b=>b.id===id)||BRACKETS[1];}
+function readState(p){
+ const s=fresh();
+ if(!p||typeof p!=="object")return s;
+ for(const k of Object.keys(defaults)){
+  if(typeof p[k]===typeof defaults[k] && (typeof p[k]!=="number"||Number.isFinite(p[k])))s[k]=p[k];
+ }
+ if(p.checks&&typeof p.checks==="object")s.checks=p.checks;
+ if(![1,2].includes(s.lenders))s.lenders=1;
+ if(![100000,150000].includes(s.exempt))s.exempt=100000;
+ if(!["current","missing"].includes(s.addr))s.addr="current";
+ if(!BRACKETS.some(b=>b.id===s.bracket))s.bracket="250b";
+ return s;
+}
+function exampleBook(){return {activeId:"example",scenarios:[{id:"example",name:EXAMPLE_NAME,state:fresh()}]};}
+function loadBook(){
+ try{
+  const raw=localStorage.getItem(BOOK);
+  if(raw){
+   const p=JSON.parse(raw);
+   if(p&&Array.isArray(p.scenarios)&&p.scenarios.length){
+    const scenarios=p.scenarios.map((sc,i)=>({
+     id:typeof sc.id==="string"&&sc.id?sc.id:("s"+i),
+     name:cleanName(sc.name)||("Scenario "+(i+1)),
+     state:readState(sc.state)
+    }));
+    const activeId=scenarios.some(sc=>sc.id===p.activeId)?p.activeId:scenarios[0].id;
+    return {activeId,scenarios};
+   }
+  }
+  const legacy=localStorage.getItem(KEY);
+  if(legacy){
+   const b=exampleBook();
+   b.scenarios[0].state=readState(JSON.parse(legacy));
+   return b;
+  }
+ }catch(e){}
+ return exampleBook();
+}
+function activeScenario(){return book.scenarios.find(sc=>sc.id===book.activeId)||book.scenarios[0];}
+function activeState(){return activeScenario().state;}
+book=loadBook();
+state=activeState();
+function save(){
+ try{
+  activeScenario().state=state;
+  localStorage.setItem(BOOK,JSON.stringify(book));
+  localStorage.setItem(KEY,JSON.stringify(state));
+ }catch(e){}
+}
+function limits(k){
+ return ({
+  loan:[0,100000000],charged:[0,15],official:[0,20],days:[1,365],prior:[0,100000000],
+  months:[0,47],trusts:[5,80],loanShare:[0,100],lateShare:[0,100],
+  lenders:[1,2],exempt:[100000,150000],returns:[0,8]
+ })[k]||null;
+}
+function normalise(){
+ for(const k of Object.keys(defaults)){
+  if(typeof defaults[k]==="number"){
+   const lim=limits(k);
+   if(lim)state[k]=clamp(state[k],lim[0],lim[1]);
+  }
+ }
+ state.lenders=state.lenders===2?2:1;
+ state.exempt=state.exempt===150000?150000:100000;
+ state.returns=clamp(Math.round(state.returns),0,8);
+ state.months=clamp(Math.round(state.months),0,47);
+}
+function donationsTax(taxable, prior){
+ const room=Math.max(0,THRESHOLD-prior);
+ const at20=Math.min(Math.max(0,taxable),room);
+ const at25=Math.max(0,taxable-at20);
+ return at20*0.20+at25*0.25;
+}
+function calc(){
+ const s=state;
+ const gap=Math.max(0,s.official-s.charged)/100;
+ const yearFrac=s.days/365;
+ const deemed=s.loan*gap*yearFrac;
+ const perLoan=s.loan/s.lenders;
+ const perDeemed=perLoan*gap*yearFrac;
+ let tax=0, taxable=0, exemptUsed=0;
+ for(let i=0;i<s.lenders;i++){
+  const ex=Math.min(s.exempt,perDeemed);
+  const t=Math.max(0,perDeemed-s.exempt);
+  exemptUsed+=ex; taxable+=t; tax+=donationsTax(t,s.prior);
+ }
+ const bracket=bracketById(s.bracket);
+ const cap=s.addr==="missing"?47:35;
+ const monthsUsed=Math.min(s.months,cap);
+ const monthly=s.returns>0?bracket.amount*s.returns:0;
+ const cumul=monthly*monthsUsed;
+ const interest=s.loan*(s.official/100)*yearFrac;
+ let risk="green", riskLabel="Green";
+ if(tax<=0 && s.returns<=0){risk="green";riskLabel="Green";}
+ else if(s.returns>0 && (tax>0 || s.months>=6 || s.returns>=2)){risk="red";riskLabel="Red";}
+ else {risk="amber";riskLabel="Amber";}
+ const exposed=s.trusts*s.loanShare/100;
+ const late=s.trusts*s.lateShare/100;
+ return {gap,yearFrac,deemed,perDeemed,tax,taxable,exemptUsed,bracket,cap,monthsUsed,monthly,cumul,interest,risk,riskLabel,exposed,late,portTax:exposed*tax,portPen:late*cumul};
+}
+function setBadge(id,label,kind){const e=$(id);e.textContent=label;e.className="badge "+kind;}
+function render(){
+ normalise();
+ const s=state,c=calc();
+ document.querySelectorAll(".trust-name").forEach(e=>e.textContent=activeScenario().name===EXAMPLE_NAME?EXAMPLE_NAME:activeScenario().name);
+ renderScenarios();
+ document.querySelectorAll("[data-key]").forEach(e=>{
+  const k=e.dataset.key,lim=limits(k)||[0,100],a=lim[0],b=lim[1],val=s[k];
+  e.min=a;e.max=b;e.value=val;
+  e.style.setProperty("--p",(b>a?(val-a)/(b-a)*100:0)+"%");
+  let out=String(val);
+  if(k==="days")out=val+" days";
+  if(k==="months")out=val+(val===1?" month":" months");
+  if(k==="trusts")out=val+" trusts";
+  if(k==="loanShare"||k==="lateShare")out=val+"%";
+  if(k==="charged"||k==="official")out=pct(val);
+  if($(e.id+"-out"))text(e.id+"-out",out);
+ });
+ $("loanRange").value=Math.min(s.loan,30000000);
+ $("loanRange").style.setProperty("--p",(Math.min(s.loan,30000000)/30000000*100)+"%");
+ $("chargedRange").value=s.charged;$("chargedRange").style.setProperty("--p",(s.charged/15*100)+"%");
+ $("officialRange").value=s.official;$("officialRange").style.setProperty("--p",((s.official-5)/10*100)+"%");
+ document.querySelectorAll("[data-money]").forEach(e=>{if(document.activeElement!==e)e.value=num(s[e.dataset.money]);});
+ document.querySelectorAll("[data-rate]").forEach(e=>{if(document.activeElement!==e)e.value=String(s[e.dataset.rate]);});
+ document.querySelectorAll("[data-lenders]").forEach(e=>e.setAttribute("aria-pressed",String(Number(e.dataset.lenders)===s.lenders)));
+ document.querySelectorAll("[data-exempt]").forEach(e=>e.setAttribute("aria-pressed",String(Number(e.dataset.exempt)===s.exempt)));
+ document.querySelectorAll("[data-addr]").forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.addr===s.addr)));
+ document.querySelectorAll("[data-bracket]").forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.bracket===s.bracket)));
+ text("returnsOut",s.returns);
+ $("returnsMinus").disabled=s.returns<=0;$("returnsPlus").disabled=s.returns>=8;
+ $("lenderNote").textContent=s.lenders===2
+  ?"Two natural-person founders each keep a "+money(s.exempt)+" annual exemption. This demo splits the "+money(s.loan)+" loan equally, so each lender’s deemed donation is "+money(c.perDeemed)+"."
+  :"One natural-person lender can use a "+money(s.exempt)+" annual donations-tax exemption against this year’s deemed donation and any other donations that year.";
+
+ setBadge("riskBadge",c.riskLabel+" risk",c.risk==="green"?"green":c.risk==="amber"?"amber":"red");
+ $("heroTax").innerHTML=money(c.tax+c.cumul)+"<small> combined</small>";
+ $("heroText").innerHTML=c.risk==="green"
+  ?"No donations tax and no outstanding-return penalty on these figures."
+  :'<span class="gold">'+money(c.tax)+' donations tax</span> · '+money(c.cumul)+' potential late penalties';
+ text("kDeemed",money(c.deemed));
+ text("kDeemedHint",c.gap<=0?"Charged rate is at or above the official rate":pct(c.gap*100)+" shortfall × "+s.days+" / 365 days");
+ text("kTax",money(c.tax));
+ text("kTaxHint",c.taxable<=0?"Covered by the annual exemption":money(c.taxable)+" taxable after "+money(c.exemptUsed)+" exemption");
+ text("kMonthly",money(c.monthly));
+ text("kMonthlyHint",s.returns?c.bracket.amount+" × "+s.returns+(s.returns===1?" return":" returns"):"No outstanding returns entered");
+ text("kCumul",money(c.cumul));
+ text("kCumulHint",c.monthsUsed+" of a "+c.cap+"-month cap");
+ $("kpiCumul").className="kpi "+(c.cumul>0?"bad":"good");
+ text("cInterest",money(c.interest));
+ text("cStayTax",money(c.tax));
+ text("cInterestTax",money(c.interest*0.45));
+
+ const done=checks.filter((_,i)=>s.checks[String(i)]).length;
+ const progress=Math.round(done/checks.length*100);
+ text("checkCount",done+" of "+checks.length+" done");
+ text("checkPercent",progress+"%");
+ $("checkBar").style.width=progress+"%";
+ $("checkProgress").setAttribute("aria-valuenow",String(progress));
+ document.querySelectorAll("[data-check]").forEach(e=>e.setAttribute("aria-checked",String(!!s.checks[e.dataset.check])));
+
+ text("portBadge",s.trusts+" trusts","gold");
+ $("portTotal").innerHTML=money(c.portTax+c.portPen)+"<small> / year-end</small>";
+ text("portText",(Number.isInteger(c.exposed)?c.exposed:c.exposed.toFixed(1))+" trusts with 7C loans · "+(Number.isInteger(c.late)?c.late:c.late.toFixed(1))+" with late returns");
+ text("pTax",money(c.portTax));
+ text("pPen",money(c.portPen));
+ text("pOneTax",money(c.tax));
+ text("pOnePen",money(c.cumul));
+
+ text("cActive",activeScenario().name);
+ text("cCount",book.scenarios.length+(book.scenarios.length===1?" scenario":" scenarios"));
+ text("cDeemed",money(c.deemed));
+ text("cTax",money(c.tax));
+
+ if(!$("summaryModal").hidden)fillSummary();
+ save();
+}
+function renderScenarios(){
+ const sel=$("scenarioSelect");
+ sel.innerHTML=book.scenarios.map(sc=>'<option value="'+sc.id+'">'+sc.name.replace(/[&<>"]/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[ch]))+'</option>').join("");
+ sel.value=book.activeId;
+ $("scenarioDelete").disabled=book.scenarios.length<2;
+ $("scenarioDelete2").disabled=book.scenarios.length<2;
+}
+function summaryHTML(){
+ const s=state,c=calc();
+ const line=(a,b)=>'<div class="line"><span>'+a+'</span><strong>'+b+'</strong></div>';
+ const done=checks.filter((_,i)=>s.checks[String(i)]).length;
+ return '<div class="eyebrow">Thornbird · Illustrative example</div><h3>'+(activeScenario().name)+'</h3>'+
+ line("Saved scenario",activeScenario().name)+
+ line("Connected-person loan",money(s.loan))+
+ line("Interest currently charged",pct(s.charged))+
+ line("Official SARS rate",pct(s.official))+
+ line("Natural-person lenders",String(s.lenders))+
+ line("Annual exemption per lender",money(s.exempt))+
+ line("Section 7C deemed donation",money(c.deemed))+
+ line("Donations tax payable by 31 March 2027",money(c.tax))+
+ line("Outstanding trust returns",String(s.returns))+
+ line("Monthly late penalty",money(c.monthly))+
+ line("Cumulative late penalty",money(c.cumul))+
+ line("Risk badge",c.riskLabel)+
+ '<h3>Pre-28 February 2027 planner</h3>'+
+ line("Checklist completed",done+" of "+checks.length)+
+ '<h3>Advisor portfolio</h3>'+
+ line("Family trusts managed",String(s.trusts))+
+ line("Aggregate 7C tax + penalties",money(c.portTax+c.portPen))+
+ '<p class="note">Example figures only. Section 7C deemed donation = loan × (official rate − charged rate) × days / 365. Donations tax is 20% up to R30 million cumulative taxable donations since 1 March 2018, then 25%. This is an executive planning calculator, not formal tax or legal advice.</p>'+
+ '<p class="note">Adrian Funkey · Thornbird (Cape Town)<br>adrian@thornbird97.com</p>';
+}
+function summaryText(){
+ const temp=document.createElement("div");temp.innerHTML=summaryHTML();
+ return Array.from(temp.children).map(e=>{
+  if(e.classList.contains("line"))return e.children[0].textContent+": "+e.children[1].textContent;
+  return e.textContent;
+ }).join("\n");
+}
+function fillSummary(){const h=summaryHTML();$("summaryContent").innerHTML=h;$("printContent").innerHTML=h;}
+function toast(msg){const t=$("toast");t.textContent=msg;t.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.hidden=true,2600);}
+function openModal(id){lastFocus=document.activeElement;$(id).hidden=false;$(id).querySelector("button").focus();}
+function closeModals(){document.querySelectorAll(".modal").forEach(m=>m.hidden=true);if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+function go(name){
+ tab=name;
+ document.querySelectorAll(".screen").forEach(e=>e.classList.toggle("active",e.id==="screen-"+name));
+ document.querySelectorAll("[data-tab]").forEach(e=>{const on=e.dataset.tab===name;e.setAttribute("aria-selected",String(on));e.tabIndex=on?0:-1;});
+ $("main").scrollTop=0;
+}
+function parse(v){return Number(String(v).replace(/[^0-9.]/g,""));}
+
+$("bracketList").innerHTML=BRACKETS.map(b=>'<button type="button" data-bracket="'+b.id+'" aria-pressed="false"><span>'+b.label+'</span><span>'+money(b.amount)+' / mo</span></button>').join("");
+$("checkList").innerHTML=checks.map((it,j)=>'<button type="button" class="check" role="checkbox" aria-checked="false" data-check="'+j+'"><span class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span><span><strong>'+it[0]+'</strong><span class="desc">'+it[1]+'</span></span></button>').join("");
+
+const footer='<p><strong>Example Claremont Family Trust.</strong> All pre-filled loan, rate and penalty figures are an illustration for coffee-meeting demos. They are not a real client or family.</p>'+
+ '<p>Section 7C of the Income Tax Act treats interest below the official rate on a connected-person loan to a trust as a donation on the last day of the trust’s year of assessment. The official rate is the SARB repo rate plus 1%. SARS Table 3 lists 8.25% from 1 October 2026 until the repo rate changes. The 2027 year of assessment also included 7.75% (March–May 2026) and 8.00% (June–September 2026); this screen uses one editable planning rate.</p>'+
+ '<p>Donations tax is 20% on cumulative taxable donations up to R30 million since 1 March 2018, and 25% above that. Natural persons have an annual exemption. SARS administrative penalties for outstanding trust returns follow the section 211 table, R250 to R16,000 per month.</p>'+
+ '<p>This is an executive planning calculator, not formal tax or legal advice. Confirm rates, exemptions, filing status and penalty assessments with SARS, the trust deed and a registered tax practitioner before acting.</p>';
+document.querySelectorAll(".foot").forEach(e=>{if(!e.innerHTML.trim())e.innerHTML=footer;});
+
+document.querySelectorAll("[data-tab]").forEach(e=>e.addEventListener("click",()=>go(e.dataset.tab)));
+document.querySelectorAll("[data-go]").forEach(e=>e.addEventListener("click",()=>go(e.dataset.go)));
+document.querySelector("nav").addEventListener("keydown",e=>{
+ if(!["ArrowLeft","ArrowRight","Home","End"].includes(e.key))return;
+ const tabs=Array.from(document.querySelectorAll("[data-tab]"));let i=tabs.findIndex(t=>t.dataset.tab===tab);
+ if(e.key==="ArrowRight")i=(i+1)%tabs.length;
+ if(e.key==="ArrowLeft")i=(i+tabs.length-1)%tabs.length;
+ if(e.key==="Home")i=0;if(e.key==="End")i=tabs.length-1;
+ e.preventDefault();go(tabs[i].dataset.tab);tabs[i].focus();
+});
+document.querySelectorAll("[data-key]").forEach(e=>e.addEventListener("input",()=>{state[e.dataset.key]=Number(e.value);render();}));
+$("loanRange").addEventListener("input",e=>{state.loan=Number(e.target.value);render();});
+$("chargedRange").addEventListener("input",e=>{state.charged=Number(e.target.value);render();});
+$("officialRange").addEventListener("input",e=>{state.official=Number(e.target.value);render();});
+document.querySelectorAll("[data-money]").forEach(e=>{
+ e.addEventListener("input",()=>{
+  if(e.value.trim()==="")return;
+  const v=parse(e.value),k=e.dataset.money,[a,b]=limits(k);
+  if(Number.isFinite(v)&&v>=a&&v<=b){state[k]=v;render();}
+ });
+ e.addEventListener("change",()=>{
+  const k=e.dataset.money,[a,b]=limits(k);let v=parse(e.value);
+  if(e.value.trim()===""||!Number.isFinite(v))v=state[k];
+  const bounded=clamp(v,a,b);
+  if(bounded!==v)toast("Enter a value from "+money(a)+" to "+money(b)+".");
+  state[k]=bounded;e.value=num(bounded);render();
+ });
+ e.addEventListener("blur",()=>{e.value=num(state[e.dataset.money]);});
+});
+document.querySelectorAll("[data-rate]").forEach(e=>{
+ e.addEventListener("input",()=>{
+  if(e.value.trim()==="")return;
+  const v=parse(e.value),k=e.dataset.rate,[a,b]=limits(k);
+  if(Number.isFinite(v)&&v>=a&&v<=b){state[k]=v;render();}
+ });
+ e.addEventListener("change",()=>{
+  const k=e.dataset.rate,[a,b]=limits(k);let v=parse(e.value);
+  if(e.value.trim()===""||!Number.isFinite(v))v=state[k];
+  state[k]=clamp(v,a,b);e.value=String(state[k]);render();
+ });
+});
+document.querySelectorAll("[data-lenders]").forEach(e=>e.addEventListener("click",()=>{state.lenders=Number(e.dataset.lenders);render();}));
+document.querySelectorAll("[data-exempt]").forEach(e=>e.addEventListener("click",()=>{state.exempt=Number(e.dataset.exempt);render();}));
+document.querySelectorAll("[data-addr]").forEach(e=>e.addEventListener("click",()=>{state.addr=e.dataset.addr;render();}));
+$("bracketList").addEventListener("click",e=>{
+ const b=e.target.closest("[data-bracket]");if(!b)return;
+ state.bracket=b.dataset.bracket;render();
+});
+$("returnsMinus").addEventListener("click",()=>{state.returns=clamp(state.returns-1,0,8);render();});
+$("returnsPlus").addEventListener("click",()=>{state.returns=clamp(state.returns+1,0,8);render();});
+$("checkList").addEventListener("click",e=>{
+ const b=e.target.closest("[data-check]");if(!b)return;
+ const k=b.dataset.check;
+ if(state.checks[k])delete state.checks[k];else state.checks[k]=true;
+ render();
+});
+function openSummary(){fillSummary();$("copyFallback").hidden=true;openModal("summaryModal");}
+$("summaryBtn").addEventListener("click",openSummary);
+$("summaryBtnPort").addEventListener("click",openSummary);
+$("printBtn").addEventListener("click",()=>{fillSummary();window.print();});
+async function copySummary(){
+ const t=summaryText();
+ try{
+  if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(t);toast("Summary copied.");return;}
+ }catch(e){}
+ const f=$("copyFallback");f.hidden=false;f.value=t;f.focus();f.select();
+ let ok=false;try{ok=document.execCommand("copy");}catch(e){}
+ toast(ok?"Summary copied.":"Select and copy the summary text.");
+}
+$("copyBtn").addEventListener("click",copySummary);
+$("shareBtn").addEventListener("click",async()=>{
+ if(navigator.share){
+  try{await navigator.share({title:"Thornbird — SA Trust & 7C Radar",text:summaryText()});}
+  catch(e){if(e.name!=="AbortError")await copySummary();}
+ }else await copySummary();
+});
+$("resetBtn").addEventListener("click",()=>openModal("resetModal"));
+$("confirmReset").addEventListener("click",()=>{
+ try{localStorage.removeItem(KEY);localStorage.removeItem(BOOK);}catch(e){}
+ book=exampleBook();state=activeState();closeModals();render();go("risk");toast("Demo reset to the Example Claremont Family Trust.");
+});
+function openScenarioModal(mode){
+ scenarioModalMode=mode;
+ $("scenarioModalTitle").textContent=mode==="rename"?"Rename scenario":"New scenario";
+ $("scenarioModalSave").textContent=mode==="rename"?"Save name":"Save scenario";
+ $("scenarioNameInput").value=mode==="rename"?activeScenario().name:"";
+ $("scenarioModalNote").textContent=mode==="rename"?"The new name stays on this device only.":"Copies the current figures into a new named scenario on this device.";
+ openModal("scenarioModal");
+ $("scenarioNameInput").focus();
+}
+$("scenarioNew").addEventListener("click",()=>openScenarioModal("new"));
+$("scenarioNew2").addEventListener("click",()=>openScenarioModal("new"));
+$("scenarioRename").addEventListener("click",()=>openScenarioModal("rename"));
+$("scenarioRename2").addEventListener("click",()=>openScenarioModal("rename"));
+function deleteScenario(){
+ if(book.scenarios.length<2){toast("Keep at least one scenario.");return;}
+ const name=activeScenario().name;
+ book.scenarios=book.scenarios.filter(sc=>sc.id!==book.activeId);
+ book.activeId=book.scenarios[0].id;
+ state=activeState();
+ render();toast("Deleted "+name+".");
+}
+$("scenarioDelete").addEventListener("click",deleteScenario);
+$("scenarioDelete2").addEventListener("click",deleteScenario);
+$("scenarioSelect").addEventListener("change",()=>{
+ const next=book.scenarios.find(sc=>sc.id===$("scenarioSelect").value);
+ if(!next)return;
+ activeScenario().state=state;
+ book.activeId=next.id;
+ state=activeState();
+ render();toast("Switched to "+next.name+".");
+});
+$("scenarioModalSave").addEventListener("click",()=>{
+ const name=cleanName($("scenarioNameInput").value);
+ if(!name){toast("Enter a scenario name.");$("scenarioNameInput").focus();return;}
+ if(scenarioModalMode==="rename"){
+  activeScenario().name=name;
+  closeModals();render();toast("Scenario renamed.");
+  return;
+ }
+ activeScenario().state=cloneState(state);
+ const id=uid();
+ book.scenarios.push({id,name,state:cloneState(state)});
+ book.activeId=id;
+ state=activeState();
+ closeModals();render();toast("Saved "+name+" on this device.");
+});
+document.querySelectorAll("[data-close]").forEach(e=>e.addEventListener("click",closeModals));
+document.querySelectorAll(".modal").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)closeModals();}));
+document.addEventListener("keydown",e=>{
+ const m=Array.from(document.querySelectorAll(".modal")).find(x=>!x.hidden);
+ if(!m)return;
+ if(e.key==="Escape")closeModals();
+ if(e.key==="Tab"){
+  const f=Array.from(m.querySelectorAll("button,a[href],textarea,input,select")).filter(x=>!x.hidden&&!x.disabled);
+  if(!f.length)return;
+  if(e.shiftKey&&document.activeElement===f[0]){e.preventDefault();f[f.length-1].focus();}
+  else if(!e.shiftKey&&document.activeElement===f[f.length-1]){e.preventDefault();f[0].focus();}
+ }
+});
+window.addEventListener("beforeprint",fillSummary);
+render();go("risk");
+})();
+</script>
+<script>
+if(location.pathname==="/sa-trust-radar"){history.replaceState(null,"","/sa-trust-radar/"+location.search+location.hash);}
+if("serviceWorker" in navigator){
+ window.addEventListener("load",function(){
+  navigator.serviceWorker.register("/sa-trust-radar/sw.js",{scope:"/sa-trust-radar/"}).catch(function(){});
+ });
+}
+</script>
+</body>
+</html>
