@@ -1,0 +1,32 @@
+{
+  "name": "Thornbird SA GP & Pharmacy Margin Radar",
+  "short_name": "Health Radar",
+  "description": "Illustrative 2026/27 margin and cash-flow radar for South African independent pharmacies and GP practices from Thornbird.",
+  "start_url": "/sa-health-radar/",
+  "scope": "/sa-health-radar/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0F2340",
+  "background_color": "#0F2340",
+  "lang": "en-ZA",
+  "icons": [
+    {
+      "src": "/sa-health-radar/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/sa-health-radar/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/sa-health-radar/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
