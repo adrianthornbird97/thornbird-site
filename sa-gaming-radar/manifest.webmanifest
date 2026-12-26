@@ -1,0 +1,32 @@
+{
+  "name": "Thornbird SA Gaming RAG Radar",
+  "short_name": "Gaming RAG",
+  "description": "SA and Western Cape gaming performance and casino valuation map from Thornbird. Analytical model on public NGB and JSE disclosures — not FAIS advice.",
+  "start_url": "/sa-gaming-radar/",
+  "scope": "/sa-gaming-radar/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0F2537",
+  "background_color": "#0F2537",
+  "lang": "en-ZA",
+  "icons": [
+    {
+      "src": "/sa-gaming-radar/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/sa-gaming-radar/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/sa-gaming-radar/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
