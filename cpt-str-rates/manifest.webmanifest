@@ -1,0 +1,32 @@
+{
+  "name": "Thornbird Cape Town STR Rates",
+  "short_name": "STR Rates",
+  "description": "Illustrative Cape Town short-term letting rates calculator from Thornbird.",
+  "start_url": "/cpt-str-rates/",
+  "scope": "/cpt-str-rates/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0F2537",
+  "background_color": "#0F2537",
+  "lang": "en-ZA",
+  "icons": [
+    {
+      "src": "/cpt-str-rates/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/cpt-str-rates/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/cpt-str-rates/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
