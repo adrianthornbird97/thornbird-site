@@ -1,7 +1,7 @@
 {
   "name": "Thornbird SA Trust & 7C Radar",
   "short_name": "Trust Radar",
-  "description": "Illustrative South African family-trust Section 7C and SARS penalty planner from Thornbird.",
+  "description": "Illustrative South African family-trust Section 7C, primary-residence exemption, beneficiary conduit and SARS penalty planner from Thornbird.",
   "start_url": "/sa-trust-radar/",
   "scope": "/sa-trust-radar/",
   "display": "standalone",

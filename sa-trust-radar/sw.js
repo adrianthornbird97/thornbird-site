@@ -1,4 +1,4 @@
-const CACHE = "thornbird-sa-trust-radar-v1";
+const CACHE = "thornbird-sa-trust-radar-v2";
 const SCOPE = "/sa-trust-radar/";
 const SHELL = [
   "/sa-trust-radar/",
