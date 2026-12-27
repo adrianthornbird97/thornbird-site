@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Trust Radar">
 <meta name="application-name" content="Trust Radar">
-<meta name="description" content="Thornbird illustrative South African family-trust Section 7C and SARS penalty planner.">
+<meta name="description" content="Thornbird illustrative South African family-trust Section 7C, primary-residence exemption, beneficiary conduit and SARS penalty planner.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'none'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
 <link rel="canonical" href="https://thornbird97.com/sa-trust-radar/">
 <link rel="manifest" href="/sa-trust-radar/manifest.webmanifest">
@@ -125,7 +125,7 @@ nav button[aria-selected=true] svg{color:#9b7225}
 .line{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}
 .line:last-child{border-bottom:0;padding-bottom:0}
 .line span:first-child{color:var(--slate)}
-.line strong{text-align:right;color:var(--navy);font-variant-numeric:tabular-nums}
+.line strong{text-align:right;color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
 .offer{padding:13px 0;border-top:1px solid var(--line)}
 .offer:first-of-type{border-top:0;padding-top:0}
 .offer h3{font-size:14px;color:var(--navy)}
@@ -156,6 +156,16 @@ nav button[aria-selected=true] svg{color:#9b7225}
 .stepper button{width:44px;height:44px;border:1px solid var(--line);background:var(--bg);border-radius:11px;font-size:21px;color:var(--navy)}
 .stepper output{min-width:25px;text-align:center;font-weight:750}
 .inline-field{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.compare{display:grid;grid-template-columns:1fr;gap:8px;margin-top:12px}
+.compare .pane{background:var(--bg);border:1px solid var(--line);border-radius:13px;padding:11px;min-width:0}
+.compare h3{font-size:12.5px;line-height:1.3;color:var(--navy);margin-bottom:8px;font-weight:700}
+.compare .line{padding:7px 0;font-size:12.5px}
+.compare .line strong{font-size:13px;white-space:nowrap}
+.save-box{margin-top:12px;background:var(--green-bg);border:1px solid #cce5d9;border-radius:13px;padding:12px}
+.save-box .label{font-size:12px;color:#185d46;font-weight:650}
+.save-box .value{font-size:22px;font-weight:750;letter-spacing:-.4px;color:var(--green);margin-top:4px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.save-box.cost{background:var(--red-bg);border-color:#f0d2cb}
+.save-box.cost .label,.save-box.cost .value{color:var(--red)}
 @media(min-width:700px){
  body{background:radial-gradient(circle at 20% 10%,#24465d 0,#0F2537 55%,#091b29 100%);padding:24px 0}
  .app{width:430px;height:calc(100dvh - 48px);min-height:560px;border-radius:36px;border:8px solid #071722;box-shadow:0 0 0 1px #456071,0 30px 80px rgba(0,0,0,.4)}
@@ -228,6 +238,20 @@ nav button[aria-selected=true] svg{color:#9b7225}
    <p class="note">Default 8.25% = SARB repo 7.25% (held 19 November 2026) + 1%. Edit this if the 28 January 2027 MPC moves repo. A new official rate applies from the first day of the following month.</p>
   </div>
   <div class="field">
+   <div class="lab" id="resLabel">Primary-residence funding · s7C(5)(d)</div>
+   <div class="segment" role="group" aria-labelledby="resLabel">
+    <button type="button" data-res="0" aria-pressed="true">Not used for a residence</button>
+    <button type="button" data-res="1" aria-pressed="false">Funded a primary residence</button>
+   </div>
+   <p class="note">Section 7C(5)(d) excludes the part of a connected-person loan that funded the acquisition or improvement of a primary residence used by the lender or their spouse. The residence and land must not exceed two hectares and must be used mainly for domestic or private purposes throughout the year.</p>
+  </div>
+  <div class="field" id="resAmtField" hidden>
+   <div class="field-head"><label for="resAmt">Loan amount used for the primary residence</label><div class="money compact"><span>R</span><input id="resAmt" data-money="resAmt" type="text" inputmode="numeric" autocomplete="off"></div></div>
+   <p class="note">Enter only the portion that funded acquisition or improvement. Rates, utilities, insurance and ordinary maintenance do not qualify. Defaults to R0.</p>
+  </div>
+  <div class="line"><span>Primary-residence exempt portion</span><strong id="cResExempt"></strong></div>
+  <div class="line"><span>Section 7C-exposed loan balance</span><strong id="cExposed"></strong></div>
+  <div class="field">
    <div class="lab" id="lenderLabel">Natural-person lenders</div>
    <div class="segment" role="group" aria-labelledby="lenderLabel">
     <button type="button" data-lenders="1" aria-pressed="true">1 founder · R100k exemption</button>
@@ -282,6 +306,48 @@ nav button[aria-selected=true] svg{color:#9b7225}
   <div class="line"><span>Donations tax if the loan stays at the charged rate</span><strong id="cStayTax"></strong></div>
   <div class="line"><span>Illustrative lender tax if that interest is taxed at 45%</span><strong id="cInterestTax"></strong></div>
   <p class="note">Charging the official rate can remove the Section 7C deemed donation. The interest is then income in the lender’s hands. Many families still prefer the 20% donations-tax cost to interest taxed at a high marginal rate. This comparison is illustrative only.</p>
+ </div>
+
+ <div class="card" id="conduitCard">
+  <h2>Retain in the trust, or vest in beneficiaries?</h2>
+  <p class="note" style="margin-top:0">Compare keeping taxable income and capital gains in the trust with vesting them in adult South African resident natural-person beneficiaries before 28 February. Section 25B and paragraph 80 of the Eighth Schedule tax vested amounts in the beneficiary’s hands.</p>
+  <div class="field">
+   <div class="field-head"><label for="trustIncome">Estimated annual trust taxable income</label><div class="money compact"><span>R</span><input id="trustIncome" data-money="trustIncome" type="text" inputmode="numeric" autocomplete="off"></div></div>
+  </div>
+  <div class="field">
+   <div class="field-head"><label for="trustGain">Estimated annual trust capital gain before inclusion</label><div class="money compact"><span>R</span><input id="trustGain" data-money="trustGain" type="text" inputmode="numeric" autocomplete="off"></div></div>
+  </div>
+  <div class="field">
+   <div class="inline-field">
+    <span class="lab" id="benCountLabel">Adult resident beneficiaries receiving distributions</span>
+    <div class="stepper" role="group" aria-labelledby="benCountLabel"><button type="button" id="benMinus" aria-label="Remove a beneficiary">−</button><output id="benCountOut">1</output><button type="button" id="benPlus" aria-label="Add a beneficiary">+</button></div>
+   </div>
+   <p class="note">This demo splits income and the capital gain equally. Each natural-person beneficiary can use their own annual CGT exclusion.</p>
+  </div>
+  <div class="field">
+   <div class="lab">Representative beneficiary marginal tax bracket</div>
+   <div class="bracket" id="benRateList" role="group" aria-label="Beneficiary marginal tax bracket"></div>
+  </div>
+  <div class="compare">
+   <div class="pane">
+    <h3>Retained in trust</h3>
+    <div class="line"><span>Taxable income at 45%</span><strong id="retIncomeTax"></strong></div>
+    <div class="line"><span>CGT at 36% effective, no annual exclusion</span><strong id="retCgt"></strong></div>
+    <div class="line"><span>Total tax if retained</span><strong id="retTotal"></strong></div>
+   </div>
+   <div class="pane">
+    <h3>Vested in beneficiaries</h3>
+    <div class="line"><span>Taxable income at the selected bracket</span><strong id="distIncomeTax"></strong></div>
+    <div class="line"><span>CGT after each R50,000 annual exclusion</span><strong id="distCgt"></strong></div>
+    <div class="line"><span>Total tax if distributed</span><strong id="distTotal"></strong></div>
+   </div>
+  </div>
+  <div class="save-box" id="saveBox">
+   <div class="label" id="saveLabel">Estimated Rand tax saving before 28 February</div>
+   <div class="value" id="saveValue"></div>
+  </div>
+  <div class="notice">Vesting resolutions must be signed on or before 28 February, reported on SARS IT3(t), and checked for section 7(3) and 7(5) donor or minor attribution. A distribution that is attributed back to a donor or parent is taxed in that person’s hands, not at the beneficiary’s bracket.</div>
+  <p class="note">Trusts other than special trusts pay 45% on taxable income. Trust CGT is 80% inclusion × 45% = 36%, with no annual exclusion. Natural persons include 40% of a capital gain after the annual exclusion. SARS publishes R50,000 for the 2027 year of assessment, up from R40,000. This comparison uses one representative marginal bracket and is illustrative only.</p>
  </div>
  <button class="btn" data-go="planner">Open the pre-28 Feb checklist →</button>
  <div class="foot" style="margin-top:14px"></div>
@@ -412,6 +478,11 @@ nav button[aria-selected=true] svg{color:#9b7225}
 const KEY="thornbird-sa-trust-radar-v1", BOOK="thornbird-sa-trust-radar-scenarios-v1";
 const EXAMPLE_NAME="Example Claremont Family Trust";
 const THRESHOLD=30000000;
+const CGT_EXCLUSION=50000;
+const TRUST_INCOME_RATE=0.45;
+const TRUST_CGT_RATE=0.36;
+const PERSON_CGT_INCLUSION=0.40;
+const MARGINS=[18,26,31,36,39,41,45];
 const BRACKETS=[
  {id:"250a",amount:250,label:"Assessed loss"},
  {id:"250b",amount:250,label:"R0 – R250,000"},
@@ -424,8 +495,10 @@ const BRACKETS=[
 ];
 const defaults={
  loan:8500000,charged:0,official:8.25,lenders:1,exempt:100000,days:365,prior:0,
+ resOn:false,resAmt:0,
  returns:1,months:3,addr:"current",bracket:"250b",
- trusts:18,loanShare:70,lateShare:30
+ trusts:18,loanShare:70,lateShare:30,
+ trustIncome:600000,trustGain:200000,benCount:1,benRate:36
 };
 const checks=[
  ["Beneficiary distribution resolutions signed on or before 28 Feb","Vest income and capital in named beneficiaries before year-end so the trust return and IT3(t) follow a signed resolution, not a later reconstruction."],
@@ -458,6 +531,8 @@ function readState(p){
  if(![100000,150000].includes(s.exempt))s.exempt=100000;
  if(!["current","missing"].includes(s.addr))s.addr="current";
  if(!BRACKETS.some(b=>b.id===s.bracket))s.bracket="250b";
+ s.resOn=s.resOn===true;
+ if(!MARGINS.includes(s.benRate))s.benRate=36;
  return s;
 }
 function exampleBook(){return {activeId:"example",scenarios:[{id:"example",name:EXAMPLE_NAME,state:fresh()}]};}
@@ -499,8 +574,9 @@ function save(){
 function limits(k){
  return ({
   loan:[0,100000000],charged:[0,15],official:[0,20],days:[1,365],prior:[0,100000000],
+  resAmt:[0,100000000],trustIncome:[0,100000000],trustGain:[0,100000000],
   months:[0,47],trusts:[5,80],loanShare:[0,100],lateShare:[0,100],
-  lenders:[1,2],exempt:[100000,150000],returns:[0,8]
+  lenders:[1,2],exempt:[100000,150000],returns:[0,8],benCount:[1,12],benRate:[18,45]
  })[k]||null;
 }
 function normalise(){
@@ -514,6 +590,10 @@ function normalise(){
  state.exempt=state.exempt===150000?150000:100000;
  state.returns=clamp(Math.round(state.returns),0,8);
  state.months=clamp(Math.round(state.months),0,47);
+ state.resOn=state.resOn===true;
+ state.resAmt=clamp(state.resAmt,0,state.loan);
+ state.benCount=clamp(Math.round(state.benCount),1,12);
+ if(!MARGINS.includes(state.benRate))state.benRate=36;
 }
 function donationsTax(taxable, prior){
  const room=Math.max(0,THRESHOLD-prior);
@@ -525,8 +605,10 @@ function calc(){
  const s=state;
  const gap=Math.max(0,s.official-s.charged)/100;
  const yearFrac=s.days/365;
- const deemed=s.loan*gap*yearFrac;
- const perLoan=s.loan/s.lenders;
+ const resExempt=s.resOn?Math.min(s.loan,Math.max(0,s.resAmt)):0;
+ const exposedLoan=Math.max(0,s.loan-resExempt);
+ const deemed=exposedLoan*gap*yearFrac;
+ const perLoan=exposedLoan/s.lenders;
  const perDeemed=perLoan*gap*yearFrac;
  let tax=0, taxable=0, exemptUsed=0;
  for(let i=0;i<s.lenders;i++){
@@ -539,14 +621,25 @@ function calc(){
  const monthsUsed=Math.min(s.months,cap);
  const monthly=s.returns>0?bracket.amount*s.returns:0;
  const cumul=monthly*monthsUsed;
- const interest=s.loan*(s.official/100)*yearFrac;
+ const interest=exposedLoan*(s.official/100)*yearFrac;
  let risk="green", riskLabel="Green";
  if(tax<=0 && s.returns<=0){risk="green";riskLabel="Green";}
  else if(s.returns>0 && (tax>0 || s.months>=6 || s.returns>=2)){risk="red";riskLabel="Red";}
  else {risk="amber";riskLabel="Amber";}
  const exposed=s.trusts*s.loanShare/100;
  const late=s.trusts*s.lateShare/100;
- return {gap,yearFrac,deemed,perDeemed,tax,taxable,exemptUsed,bracket,cap,monthsUsed,monthly,cumul,interest,risk,riskLabel,exposed,late,portTax:exposed*tax,portPen:late*cumul};
+ const n=s.benCount;
+ const rate=s.benRate/100;
+ const retIncomeTax=s.trustIncome*TRUST_INCOME_RATE;
+ const retCgt=s.trustGain*TRUST_CGT_RATE;
+ const retTotal=retIncomeTax+retCgt;
+ const distIncomeTax=s.trustIncome*rate;
+ const gainEach=s.trustGain/n;
+ const taxableGainEach=Math.max(0,gainEach-CGT_EXCLUSION);
+ const distCgt=taxableGainEach*PERSON_CGT_INCLUSION*rate*n;
+ const distTotal=distIncomeTax+distCgt;
+ const saving=retTotal-distTotal;
+ return {gap,yearFrac,resExempt,exposedLoan,deemed,perDeemed,tax,taxable,exemptUsed,bracket,cap,monthsUsed,monthly,cumul,interest,risk,riskLabel,exposed,late,portTax:exposed*tax,portPen:late*cumul,retIncomeTax,retCgt,retTotal,distIncomeTax,distCgt,distTotal,saving,gainEach,taxableGainEach};
 }
 function setBadge(id,label,kind){const e=$(id);e.textContent=label;e.className="badge "+kind;}
 function render(){
@@ -576,10 +669,15 @@ function render(){
  document.querySelectorAll("[data-exempt]").forEach(e=>e.setAttribute("aria-pressed",String(Number(e.dataset.exempt)===s.exempt)));
  document.querySelectorAll("[data-addr]").forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.addr===s.addr)));
  document.querySelectorAll("[data-bracket]").forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.bracket===s.bracket)));
+ document.querySelectorAll("[data-res]").forEach(e=>e.setAttribute("aria-pressed",String((e.dataset.res==="1")===s.resOn)));
+ document.querySelectorAll("[data-ben-rate]").forEach(e=>e.setAttribute("aria-pressed",String(Number(e.dataset.benRate)===s.benRate)));
+ $("resAmtField").hidden=!s.resOn;
  text("returnsOut",s.returns);
  $("returnsMinus").disabled=s.returns<=0;$("returnsPlus").disabled=s.returns>=8;
+ text("benCountOut",s.benCount);
+ $("benMinus").disabled=s.benCount<=1;$("benPlus").disabled=s.benCount>=12;
  $("lenderNote").textContent=s.lenders===2
-  ?"Two natural-person founders each keep a "+money(s.exempt)+" annual exemption. This demo splits the "+money(s.loan)+" loan equally, so each lender’s deemed donation is "+money(c.perDeemed)+"."
+  ?"Two natural-person founders each keep a "+money(s.exempt)+" annual exemption. This demo splits the "+money(c.exposedLoan)+" Section 7C-exposed loan equally, so each lender’s deemed donation is "+money(c.perDeemed)+"."
   :"One natural-person lender can use a "+money(s.exempt)+" annual donations-tax exemption against this year’s deemed donation and any other donations that year.";
 
  setBadge("riskBadge",c.riskLabel+" risk",c.risk==="green"?"green":c.risk==="amber"?"amber":"red");
@@ -588,7 +686,9 @@ function render(){
   ?"No donations tax and no outstanding-return penalty on these figures."
   :'<span class="gold">'+money(c.tax)+' donations tax</span> · '+money(c.cumul)+' potential late penalties';
  text("kDeemed",money(c.deemed));
- text("kDeemedHint",c.gap<=0?"Charged rate is at or above the official rate":pct(c.gap*100)+" shortfall × "+s.days+" / 365 days");
+ text("kDeemedHint",c.gap<=0?"Charged rate is at or above the official rate":c.resExempt>0?money(c.exposedLoan)+" exposed × "+pct(c.gap*100)+" × "+s.days+" / 365 days":pct(c.gap*100)+" shortfall × "+s.days+" / 365 days");
+ text("cResExempt",money(c.resExempt));
+ text("cExposed",money(c.exposedLoan));
  text("kTax",money(c.tax));
  text("kTaxHint",c.taxable<=0?"Covered by the annual exemption":money(c.taxable)+" taxable after "+money(c.exemptUsed)+" exemption");
  text("kMonthly",money(c.monthly));
@@ -599,6 +699,15 @@ function render(){
  text("cInterest",money(c.interest));
  text("cStayTax",money(c.tax));
  text("cInterestTax",money(c.interest*0.45));
+ text("retIncomeTax",money(c.retIncomeTax));
+ text("retCgt",money(c.retCgt));
+ text("retTotal",money(c.retTotal));
+ text("distIncomeTax",money(c.distIncomeTax));
+ text("distCgt",money(c.distCgt));
+ text("distTotal",money(c.distTotal));
+ text("saveValue",money(c.saving));
+ $("saveBox").className="save-box"+(c.saving<0?" cost":"");
+ text("saveLabel",c.saving<0?"Estimated extra tax if vested before 28 February":"Estimated Rand tax saving before 28 February");
 
  const done=checks.filter((_,i)=>s.checks[String(i)]).length;
  const progress=Math.round(done/checks.length*100);
@@ -642,6 +751,8 @@ function summaryHTML(){
  line("Official SARS rate",pct(s.official))+
  line("Natural-person lenders",String(s.lenders))+
  line("Annual exemption per lender",money(s.exempt))+
+ line("Primary-residence exempt portion",money(c.resExempt))+
+ line("Section 7C-exposed loan balance",money(c.exposedLoan))+
  line("Section 7C deemed donation",money(c.deemed))+
  line("Donations tax payable by 31 March 2027",money(c.tax))+
  line("Outstanding trust returns",String(s.returns))+
@@ -653,7 +764,15 @@ function summaryHTML(){
  '<h3>Advisor portfolio</h3>'+
  line("Family trusts managed",String(s.trusts))+
  line("Aggregate 7C tax + penalties",money(c.portTax+c.portPen))+
- '<p class="note">Example figures only. Section 7C deemed donation = loan × (official rate − charged rate) × days / 365. Donations tax is 20% up to R30 million cumulative taxable donations since 1 March 2018, then 25%. This is an executive planning calculator, not formal tax or legal advice.</p>'+
+ '<h3>Retain vs vest comparison</h3>'+
+ line("Trust taxable income",money(s.trustIncome))+
+ line("Trust capital gain before inclusion",money(s.trustGain))+
+ line("Adult resident beneficiaries",String(s.benCount))+
+ line("Beneficiary marginal bracket",pct(s.benRate,0))+
+ line("Tax if retained in the trust",money(c.retTotal))+
+ line("Tax if vested in beneficiaries",money(c.distTotal))+
+ line("Estimated tax saving before 28 February",money(c.saving))+
+ '<p class="note">Example figures only. Section 7C deemed donation = Section 7C-exposed loan × (official rate − charged rate) × days / 365. The primary-residence portion is excluded under section 7C(5)(d) when that toggle is on. Donations tax is 20% up to R30 million cumulative taxable donations since 1 March 2018, then 25%. Vesting uses section 25B and paragraph 80, with a R50,000 annual CGT exclusion per natural-person beneficiary. This is an executive planning calculator, not formal tax or legal advice.</p>'+
  '<p class="note">Adrian Funkey · Thornbird (Cape Town)<br>adrian@thornbird97.com</p>';
 }
 function summaryText(){
@@ -676,11 +795,12 @@ function go(name){
 function parse(v){return Number(String(v).replace(/[^0-9.]/g,""));}
 
 $("bracketList").innerHTML=BRACKETS.map(b=>'<button type="button" data-bracket="'+b.id+'" aria-pressed="false"><span>'+b.label+'</span><span>'+money(b.amount)+' / mo</span></button>').join("");
+$("benRateList").innerHTML=MARGINS.map(r=>'<button type="button" data-ben-rate="'+r+'" aria-pressed="false"><span>'+r+'% marginal bracket</span><span>'+r+'%</span></button>').join("");
 $("checkList").innerHTML=checks.map((it,j)=>'<button type="button" class="check" role="checkbox" aria-checked="false" data-check="'+j+'"><span class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span><span><strong>'+it[0]+'</strong><span class="desc">'+it[1]+'</span></span></button>').join("");
 
 const footer='<p><strong>Example Claremont Family Trust.</strong> All pre-filled loan, rate and penalty figures are an illustration for coffee-meeting demos. They are not a real client or family.</p>'+
- '<p>Section 7C of the Income Tax Act treats interest below the official rate on a connected-person loan to a trust as a donation on the last day of the trust’s year of assessment. The official rate is the SARB repo rate plus 1%. SARS Table 3 lists 8.25% from 1 October 2026 until the repo rate changes. The 2027 year of assessment also included 7.75% (March–May 2026) and 8.00% (June–September 2026); this screen uses one editable planning rate.</p>'+
- '<p>Donations tax is 20% on cumulative taxable donations up to R30 million since 1 March 2018, and 25% above that. Natural persons have an annual exemption. SARS administrative penalties for outstanding trust returns follow the section 211 table, R250 to R16,000 per month.</p>'+
+ '<p>Section 7C of the Income Tax Act treats interest below the official rate on a connected-person loan to a trust as a donation on the last day of the trust’s year of assessment. The official rate is the SARB repo rate plus 1%. SARS Table 3 lists 8.25% from 1 October 2026 until the repo rate changes. The 2027 year of assessment also included 7.75% (March–May 2026) and 8.00% (June–September 2026); this screen uses one editable planning rate. Section 7C(5)(d) excludes the portion of the loan that funded the acquisition or improvement of a qualifying primary residence used by the lender or their spouse.</p>'+
+ '<p>Donations tax is 20% on cumulative taxable donations up to R30 million since 1 March 2018, and 25% above that. Natural persons have an annual exemption. SARS administrative penalties for outstanding trust returns follow the section 211 table, R250 to R16,000 per month. Trusts other than special trusts are taxed at 45%. For the 2027 year of assessment the natural-person annual CGT exclusion is R50,000; trusts have no annual exclusion and an 80% inclusion rate.</p>'+
  '<p>This is an executive planning calculator, not formal tax or legal advice. Confirm rates, exemptions, filing status and penalty assessments with SARS, the trust deed and a registered tax practitioner before acting.</p>';
 document.querySelectorAll(".foot").forEach(e=>{if(!e.innerHTML.trim())e.innerHTML=footer;});
 
@@ -726,6 +846,13 @@ document.querySelectorAll("[data-rate]").forEach(e=>{
  });
 });
 document.querySelectorAll("[data-lenders]").forEach(e=>e.addEventListener("click",()=>{state.lenders=Number(e.dataset.lenders);render();}));
+document.querySelectorAll("[data-res]").forEach(e=>e.addEventListener("click",()=>{state.resOn=e.dataset.res==="1";render();}));
+$("benRateList").addEventListener("click",e=>{
+ const b=e.target.closest("[data-ben-rate]");if(!b)return;
+ state.benRate=Number(b.dataset.benRate);render();
+});
+$("benMinus").addEventListener("click",()=>{state.benCount=clamp(state.benCount-1,1,12);render();});
+$("benPlus").addEventListener("click",()=>{state.benCount=clamp(state.benCount+1,1,12);render();});
 document.querySelectorAll("[data-exempt]").forEach(e=>e.addEventListener("click",()=>{state.exempt=Number(e.dataset.exempt);render();}));
 document.querySelectorAll("[data-addr]").forEach(e=>e.addEventListener("click",()=>{state.addr=e.dataset.addr;render();}));
 $("bracketList").addEventListener("click",e=>{
